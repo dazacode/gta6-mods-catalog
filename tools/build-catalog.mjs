@@ -109,6 +109,16 @@ const KIND_RULES = [
   [/\b(skin|character|jason|lucia|clothing|outfit|wardrobe|mandy)\b/i, "character"],
 ];
 
+/* Installable shapes first so a launcher's primary pick is never a .md file. */
+const ARTIFACT_ORDER = (name) =>
+  /\.(zip|7z|rar|tar\.gz|tgz)$/i.test(name)
+    ? 0
+    : /\.(exe|msi|dmg|pkg|AppImage|bin)$/i.test(name)
+      ? 1
+      : /\.(md|txt|json|toml|yml|yaml|pdf)$/i.test(name)
+        ? 3
+        : 2;
+
 const CATEGORY_OF_KIND = {
   vehicle: "vehicles",
   map: "maps",
@@ -303,7 +313,7 @@ for (const [repoKey, rows] of [...byRepo].sort()) {
   entry.install = {
     method: assets.length ? "download-asset" : meta?.language ? "git-build" : "git-clone",
     notes: null,
-    artifacts: assets.map((a) => ({
+    artifacts: assets.sort((a, b) => ARTIFACT_ORDER(a.name) - ARTIFACT_ORDER(b.name)).map((a) => ({
       url: `https://github.com/${repo}/releases/download/${meta.latest_release.tag}/${a.name}`,
       name: a.name,
       kind: /\.(zip|7z|rar|tar\.gz|tgz)$/i.test(a.name)

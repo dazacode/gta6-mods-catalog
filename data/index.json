@@ -22,13 +22,6 @@
       "install": "download-asset",
       "artifacts": [
         {
-          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/INPUT_MAPPING.md",
-          "name": "INPUT_MAPPING.md",
-          "kind": "document",
-          "size": 16885,
-          "sha256": "33dee7935a5494f946ed029498621d6aabd92e08b970637a4e1a3606d2a49d38"
-        },
-        {
           "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/prx-headers-v0.1.5.tar.gz",
           "name": "prx-headers-v0.1.5.tar.gz",
           "kind": "archive",
@@ -99,6 +92,34 @@
           "sha256": "d026931807f977d9ce21d07bcecd8dd229e652ec849414ac69cefcab4cc96a57"
         },
         {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/web-v0.1.5.zip",
+          "name": "web-v0.1.5.zip",
+          "kind": "archive",
+          "size": 484935,
+          "sha256": "771415871834fda464672456924a8a532c9b209c4e1c3fd84a736e8b0cc3fab9"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/relinker-v0.1.5.exe",
+          "name": "relinker-v0.1.5.exe",
+          "kind": "binary",
+          "size": 5896022,
+          "sha256": "541fa50fb7255be93111b72ebe5c320f3ccb936905f8f522914f233177ca17e7"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/relinker-v0.1.5",
+          "name": "relinker-v0.1.5",
+          "kind": "other",
+          "size": 5325632,
+          "sha256": "6501ce4f4f28b26ebeebd34b79b84dbcd10a0ffdf331d21a766006d49e2e2bd1"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/INPUT_MAPPING.md",
+          "name": "INPUT_MAPPING.md",
+          "kind": "document",
+          "size": 16885,
+          "sha256": "33dee7935a5494f946ed029498621d6aabd92e08b970637a4e1a3606d2a49d38"
+        },
+        {
           "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/README.ca.md",
           "name": "README.ca.md",
           "kind": "document",
@@ -162,20 +183,6 @@
           "sha256": "05ac9f2b1934b82f2666eb5d91edfd7ffaeb467cae1f18df8e484b8caa476a72"
         },
         {
-          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/relinker-v0.1.5",
-          "name": "relinker-v0.1.5",
-          "kind": "other",
-          "size": 5325632,
-          "sha256": "6501ce4f4f28b26ebeebd34b79b84dbcd10a0ffdf331d21a766006d49e2e2bd1"
-        },
-        {
-          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/relinker-v0.1.5.exe",
-          "name": "relinker-v0.1.5.exe",
-          "kind": "binary",
-          "size": 5896022,
-          "sha256": "541fa50fb7255be93111b72ebe5c320f3ccb936905f8f522914f233177ca17e7"
-        },
-        {
           "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/run-report.md",
           "name": "run-report.md",
           "kind": "document",
@@ -188,13 +195,6 @@
           "kind": "document",
           "size": 128395,
           "sha256": "68fbb88e184acf41dc36003e7e140d05dce1d6bf98fcaaa6e58acb7a7d36e3dd"
-        },
-        {
-          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/web-v0.1.5.zip",
-          "name": "web-v0.1.5.zip",
-          "kind": "archive",
-          "size": 484935,
-          "sha256": "771415871834fda464672456924a8a532c9b209c4e1c3fd84a736e8b0cc3fab9"
         }
       ],
       "updated": "2026-12-03T07:41:31Z"
@@ -279,18 +279,18 @@
       "install": "download-asset",
       "artifacts": [
         {
-          "url": "https://github.com/zortos293/XSEmu/releases/download/v0.4.0/xsemu-manifest.json",
-          "name": "xsemu-manifest.json",
-          "kind": "document",
-          "size": 284,
-          "sha256": "ab4f847bd1d597d5be5e659891d1600434233e6e7b98c90109cec0a1588325ea"
-        },
-        {
           "url": "https://github.com/zortos293/XSEmu/releases/download/v0.4.0/XSEmuLauncher-windows.zip",
           "name": "XSEmuLauncher-windows.zip",
           "kind": "archive",
           "size": 46212203,
           "sha256": "fbbe0bd80bc1c29bf3fdc4e1dd96cae61d75cf09209f6d5863e45b007bf8fb6f"
+        },
+        {
+          "url": "https://github.com/zortos293/XSEmu/releases/download/v0.4.0/xsemu-manifest.json",
+          "name": "xsemu-manifest.json",
+          "kind": "document",
+          "size": 284,
+          "sha256": "ab4f847bd1d597d5be5e659891d1600434233e6e7b98c90109cec0a1588325ea"
         }
       ],
       "updated": "2026-12-03T08:56:59Z"
@@ -646,18 +646,18 @@
       "install": "download-asset",
       "artifacts": [
         {
-          "url": "https://github.com/RParagon/Launcher-do-rafa/releases/download/launcher-v3.0.90/LauncherDoRafa-linux-x64",
-          "name": "LauncherDoRafa-linux-x64",
-          "kind": "other",
-          "size": 108399498,
-          "sha256": "177fd486fcb07c6a58464cee57cdc115ba03adf99730f7fc9175c956370c5e2d"
-        },
-        {
           "url": "https://github.com/RParagon/Launcher-do-rafa/releases/download/launcher-v3.0.90/LauncherDoRafa.exe",
           "name": "LauncherDoRafa.exe",
           "kind": "binary",
           "size": 109125085,
           "sha256": "100ef8edef3a6d8ab9656ee8c231a65d4b054f78729c5365c4f508aea219de8b"
+        },
+        {
+          "url": "https://github.com/RParagon/Launcher-do-rafa/releases/download/launcher-v3.0.90/LauncherDoRafa-linux-x64",
+          "name": "LauncherDoRafa-linux-x64",
+          "kind": "other",
+          "size": 108399498,
+          "sha256": "177fd486fcb07c6a58464cee57cdc115ba03adf99730f7fc9175c956370c5e2d"
         },
         {
           "url": "https://github.com/RParagon/Launcher-do-rafa/releases/download/launcher-v3.0.90/LauncherDoRafa.exe.sha256",
@@ -853,13 +853,6 @@
       "install": "download-asset",
       "artifacts": [
         {
-          "url": "https://github.com/monte-alt/vesper/releases/download/v0.9.2/SHA256SUMS.txt",
-          "name": "SHA256SUMS.txt",
-          "kind": "document",
-          "size": 252,
-          "sha256": "5d1c3ac6d803c3eef54d97a299ab9f8f8890fef3996d906f329f56cb4aec5b55"
-        },
-        {
           "url": "https://github.com/monte-alt/vesper/releases/download/v0.9.2/Vesper-v0.9.2-win64.zip",
           "name": "Vesper-v0.9.2-win64.zip",
           "kind": "archive",
@@ -879,6 +872,13 @@
           "kind": "binary",
           "size": 20694016,
           "sha256": "f7fd8c406895640c9810f8c84b54d880b3dae3e72adb5181ab478608a8f01531"
+        },
+        {
+          "url": "https://github.com/monte-alt/vesper/releases/download/v0.9.2/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "kind": "document",
+          "size": 252,
+          "sha256": "5d1c3ac6d803c3eef54d97a299ab9f8f8890fef3996d906f329f56cb4aec5b55"
         }
       ],
       "updated": "2026-12-02T21:07:21Z"
@@ -929,41 +929,6 @@
       "install": "download-asset",
       "artifacts": [
         {
-          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/SHA256SUMS-win-2.1.2.txt",
-          "name": "SHA256SUMS-win-2.1.2.txt",
-          "kind": "document",
-          "size": 201,
-          "sha256": "0a3ecec054bdaf78d102339c67b995adafc12a83015e328cd6df076e7afd84fa"
-        },
-        {
-          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-2.1.2-linux-x86_64-SHA256SUMS.txt",
-          "name": "ViceLauncher-2.1.2-linux-x86_64-SHA256SUMS.txt",
-          "kind": "document",
-          "size": 518,
-          "sha256": "759930bdd7fbea3c54971eaf680c11530193d70f5974ef04e10da960ce347614"
-        },
-        {
-          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-2.1.2-linux-x86_64.AppImage",
-          "name": "ViceLauncher-2.1.2-linux-x86_64.AppImage",
-          "kind": "binary",
-          "size": 1202680,
-          "sha256": "e73dc123b0ace7142de9de300778d42a7a1af5dcde77fc0f129a31fe0d4be341"
-        },
-        {
-          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-2.1.2-linux-x86_64.deb",
-          "name": "ViceLauncher-2.1.2-linux-x86_64.deb",
-          "kind": "other",
-          "size": 229054,
-          "sha256": "d2019ecd3a68d5b1e9049dfb099e01fd20c83972a73dda3d5d7d50b75a877670"
-        },
-        {
-          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-2.1.2-linux-x86_64.rpm",
-          "name": "ViceLauncher-2.1.2-linux-x86_64.rpm",
-          "kind": "other",
-          "size": 306340,
-          "sha256": "1760b0611fb762325c151d46852fb7fb90e9dd281bbedc05fe473fb68508f828"
-        },
-        {
           "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-2.1.2-linux-x86_64.tar.gz",
           "name": "ViceLauncher-2.1.2-linux-x86_64.tar.gz",
           "kind": "archive",
@@ -985,11 +950,46 @@
           "sha256": "014e6dfa4a3107bff8933b43bf8b8e94e6eaf47e3b8ac7a37dfe535d35805859"
         },
         {
+          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-2.1.2-linux-x86_64.AppImage",
+          "name": "ViceLauncher-2.1.2-linux-x86_64.AppImage",
+          "kind": "binary",
+          "size": 1202680,
+          "sha256": "e73dc123b0ace7142de9de300778d42a7a1af5dcde77fc0f129a31fe0d4be341"
+        },
+        {
           "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-Setup-2.1.2.exe",
           "name": "ViceLauncher-Setup-2.1.2.exe",
           "kind": "binary",
           "size": 45081557,
           "sha256": "e1932c9ab776b81deaa1c369bb6bce985948e5134056bd98c383a70d3e77dc87"
+        },
+        {
+          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-2.1.2-linux-x86_64.deb",
+          "name": "ViceLauncher-2.1.2-linux-x86_64.deb",
+          "kind": "other",
+          "size": 229054,
+          "sha256": "d2019ecd3a68d5b1e9049dfb099e01fd20c83972a73dda3d5d7d50b75a877670"
+        },
+        {
+          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-2.1.2-linux-x86_64.rpm",
+          "name": "ViceLauncher-2.1.2-linux-x86_64.rpm",
+          "kind": "other",
+          "size": 306340,
+          "sha256": "1760b0611fb762325c151d46852fb7fb90e9dd281bbedc05fe473fb68508f828"
+        },
+        {
+          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/SHA256SUMS-win-2.1.2.txt",
+          "name": "SHA256SUMS-win-2.1.2.txt",
+          "kind": "document",
+          "size": 201,
+          "sha256": "0a3ecec054bdaf78d102339c67b995adafc12a83015e328cd6df076e7afd84fa"
+        },
+        {
+          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-2.1.2-linux-x86_64-SHA256SUMS.txt",
+          "name": "ViceLauncher-2.1.2-linux-x86_64-SHA256SUMS.txt",
+          "kind": "document",
+          "size": 518,
+          "sha256": "759930bdd7fbea3c54971eaf680c11530193d70f5974ef04e10da960ce347614"
         }
       ],
       "updated": "2026-12-03T05:04:30Z"
@@ -1073,25 +1073,18 @@
       "install": "download-asset",
       "artifacts": [
         {
-          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/latest.json",
-          "name": "latest.json",
-          "kind": "document",
-          "size": 7675,
-          "sha256": "4645527f885fcb5e539cfebbb9659669af30a6bd0d8a6b2e3c665bee5d8b0936"
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_aarch64.app.tar.gz",
+          "name": "OpenVI_aarch64.app.tar.gz",
+          "kind": "archive",
+          "size": 12476270,
+          "sha256": "486c697ce03ccda72f4207d8ce37c5e2f79f387a48d4b3fef18d30b1513584df"
         },
         {
-          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI-0.22.0-1.x86_64.rpm",
-          "name": "OpenVI-0.22.0-1.x86_64.rpm",
-          "kind": "other",
-          "size": 14145826,
-          "sha256": "2c27f9d53fa814ac899316762ab0e8421886b6156c23a572276c9ab1d48354c7"
-        },
-        {
-          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI-0.22.0-1.x86_64.rpm.sig",
-          "name": "OpenVI-0.22.0-1.x86_64.rpm.sig",
-          "kind": "other",
-          "size": 436,
-          "sha256": "1552a9c020b513b533842e79208834aa7d95398e7e866e802224fcc76c8b1ee4"
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_x64.app.tar.gz",
+          "name": "OpenVI_x64.app.tar.gz",
+          "kind": "archive",
+          "size": 12716888,
+          "sha256": "fff7bfbf75beaebbe6541055a8dd403429f3534464e5d046253a1ff9a4e7a15c"
         },
         {
           "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_aarch64.dmg",
@@ -1106,6 +1099,41 @@
           "kind": "binary",
           "size": 91752952,
           "sha256": "b8e3b65aaa429ddf48ab836e4a78069f34133dfcc4979b169c7c5b2ca9ce78d0"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_x64-setup.exe",
+          "name": "OpenVI_0.22.0_x64-setup.exe",
+          "kind": "binary",
+          "size": 9686524,
+          "sha256": "7fc64be7ac87bf6b59a4052d3a264483bf7bd1901a18b1249ebb0831b995a116"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_x64.dmg",
+          "name": "OpenVI_0.22.0_x64.dmg",
+          "kind": "binary",
+          "size": 12626267,
+          "sha256": "8c74a742c46afa896136ea181e012ee8e30c034e2dd93d732fabc63c2a6e3af3"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_x64_en-US.msi",
+          "name": "OpenVI_0.22.0_x64_en-US.msi",
+          "kind": "binary",
+          "size": 12251136,
+          "sha256": "589c7d3573dedbe94532fda8e4486b2599e5b61220319090579b857015fcc029"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI-0.22.0-1.x86_64.rpm",
+          "name": "OpenVI-0.22.0-1.x86_64.rpm",
+          "kind": "other",
+          "size": 14145826,
+          "sha256": "2c27f9d53fa814ac899316762ab0e8421886b6156c23a572276c9ab1d48354c7"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI-0.22.0-1.x86_64.rpm.sig",
+          "name": "OpenVI-0.22.0-1.x86_64.rpm.sig",
+          "kind": "other",
+          "size": 436,
+          "sha256": "1552a9c020b513b533842e79208834aa7d95398e7e866e802224fcc76c8b1ee4"
         },
         {
           "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_amd64.AppImage.sig",
@@ -1129,32 +1157,11 @@
           "sha256": "818c1237301c8633a04a4a2b612ca2c78afb35093e35db85a8ce18e3a8b3b092"
         },
         {
-          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_x64-setup.exe",
-          "name": "OpenVI_0.22.0_x64-setup.exe",
-          "kind": "binary",
-          "size": 9686524,
-          "sha256": "7fc64be7ac87bf6b59a4052d3a264483bf7bd1901a18b1249ebb0831b995a116"
-        },
-        {
           "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_x64-setup.exe.sig",
           "name": "OpenVI_0.22.0_x64-setup.exe.sig",
           "kind": "other",
           "size": 436,
           "sha256": "9e203ecb62b173550b17ccf7ad8abd6a7180a930a0aa655932350abb85c0673a"
-        },
-        {
-          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_x64.dmg",
-          "name": "OpenVI_0.22.0_x64.dmg",
-          "kind": "binary",
-          "size": 12626267,
-          "sha256": "8c74a742c46afa896136ea181e012ee8e30c034e2dd93d732fabc63c2a6e3af3"
-        },
-        {
-          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_x64_en-US.msi",
-          "name": "OpenVI_0.22.0_x64_en-US.msi",
-          "kind": "binary",
-          "size": 12251136,
-          "sha256": "589c7d3573dedbe94532fda8e4486b2599e5b61220319090579b857015fcc029"
         },
         {
           "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_x64_en-US.msi.sig",
@@ -1164,13 +1171,6 @@
           "sha256": "82d2a9255b4c81b31a5e0ef15882b6bc37ff59bfd7a33b4c9ae1444e7caf892a"
         },
         {
-          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_aarch64.app.tar.gz",
-          "name": "OpenVI_aarch64.app.tar.gz",
-          "kind": "archive",
-          "size": 12476270,
-          "sha256": "486c697ce03ccda72f4207d8ce37c5e2f79f387a48d4b3fef18d30b1513584df"
-        },
-        {
           "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_aarch64.app.tar.gz.sig",
           "name": "OpenVI_aarch64.app.tar.gz.sig",
           "kind": "other",
@@ -1178,18 +1178,18 @@
           "sha256": "349f19976e83d13c9851e6cdf624da5d5bb1d089ae4ffc0b36da1ff32af025cf"
         },
         {
-          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_x64.app.tar.gz",
-          "name": "OpenVI_x64.app.tar.gz",
-          "kind": "archive",
-          "size": 12716888,
-          "sha256": "fff7bfbf75beaebbe6541055a8dd403429f3534464e5d046253a1ff9a4e7a15c"
-        },
-        {
           "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_x64.app.tar.gz.sig",
           "name": "OpenVI_x64.app.tar.gz.sig",
           "kind": "other",
           "size": 424,
           "sha256": "5ee7c484a7fa0d766f83f56728f02c0b2e0133fb699d01068baae9dbad8693ad"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/latest.json",
+          "name": "latest.json",
+          "kind": "document",
+          "size": 7675,
+          "sha256": "4645527f885fcb5e539cfebbb9659669af30a6bd0d8a6b2e3c665bee5d8b0936"
         }
       ],
       "updated": "2026-11-29T22:09:22Z"
@@ -1221,25 +1221,11 @@
           "sha256": "7d7a7091ec039db58000660a30669e2aae83ca026966f7f8d1afd78f61bcff15"
         },
         {
-          "url": "https://github.com/NotHGM/save-garage/releases/download/v1.44.1/SaveGarage-1.44.1-macos.dmg",
-          "name": "SaveGarage-1.44.1-macos.dmg",
-          "kind": "binary",
-          "size": 40617907,
-          "sha256": "7340e5450b268a37ed27668bf2ef6f0d7f76bd7a4ae4130ee4df4b887da786da"
-        },
-        {
           "url": "https://github.com/NotHGM/save-garage/releases/download/v1.44.1/SaveGarage-1.44.1-macos.zip",
           "name": "SaveGarage-1.44.1-macos.zip",
           "kind": "archive",
           "size": 11326871,
           "sha256": "4d65339036215d44713ea74e093b509ee110bf24083babf9fabcaa7d90e6dcdd"
-        },
-        {
-          "url": "https://github.com/NotHGM/save-garage/releases/download/v1.44.1/SaveGarage-1.44.1-windows-x64-setup.exe",
-          "name": "SaveGarage-1.44.1-windows-x64-setup.exe",
-          "kind": "binary",
-          "size": 69111863,
-          "sha256": "4ff38a464e161b46b89df5d7b3cbc305b35cfd1df12bf50d84c584f9b77f0720"
         },
         {
           "url": "https://github.com/NotHGM/save-garage/releases/download/v1.44.1/SaveGarage-1.44.1-windows-x64.zip",
@@ -1249,11 +1235,18 @@
           "sha256": "20b4d3fb8d2eeb0451fab3a4f9de9d8efd079174c82a674965cec3664badd5b4"
         },
         {
-          "url": "https://github.com/NotHGM/save-garage/releases/download/v1.44.1/SHA256SUMS.txt",
-          "name": "SHA256SUMS.txt",
-          "kind": "document",
-          "size": 495,
-          "sha256": "aa107d36013f9790eb5969d245286dd0e2d6db4e6a9501824fe57db4edf3acf1"
+          "url": "https://github.com/NotHGM/save-garage/releases/download/v1.44.1/SaveGarage-1.44.1-macos.dmg",
+          "name": "SaveGarage-1.44.1-macos.dmg",
+          "kind": "binary",
+          "size": 40617907,
+          "sha256": "7340e5450b268a37ed27668bf2ef6f0d7f76bd7a4ae4130ee4df4b887da786da"
+        },
+        {
+          "url": "https://github.com/NotHGM/save-garage/releases/download/v1.44.1/SaveGarage-1.44.1-windows-x64-setup.exe",
+          "name": "SaveGarage-1.44.1-windows-x64-setup.exe",
+          "kind": "binary",
+          "size": 69111863,
+          "sha256": "4ff38a464e161b46b89df5d7b3cbc305b35cfd1df12bf50d84c584f9b77f0720"
         },
         {
           "url": "https://github.com/NotHGM/save-garage/releases/download/v1.44.1/SHA256SUMS.txt.sig",
@@ -1261,6 +1254,13 @@
           "kind": "other",
           "size": 64,
           "sha256": "661fdb64bee6e776f057c48b5d8156cbc4bbff42116d7f3c37a25981faa45319"
+        },
+        {
+          "url": "https://github.com/NotHGM/save-garage/releases/download/v1.44.1/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "kind": "document",
+          "size": 495,
+          "sha256": "aa107d36013f9790eb5969d245286dd0e2d6db4e6a9501824fe57db4edf3acf1"
         }
       ],
       "updated": "2026-12-03T02:28:00Z"
@@ -1422,27 +1422,6 @@
       "install": "download-asset",
       "artifacts": [
         {
-          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/gxt2-patch.orp",
-          "name": "gxt2-patch.orp",
-          "kind": "other",
-          "size": 35764,
-          "sha256": "deb7781090dfc853f5339332861a6a7a14bd16ec33ad01121fcd5ce877ce9e77"
-        },
-        {
-          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/hex-tools.orp",
-          "name": "hex-tools.orp",
-          "kind": "other",
-          "size": 62445,
-          "sha256": "871216864848a3867a44b6b09fbc543cbe6d31692cd74644a633caa883dd6a45"
-        },
-        {
-          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/obj-tools.orp",
-          "name": "obj-tools.orp",
-          "kind": "other",
-          "size": 138165,
-          "sha256": "1f1e14c3b840045549d97d6c5e6e338d68164389d4c79635813c3bd3b748dc27"
-        },
-        {
           "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/openrage-v0.7.0-all-platforms.zip",
           "name": "openrage-v0.7.0-all-platforms.zip",
           "kind": "archive",
@@ -1478,6 +1457,27 @@
           "sha256": "6592fca05272874706e15d68fa9d77b0355cc776ad8fccf5286a99a4d8a8934a"
         },
         {
+          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/gxt2-patch.orp",
+          "name": "gxt2-patch.orp",
+          "kind": "other",
+          "size": 35764,
+          "sha256": "deb7781090dfc853f5339332861a6a7a14bd16ec33ad01121fcd5ce877ce9e77"
+        },
+        {
+          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/hex-tools.orp",
+          "name": "hex-tools.orp",
+          "kind": "other",
+          "size": 62445,
+          "sha256": "871216864848a3867a44b6b09fbc543cbe6d31692cd74644a633caa883dd6a45"
+        },
+        {
+          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/obj-tools.orp",
+          "name": "obj-tools.orp",
+          "kind": "other",
+          "size": 138165,
+          "sha256": "1f1e14c3b840045549d97d6c5e6e338d68164389d4c79635813c3bd3b748dc27"
+        },
+        {
           "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/openrage-v0.7.0-x86_64.flatpak",
           "name": "openrage-v0.7.0-x86_64.flatpak",
           "kind": "other",
@@ -1485,18 +1485,18 @@
           "sha256": "e427e86305add13f11db8561ac711765709aa8ce65604a5ad09bb5d4d79a80f5"
         },
         {
-          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/SHA256SUMS.txt",
-          "name": "SHA256SUMS.txt",
-          "kind": "document",
-          "size": 918,
-          "sha256": "bf28dc604e8f428b898e699cfd662a4b1e14e7ab6151479fe40fb884b998e265"
-        },
-        {
           "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/strings.orp",
           "name": "strings.orp",
           "kind": "other",
           "size": 34405,
           "sha256": "e1dd533017641ea0badd388182f2c7180e44d85f3ed5f407f0aa366fb0e64b58"
+        },
+        {
+          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "kind": "document",
+          "size": 918,
+          "sha256": "bf28dc604e8f428b898e699cfd662a4b1e14e7ab6151479fe40fb884b998e265"
         }
       ],
       "updated": "2026-12-03T02:27:17Z"
@@ -1519,20 +1519,6 @@
       "install": "download-asset",
       "artifacts": [
         {
-          "url": "https://github.com/viper-community/viper/releases/download/v0.2.21/update-v1.toml",
-          "name": "update-v1.toml",
-          "kind": "document",
-          "size": 876,
-          "sha256": "aaf367f064184ed1f9bfc655fc8e12cc66932eb21863f238510540e2c2d055ab"
-        },
-        {
-          "url": "https://github.com/viper-community/viper/releases/download/v0.2.21/update-v1.toml.sig",
-          "name": "update-v1.toml.sig",
-          "kind": "other",
-          "size": 129,
-          "sha256": "086429d3cc147f58ebe6e36741d4102a8641a598625d37cb811485de6eee73ea"
-        },
-        {
           "url": "https://github.com/viper-community/viper/releases/download/v0.2.21/viper-0.2.21-windows.zip",
           "name": "viper-0.2.21-windows.zip",
           "kind": "archive",
@@ -1545,6 +1531,20 @@
           "kind": "binary",
           "size": 5753344,
           "sha256": "b1360203e6a15595a3baba2ff75c5b9429293f0bcd49c0d9f047184b05db153a"
+        },
+        {
+          "url": "https://github.com/viper-community/viper/releases/download/v0.2.21/update-v1.toml.sig",
+          "name": "update-v1.toml.sig",
+          "kind": "other",
+          "size": 129,
+          "sha256": "086429d3cc147f58ebe6e36741d4102a8641a598625d37cb811485de6eee73ea"
+        },
+        {
+          "url": "https://github.com/viper-community/viper/releases/download/v0.2.21/update-v1.toml",
+          "name": "update-v1.toml",
+          "kind": "document",
+          "size": 876,
+          "sha256": "aaf367f064184ed1f9bfc655fc8e12cc66932eb21863f238510540e2c2d055ab"
         }
       ],
       "updated": "2026-12-03T02:23:38Z"
@@ -1701,18 +1701,18 @@
           "sha256": "4f8ed2bd2c6ea6a3b560642639472b765d08a6021b2148f063bfbb002ec6a3d4"
         },
         {
-          "url": "https://github.com/pablogonz12/ScarLight/releases/download/v11.14.12/SHA256SUMS.txt",
-          "name": "SHA256SUMS.txt",
-          "kind": "document",
-          "size": 275,
-          "sha256": "3074a7bf85451a5f5e6db79547506517e192292be0959169f9f108b95c4db24f"
-        },
-        {
           "url": "https://github.com/pablogonz12/ScarLight/releases/download/v11.14.12/vkd3d-proton-source.tar.gz",
           "name": "vkd3d-proton-source.tar.gz",
           "kind": "archive",
           "size": 40014027,
           "sha256": "075d10324d62832ea8d70c835313b4dc19910b81a521fff8efba273a12296a37"
+        },
+        {
+          "url": "https://github.com/pablogonz12/ScarLight/releases/download/v11.14.12/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "kind": "document",
+          "size": 275,
+          "sha256": "3074a7bf85451a5f5e6db79547506517e192292be0959169f9f108b95c4db24f"
         }
       ],
       "updated": "2026-12-03T06:19:55Z"
@@ -1769,13 +1769,6 @@
           "sha256": "00e3df65a567cbfc202f680581cddaf4be15a27563658fd633c7604c0d060be3"
         },
         {
-          "url": "https://github.com/ragetools/openrage/releases/download/v0.2.0/openrage-0.2.0-linux-x86_64.tar.gz.sha256",
-          "name": "openrage-0.2.0-linux-x86_64.tar.gz.sha256",
-          "kind": "other",
-          "size": 101,
-          "sha256": "7ade44fc81c3964483dca644f41ae3c3c624d1999bc82e6f6a396e67c035ddd5"
-        },
-        {
           "url": "https://github.com/ragetools/openrage/releases/download/v0.2.0/openrage-0.2.0-windows-x64.zip",
           "name": "openrage-0.2.0-windows-x64.zip",
           "kind": "archive",
@@ -1783,18 +1776,25 @@
           "sha256": "0633b85f68acd25ee7643c19adfbb73c0c30a5cf9fac6d1a364e8dc1305926fa"
         },
         {
-          "url": "https://github.com/ragetools/openrage/releases/download/v0.2.0/openrage-0.2.0-windows-x64.zip.sha256",
-          "name": "openrage-0.2.0-windows-x64.zip.sha256",
-          "kind": "other",
-          "size": 97,
-          "sha256": "48110627127f5b44e615a469191945260e63a3028299c3a6c018998bd6e20b9c"
-        },
-        {
           "url": "https://github.com/ragetools/openrage/releases/download/v0.2.0/openrage-mod-loader-0.2.0-windows-x64.zip",
           "name": "openrage-mod-loader-0.2.0-windows-x64.zip",
           "kind": "archive",
           "size": 217492,
           "sha256": "d3a4afa925a04793c74d8e68db8e84005b584da1407bd35bb816033cc1a83493"
+        },
+        {
+          "url": "https://github.com/ragetools/openrage/releases/download/v0.2.0/openrage-0.2.0-linux-x86_64.tar.gz.sha256",
+          "name": "openrage-0.2.0-linux-x86_64.tar.gz.sha256",
+          "kind": "other",
+          "size": 101,
+          "sha256": "7ade44fc81c3964483dca644f41ae3c3c624d1999bc82e6f6a396e67c035ddd5"
+        },
+        {
+          "url": "https://github.com/ragetools/openrage/releases/download/v0.2.0/openrage-0.2.0-windows-x64.zip.sha256",
+          "name": "openrage-0.2.0-windows-x64.zip.sha256",
+          "kind": "other",
+          "size": 97,
+          "sha256": "48110627127f5b44e615a469191945260e63a3028299c3a6c018998bd6e20b9c"
         },
         {
           "url": "https://github.com/ragetools/openrage/releases/download/v0.2.0/openrage-mod-loader-0.2.0-windows-x64.zip.sha256",
@@ -2045,18 +2045,18 @@
       "install": "download-asset",
       "artifacts": [
         {
-          "url": "https://github.com/Albotterin/AWC_from_RPF9_Extractor/releases/download/v2.16.0/AWC-Radio.apk",
-          "name": "AWC-Radio.apk",
-          "kind": "other",
-          "size": 404502,
-          "sha256": "f30e85ac5f69b8803ec46765230c54ebdc196a94e92ea66d2323424c84e8ed90"
-        },
-        {
           "url": "https://github.com/Albotterin/AWC_from_RPF9_Extractor/releases/download/v2.16.0/AWC-Tool-v2.16.0-win64.zip",
           "name": "AWC-Tool-v2.16.0-win64.zip",
           "kind": "archive",
           "size": 67267846,
           "sha256": "bba65482a923ae366e6f86bea5e2bfdf41c61a4e172945b2bec6baa4cd73f084"
+        },
+        {
+          "url": "https://github.com/Albotterin/AWC_from_RPF9_Extractor/releases/download/v2.16.0/AWC-Radio.apk",
+          "name": "AWC-Radio.apk",
+          "kind": "other",
+          "size": 404502,
+          "sha256": "f30e85ac5f69b8803ec46765230c54ebdc196a94e92ea66d2323424c84e8ed90"
         },
         {
           "url": "https://github.com/Albotterin/AWC_from_RPF9_Extractor/releases/download/v2.16.0/SHA256SUMS.txt",
@@ -2086,6 +2086,13 @@
       "install": "download-asset",
       "artifacts": [
         {
+          "url": "https://github.com/nineforge0/forge9/releases/download/v0.2.0/forge9-x86_64-pc-windows-msvc.exe",
+          "name": "forge9-x86_64-pc-windows-msvc.exe",
+          "kind": "binary",
+          "size": 3994112,
+          "sha256": "79ee07adcaaf0f7c6a4ef86db947c41c3b12b2e93e35eeaceba1a41529dca3a7"
+        },
+        {
           "url": "https://github.com/nineforge0/forge9/releases/download/v0.2.0/forge9-aarch64-apple-darwin",
           "name": "forge9-aarch64-apple-darwin",
           "kind": "other",
@@ -2098,13 +2105,6 @@
           "kind": "other",
           "size": 4409040,
           "sha256": "939ab6c8d0dc2ea4ac3003373995451c36207cc4efff33cff034cb793d0af75d"
-        },
-        {
-          "url": "https://github.com/nineforge0/forge9/releases/download/v0.2.0/forge9-x86_64-pc-windows-msvc.exe",
-          "name": "forge9-x86_64-pc-windows-msvc.exe",
-          "kind": "binary",
-          "size": 3994112,
-          "sha256": "79ee07adcaaf0f7c6a4ef86db947c41c3b12b2e93e35eeaceba1a41529dca3a7"
         },
         {
           "url": "https://github.com/nineforge0/forge9/releases/download/v0.2.0/forge9-x86_64-unknown-linux-gnu",
@@ -2387,41 +2387,6 @@
       "install": "download-asset",
       "artifacts": [
         {
-          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/SHA256SUMS",
-          "name": "SHA256SUMS",
-          "kind": "other",
-          "size": 1128,
-          "sha256": "d330cb9b4467009bd1802dd0d93daca93788f544333c32bcefd0097dba29fbd8"
-        },
-        {
-          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-0.2.1-cp38-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
-          "name": "vicerpf-0.2.1-cp38-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
-          "kind": "other",
-          "size": 649166,
-          "sha256": "3d3fb98025bc38b3fbddacbc6f8cff21c8e4db53ec340a7d719c643cc5ff00b3"
-        },
-        {
-          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-0.2.1-cp38-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
-          "name": "vicerpf-0.2.1-cp38-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
-          "kind": "other",
-          "size": 364499,
-          "sha256": "1476a94cad7f9c3c8748b129c180f701ff702ce49841cfd24720884534937b8f"
-        },
-        {
-          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-0.2.1-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
-          "name": "vicerpf-0.2.1-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
-          "kind": "other",
-          "size": 376881,
-          "sha256": "a0359280898485d185e86ead2b5ed5a3343942ee4cf3f5920fe1b8c0d6789433"
-        },
-        {
-          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-0.2.1-cp38-abi3-win_amd64.whl",
-          "name": "vicerpf-0.2.1-cp38-abi3-win_amd64.whl",
-          "kind": "other",
-          "size": 226828,
-          "sha256": "aa43359a47fafa2eeba569b477d4b514499096a95c876241ffd8c1d2feb0b708"
-        },
-        {
           "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-v0.2.1-linux-arm64.tar.gz",
           "name": "vicerpf-v0.2.1-linux-arm64.tar.gz",
           "kind": "archive",
@@ -2462,6 +2427,41 @@
           "kind": "archive",
           "size": 2142465,
           "sha256": "c6f8ee71d572982db82eebf5b9b96a2736f5ee0575f22b49610c24587577a8c4"
+        },
+        {
+          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/SHA256SUMS",
+          "name": "SHA256SUMS",
+          "kind": "other",
+          "size": 1128,
+          "sha256": "d330cb9b4467009bd1802dd0d93daca93788f544333c32bcefd0097dba29fbd8"
+        },
+        {
+          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-0.2.1-cp38-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
+          "name": "vicerpf-0.2.1-cp38-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
+          "kind": "other",
+          "size": 649166,
+          "sha256": "3d3fb98025bc38b3fbddacbc6f8cff21c8e4db53ec340a7d719c643cc5ff00b3"
+        },
+        {
+          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-0.2.1-cp38-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+          "name": "vicerpf-0.2.1-cp38-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+          "kind": "other",
+          "size": 364499,
+          "sha256": "1476a94cad7f9c3c8748b129c180f701ff702ce49841cfd24720884534937b8f"
+        },
+        {
+          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-0.2.1-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "name": "vicerpf-0.2.1-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "kind": "other",
+          "size": 376881,
+          "sha256": "a0359280898485d185e86ead2b5ed5a3343942ee4cf3f5920fe1b8c0d6789433"
+        },
+        {
+          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-0.2.1-cp38-abi3-win_amd64.whl",
+          "name": "vicerpf-0.2.1-cp38-abi3-win_amd64.whl",
+          "kind": "other",
+          "size": 226828,
+          "sha256": "aa43359a47fafa2eeba569b477d4b514499096a95c876241ffd8c1d2feb0b708"
         }
       ],
       "updated": "2026-12-03T05:39:47Z"
@@ -2961,13 +2961,6 @@
           "sha256": "473087e895765c414a7bdb9d4c758006f606e8040075e9f6c60479a00c511021"
         },
         {
-          "url": "https://github.com/breadbbbb/rpf9-explorer/releases/download/v1.4/rpf9-explorer-1.4-SHA256SUMS.txt",
-          "name": "rpf9-explorer-1.4-SHA256SUMS.txt",
-          "kind": "document",
-          "size": 599,
-          "sha256": "c0b7b20644e435a5892bb6db73d90173663dac3a4a71ed4f618a30496644159b"
-        },
-        {
           "url": "https://github.com/breadbbbb/rpf9-explorer/releases/download/v1.4/rpf9-explorer-1.4-source.zip",
           "name": "rpf9-explorer-1.4-source.zip",
           "kind": "archive",
@@ -2980,6 +2973,13 @@
           "kind": "archive",
           "size": 95851922,
           "sha256": "a43727ef46d62db361f11ac9d2315d4473277a8bdd0bdd745e23aa83fc59efe2"
+        },
+        {
+          "url": "https://github.com/breadbbbb/rpf9-explorer/releases/download/v1.4/rpf9-explorer-1.4-SHA256SUMS.txt",
+          "name": "rpf9-explorer-1.4-SHA256SUMS.txt",
+          "kind": "document",
+          "size": 599,
+          "sha256": "c0b7b20644e435a5892bb6db73d90173663dac3a4a71ed4f618a30496644159b"
         }
       ],
       "updated": "2026-11-24T07:58:59Z"
@@ -3404,13 +3404,6 @@
       "install": "download-asset",
       "artifacts": [
         {
-          "url": "https://github.com/voidgrain/vice-suite/releases/download/v1.4.1/SHA256SUMS.txt",
-          "name": "SHA256SUMS.txt",
-          "kind": "document",
-          "size": 257,
-          "sha256": "33c73280eff1b8d1cbb06d58c7c3703fe98f6069f5be010b85ec223b3bda0877"
-        },
-        {
           "url": "https://github.com/voidgrain/vice-suite/releases/download/v1.4.1/ViceSuiteAutoLoader.elf",
           "name": "ViceSuiteAutoLoader.elf",
           "kind": "other",
@@ -3430,6 +3423,13 @@
           "kind": "other",
           "size": 697816,
           "sha256": "aa793cb0c865128a41a6cc4ad2e1696c53f5bda0d0c593063f93f1f535c94b8d"
+        },
+        {
+          "url": "https://github.com/voidgrain/vice-suite/releases/download/v1.4.1/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "kind": "document",
+          "size": 257,
+          "sha256": "33c73280eff1b8d1cbb06d58c7c3703fe98f6069f5be010b85ec223b3bda0877"
         }
       ],
       "updated": "2026-12-01T18:39:08Z"
@@ -4001,18 +4001,18 @@
       "install": "download-asset",
       "artifacts": [
         {
-          "url": "https://github.com/rpatty-dev/PercyStar/releases/download/v1.7.1/PercyStar.exe",
-          "name": "PercyStar.exe",
-          "kind": "binary",
-          "size": 12017664,
-          "sha256": "adadddfeeea78747cf904718cb5bd6afe88227afd78bfe25b052ea74b880f59c"
-        },
-        {
           "url": "https://github.com/rpatty-dev/PercyStar/releases/download/v1.7.1/PercyStar_v1.7.1_Win64.zip",
           "name": "PercyStar_v1.7.1_Win64.zip",
           "kind": "archive",
           "size": 5758239,
           "sha256": "70b38a2d9909c7edd679f1ace96243ab9f4e3463b62e8c639a4b9bd97fd6bee5"
+        },
+        {
+          "url": "https://github.com/rpatty-dev/PercyStar/releases/download/v1.7.1/PercyStar.exe",
+          "name": "PercyStar.exe",
+          "kind": "binary",
+          "size": 12017664,
+          "sha256": "adadddfeeea78747cf904718cb5bd6afe88227afd78bfe25b052ea74b880f59c"
         }
       ],
       "updated": "2026-11-29T15:27:54Z"
