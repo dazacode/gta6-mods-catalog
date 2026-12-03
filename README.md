@@ -12,7 +12,7 @@ As of the last build, the honest answer for most marketplace rows is **no**. Tha
 
 ## Read this first
 
-GTA VI shipped on PS5 and Xbox Series on 19 November 2026. There is **no PC build**, no official mod support, and no Script Hook. What exists:
+GTA VI shipped on PS5 and Xbox Series on 19 November 2026 (ModLand's game card claims 11/24/2025 — a site data error). There is **no PC build**, no official mod support, and no Script Hook. What exists:
 
 - **PS5 jailbreak patches** (60 fps unlock, frame generation, weather fix, first-person camera, mouse-and-keyboard) — these are real and are the only mods running against retail game code.
 - **PC "ports"** — recompilation/compatibility projects that run the Xbox build on Windows, plus mod SDKs and menus built on top of them.
@@ -32,7 +32,7 @@ Consequences for consumers: `status` and `risk.grade` are the two fields that ma
 | `data/duplicates.json` | Merge decisions | Dedupe audits |
 | `data/sources.json` | What each source actually gave | Source assessment |
 | `data/manual.json` | Hand-verified evidence | Human overrides |
-| `data/vt.json` | VirusTotal lookups by hash | Scanner results |
+| `data/vt.json` | VirusTotal lookups by hash — currently all `unscanned`, no API key was set | Scanner results |
 | `data/raw/` | Crawl output and saved HTML | Audit trail |
 | `schema/` | JSON Schema for both public files | Validation |
 | `docs/` | Method, scoring, feed contract, source notes | Before you trust anything |
