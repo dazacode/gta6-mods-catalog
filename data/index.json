@@ -1,0 +1,5209 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-03T00:00:00Z",
+  "note": "Slim launcher feed. Full records in catalog.json; verify artifacts by sha256.",
+  "entries": [
+    {
+      "id": "mod-boykopovar-anyps5",
+      "name": "AnyPS5",
+      "summary": "Tool for automatic PS5 executables porting to Linux and Windows",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "ps5-jailbreak",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-2.0",
+      "version": "v0.1.5",
+      "repo": "https://github.com/boykopovar/AnyPS5",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/INPUT_MAPPING.md",
+          "name": "INPUT_MAPPING.md",
+          "kind": "document",
+          "size": 16885,
+          "sha256": "33dee7935a5494f946ed029498621d6aabd92e08b970637a4e1a3606d2a49d38"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/prx-headers-v0.1.5.tar.gz",
+          "name": "prx-headers-v0.1.5.tar.gz",
+          "kind": "archive",
+          "size": 636923,
+          "sha256": "71de5cc1039a523db51e88daabff01f3beda8f79f03c4a770af64dc045234b39"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/prx-headers-v0.1.5.zip",
+          "name": "prx-headers-v0.1.5.zip",
+          "kind": "archive",
+          "size": 932867,
+          "sha256": "adff10ac0945ae837c12c8edbf7664c2415c024a9172a093a1305d19682f0503"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/prx-linux-unpatched-v0.1.5.tar.gz",
+          "name": "prx-linux-unpatched-v0.1.5.tar.gz",
+          "kind": "archive",
+          "size": 120973474,
+          "sha256": "6c3264ac61f97485c951e2f64b8562a1fc08ae3c78e8b61bfa1b69a90362147a"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/prx-linux-unpatched-v0.1.5.zip",
+          "name": "prx-linux-unpatched-v0.1.5.zip",
+          "kind": "archive",
+          "size": 121324414,
+          "sha256": "85d976b3d8a3a03738e421eea615d931610c839b6c8a97cb25cb86c734f60140"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/prx-linux-v0.1.5.tar.gz",
+          "name": "prx-linux-v0.1.5.tar.gz",
+          "kind": "archive",
+          "size": 121045221,
+          "sha256": "b2769731214e0315d70ad682cd1ded1433d754f9e5286290dfdc768b43caff37"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/prx-linux-v0.1.5.zip",
+          "name": "prx-linux-v0.1.5.zip",
+          "kind": "archive",
+          "size": 121372241,
+          "sha256": "162272f6bcc134343e38390529e3e6ccd060be9870ba99a12c48ee02602fdfba"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/prx-windows-unpatched-v0.1.5.tar.gz",
+          "name": "prx-windows-unpatched-v0.1.5.tar.gz",
+          "kind": "archive",
+          "size": 119352491,
+          "sha256": "231848612080ed9ae2fc7cf990fd3a2c68dbf976ec3e9fb5e2f5075cf56a9d10"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/prx-windows-unpatched-v0.1.5.zip",
+          "name": "prx-windows-unpatched-v0.1.5.zip",
+          "kind": "archive",
+          "size": 119524652,
+          "sha256": "56badf93fc5bd61ac38039873c0f341b0f6aebcd8de3c9d0967199630263b0e6"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/prx-windows-v0.1.5.tar.gz",
+          "name": "prx-windows-v0.1.5.tar.gz",
+          "kind": "archive",
+          "size": 114679476,
+          "sha256": "34bbd1df477f43271e55d1d527c00733909c107163f9be53f933da838d92904d"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/prx-windows-v0.1.5.zip",
+          "name": "prx-windows-v0.1.5.zip",
+          "kind": "archive",
+          "size": 114702577,
+          "sha256": "d026931807f977d9ce21d07bcecd8dd229e652ec849414ac69cefcab4cc96a57"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/README.ca.md",
+          "name": "README.ca.md",
+          "kind": "document",
+          "size": 3771,
+          "sha256": "c164cbded362cd9e489bb21dd68e24732b50d784de712944f00831205c1d392d"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/README.es.md",
+          "name": "README.es.md",
+          "kind": "document",
+          "size": 3833,
+          "sha256": "c42cb5140e7c0e829cfbeadf656b0ec106e2f0d5b06d0e75e3e0d2e8cb66bf4b"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/README.id.md",
+          "name": "README.id.md",
+          "kind": "document",
+          "size": 3589,
+          "sha256": "aa121a0b602e5add76be858445f69fa7385f846ef1342c94ce197fe5ef289575"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/README.it.md",
+          "name": "README.it.md",
+          "kind": "document",
+          "size": 3830,
+          "sha256": "b0eb5aa713112985fc61ff5079165070d2d0ecd7270a7b634303d717e555ad71"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/README.pl.md",
+          "name": "README.pl.md",
+          "kind": "document",
+          "size": 3888,
+          "sha256": "a77c1323f4019e8d81bfe6f52d80b1972e68066cd3c643d297ac38da57036951"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/README.pt-BR.md",
+          "name": "README.pt-BR.md",
+          "kind": "document",
+          "size": 3714,
+          "sha256": "cb984d8900f795dcd49da57a26ae79a204b3f6a00ff4f1248d7ac0ac309594be"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/README.ru.md",
+          "name": "README.ru.md",
+          "kind": "document",
+          "size": 5366,
+          "sha256": "d0d93ead850736ba89dd740cf7544848295f232de72bbf1a7e18bdee7c2d94f1"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/README.zh-CN.md",
+          "name": "README.zh-CN.md",
+          "kind": "document",
+          "size": 3325,
+          "sha256": "b8381623701cfc438bcacd2409c43dec48cbbef3cc2868a17695445b3520c1d5"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/release-notes.md",
+          "name": "release-notes.md",
+          "kind": "document",
+          "size": 185321,
+          "sha256": "05ac9f2b1934b82f2666eb5d91edfd7ffaeb467cae1f18df8e484b8caa476a72"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/relinker-v0.1.5",
+          "name": "relinker-v0.1.5",
+          "kind": "other",
+          "size": 5325632,
+          "sha256": "6501ce4f4f28b26ebeebd34b79b84dbcd10a0ffdf331d21a766006d49e2e2bd1"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/relinker-v0.1.5.exe",
+          "name": "relinker-v0.1.5.exe",
+          "kind": "binary",
+          "size": 5896022,
+          "sha256": "541fa50fb7255be93111b72ebe5c320f3ccb936905f8f522914f233177ca17e7"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/run-report.md",
+          "name": "run-report.md",
+          "kind": "document",
+          "size": 11953,
+          "sha256": "b8dc2d6fa2ca8ba2dd5fb8e62f7c76ef380d9bedca7e692ca3549fc8e1c9b666"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/USAGE.md",
+          "name": "USAGE.md",
+          "kind": "document",
+          "size": 128395,
+          "sha256": "68fbb88e184acf41dc36003e7e140d05dce1d6bf98fcaaa6e58acb7a7d36e3dd"
+        },
+        {
+          "url": "https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/web-v0.1.5.zip",
+          "name": "web-v0.1.5.zip",
+          "kind": "archive",
+          "size": 484935,
+          "sha256": "771415871834fda464672456924a8a532c9b209c4e1c3fd84a736e8b0cc3fab9"
+        }
+      ],
+      "updated": "2026-12-03T07:41:31Z"
+    },
+    {
+      "id": "mod-readmet3xt-lab-foxhound",
+      "name": "foxhound",
+      "summary": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v0.8.2",
+      "repo": "https://github.com/readmet3xt-lab/foxhound",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/readmet3xt-lab/foxhound/releases/download/v0.8.2/foxhound-windows-x64.zip",
+          "name": "foxhound-windows-x64.zip",
+          "kind": "archive",
+          "size": 4517431,
+          "sha256": "cef02b7ced6347a59dde0e3088c14bb6e6255034d0451a3121804261908b72ee"
+        }
+      ],
+      "updated": "2026-12-02T10:25:43Z"
+    },
+    {
+      "id": "mod-r0y00-xbox2windows",
+      "name": "Xbox2Windows",
+      "summary": "Static recompilation research for Xbox Series X|S software on x64 Windows, with source-built CPU and GPU tests. Full-game startup is unverified.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": "gpu-check-v0.1.0",
+      "repo": "https://github.com/R0Y00/Xbox2Windows",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/R0Y00/Xbox2Windows/releases/download/gpu-check-v0.1.0/Xbox2Windows-GpuCheck-win-x64.zip",
+          "name": "Xbox2Windows-GpuCheck-win-x64.zip",
+          "kind": "archive",
+          "size": 187311,
+          "sha256": "cc489a34bb0d3b8af8bb4e3ce0bc9d09cfa100183da204b69784e1ac9fb9c8b9"
+        },
+        {
+          "url": "https://github.com/R0Y00/Xbox2Windows/releases/download/gpu-check-v0.1.0/Xbox2Windows-GpuCheck-win-x64.zip.sha256",
+          "name": "Xbox2Windows-GpuCheck-win-x64.zip.sha256",
+          "kind": "other",
+          "size": 101,
+          "sha256": "ea8064811e46907842b0e5bf8835c6d8bca83c7959e850a3c52877d54984ea2c"
+        }
+      ],
+      "updated": "2026-12-03T08:06:09Z"
+    },
+    {
+      "id": "mod-zortos293-xsemu",
+      "name": "XSEmu",
+      "summary": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v0.4.0",
+      "repo": "https://github.com/zortos293/XSEmu",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/zortos293/XSEmu/releases/download/v0.4.0/xsemu-manifest.json",
+          "name": "xsemu-manifest.json",
+          "kind": "document",
+          "size": 284,
+          "sha256": "ab4f847bd1d597d5be5e659891d1600434233e6e7b98c90109cec0a1588325ea"
+        },
+        {
+          "url": "https://github.com/zortos293/XSEmu/releases/download/v0.4.0/XSEmuLauncher-windows.zip",
+          "name": "XSEmuLauncher-windows.zip",
+          "kind": "archive",
+          "size": 46212203,
+          "sha256": "fbbe0bd80bc1c29bf3fdc4e1dd96cae61d75cf09209f6d5863e45b007bf8fb6f"
+        }
+      ],
+      "updated": "2026-12-03T08:56:59Z"
+    },
+    {
+      "id": "mod-doubleghosty-cool-fox",
+      "name": "cool_fox",
+      "summary": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v2026.12.02.01",
+      "repo": "https://github.com/DoubleGhosty/cool_fox",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/DoubleGhosty/cool_fox/releases/download/v2026.12.02.01/cool_fox-windows-x64.zip",
+          "name": "cool_fox-windows-x64.zip",
+          "kind": "archive",
+          "size": 4429414,
+          "sha256": "06d6e10d9ba797cf5349b4b36ad27b39645ff4955553215e007092b9e22499ee"
+        },
+        {
+          "url": "https://github.com/DoubleGhosty/cool_fox/releases/download/v2026.12.02.01/cool_fox-windows-x64.zip.sha256",
+          "name": "cool_fox-windows-x64.zip.sha256",
+          "kind": "other",
+          "size": 90,
+          "sha256": "7a0ee7728ba6a6c1a9769db906f26146ff22825d4e526617924ee656c67200c2"
+        }
+      ],
+      "updated": "2026-12-02T14:17:36Z"
+    },
+    {
+      "id": "mod-eikkapine-jaxe",
+      "name": "jaxe",
+      "summary": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v2026.12.03.1",
+      "repo": "https://github.com/eikkapine/jaxe",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/eikkapine/jaxe/releases/download/v2026.12.03.1/jaxe-amd-v2026.12.03.1.zip",
+          "name": "jaxe-amd-v2026.12.03.1.zip",
+          "kind": "archive",
+          "size": 61295057,
+          "sha256": "7ad9a0b3289ef9cb31a3d2046e329272b3ee6708798a467f1fa1651d41d5afa1"
+        },
+        {
+          "url": "https://github.com/eikkapine/jaxe/releases/download/v2026.12.03.1/jaxe-nvidia-v2026.12.03.1.zip",
+          "name": "jaxe-nvidia-v2026.12.03.1.zip",
+          "kind": "archive",
+          "size": 7037002,
+          "sha256": "8c7e7def75194e66e50d6bf7bfa4a9718470f3d6637fe8fd62e0f03963c725d2"
+        }
+      ],
+      "updated": "2026-12-03T03:10:15Z"
+    },
+    {
+      "id": "mod-isaac-btw-americaslauncher",
+      "name": "AmericasLauncher",
+      "summary": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
+      "kind": "launcher",
+      "category": "tools",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v2.1.1",
+      "repo": "https://github.com/isaac-btw/AmericasLauncher",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/isaac-btw/AmericasLauncher/releases/download/v2.1.1/AmericasLauncher-v2.1.1-win-x64.zip",
+          "name": "AmericasLauncher-v2.1.1-win-x64.zip",
+          "kind": "archive",
+          "size": 68367641,
+          "sha256": "dd56970cd6f77df2e9f3a16484948b4febdaebe1d13a4a683811872862424821"
+        }
+      ],
+      "updated": "2026-12-03T06:16:06Z"
+    },
+    {
+      "id": "mod-stellarr-studio-kelvaroq",
+      "name": "kelvaroq",
+      "summary": "Experimental Xbox Series compatibility runtime for Windows x64, built in Rust.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v0.2.0",
+      "repo": "https://github.com/stellarr-studio/kelvaroq",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/stellarr-studio/kelvaroq/releases/download/v0.2.0/Kelvaroq-0.2.0-windows-x64.zip",
+          "name": "Kelvaroq-0.2.0-windows-x64.zip",
+          "kind": "archive",
+          "size": 31856767,
+          "sha256": "c2f99a3cdaab06bcf025d0f5a1b0c25143dd8ce7edfd4362edbfd84f9d1d5885"
+        }
+      ],
+      "updated": "2026-12-01T19:11:32Z"
+    },
+    {
+      "id": "mod-hsgod-ps5-fpsunlocker-gta6",
+      "name": "ps5-fpsunlocker-gta6",
+      "summary": "Unlock FPS, enable FrameGen and fix Weather on Vice City for jailbroken PS5, better than ever before [.elf]",
+      "kind": "patch",
+      "category": "scripts",
+      "targets": [
+        "ps5-jailbreak"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v1.32",
+      "repo": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.32/GTAVI.UnlockFPS_v1.32.elf",
+          "name": "GTAVI.UnlockFPS_v1.32.elf",
+          "kind": "other",
+          "size": 189256,
+          "sha256": "4bd91739f26f1ac02bd8ca89ff2daccf1131e7b15ef500e7b3c8a62bde320992"
+        }
+      ],
+      "updated": "2026-12-03T08:45:08Z"
+    },
+    {
+      "id": "mod-reterrydavis-revictory",
+      "name": "ReVIctory",
+      "summary": null,
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v0.2.0",
+      "repo": "https://github.com/ReTerryDavis/ReVIctory",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/ReTerryDavis/ReVIctory/releases/download/v0.2.0/victory.exe",
+          "name": "victory.exe",
+          "kind": "binary",
+          "size": 176126464,
+          "sha256": "8917d22f96a79d244a87010bce5688e79e8937824cfdfb141914802b556fbbf6"
+        },
+        {
+          "url": "https://github.com/ReTerryDavis/ReVIctory/releases/download/v0.2.0/victory.pdb",
+          "name": "victory.pdb",
+          "kind": "other",
+          "size": 52555776,
+          "sha256": "9a0f570fc05fb17c72ec2e321fa1f35e6a6359ffc1aa3100dd7de41c1c0088e5"
+        }
+      ],
+      "updated": "2026-12-03T07:38:53Z"
+    },
+    {
+      "id": "mod-keel62155-victoryunified",
+      "name": "VIctoryUnified",
+      "summary": "An enhanced fork of VIctory, combining performance optimizations, improved NVIDIA compatibility, advanced shader translation, and rendering fixes from multiple community projects.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "5.0.2",
+      "repo": "https://github.com/Keel62155/VIctoryUnified",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/Keel62155/VIctoryUnified/releases/download/5.0.2/VIctoryUnified.5.0.2.zip",
+          "name": "VIctoryUnified.5.0.2.zip",
+          "kind": "archive",
+          "size": 10245263,
+          "sha256": "cac5d44a2bf09da999201a9c3cf966f0454b651e0cf6519bf6c53f6cc18a9588"
+        }
+      ],
+      "updated": "2026-11-29T17:35:00Z"
+    },
+    {
+      "id": "mod-tshadofr-leila",
+      "name": "Leila",
+      "summary": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
+      "kind": "launcher",
+      "category": "tools",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v1.0.0",
+      "repo": "https://github.com/tshadofr/Leila",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/tshadofr/Leila/releases/download/v1.0.0/leila.exe",
+          "name": "leila.exe",
+          "kind": "binary",
+          "size": 49740288,
+          "sha256": "c79e0264a17807e407ba15d8a8f05d6329b3418352e32e7afc8fcea902190b08"
+        }
+      ],
+      "updated": "2026-12-02T00:51:16Z"
+    },
+    {
+      "id": "mod-lilpez-lpz-framegen",
+      "name": "LPZ-Framegen",
+      "summary": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard",
+      "kind": "patch",
+      "category": "scripts",
+      "targets": [
+        "ps5-jailbreak"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v1.3.1",
+      "repo": "https://github.com/Lilpez/LPZ-Framegen",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.1/LPZ-Lossless-Builder.zip",
+          "name": "LPZ-Lossless-Builder.zip",
+          "kind": "archive",
+          "size": 2035444,
+          "sha256": "0a6bca1f30f552fba153819626eb58c24945b1c8cc6fb0c4e429d5cdcc6cc425"
+        },
+        {
+          "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.1/lpz_framegen.elf",
+          "name": "lpz_framegen.elf",
+          "kind": "other",
+          "size": 4915616,
+          "sha256": "7d9d2e454d90d6eb76488b67c1369942edaff8e829d6737ef3fbf8db7bb74ae5"
+        }
+      ],
+      "updated": "2026-12-02T12:29:22Z"
+    },
+    {
+      "id": "mod-swordpdf-ps5-mvfg",
+      "name": "ps5-mvfg",
+      "summary": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "ps5-jailbreak"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v0.8",
+      "repo": "https://github.com/Swordpdf/ps5-mvfg",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/auto-baseps5.elf",
+          "name": "auto-baseps5.elf",
+          "kind": "other",
+          "size": 22370072,
+          "sha256": "31599d196855e5ce5c8e1bf7ca1edb0b0296d5866d39f899d6e909d1985339d4"
+        },
+        {
+          "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/auto-mvfg120.elf",
+          "name": "auto-mvfg120.elf",
+          "kind": "other",
+          "size": 22370072,
+          "sha256": "0e11382f54fe54ef715c71aff9113c8cc4cc601d9c8a5240fa45304d3ce5933f"
+        },
+        {
+          "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/baseps5.elf",
+          "name": "baseps5.elf",
+          "kind": "other",
+          "size": 22236456,
+          "sha256": "ef8ab11672fcea4b09a0cbfb22f6415a7c56b5f522b68cb0687a2b2609487796"
+        },
+        {
+          "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/fwprobe.elf",
+          "name": "fwprobe.elf",
+          "kind": "other",
+          "size": 111912,
+          "sha256": "72b5fb404e595b0f25fc13c9524ce17d6279023970b9fc03459914dbaa969aef"
+        },
+        {
+          "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/lsfg60.elf",
+          "name": "lsfg60.elf",
+          "kind": "other",
+          "size": 21338384,
+          "sha256": "2e52a653672dc01b46bdb2a669976b63142bced641b30028666a25a9d1dedcc3"
+        },
+        {
+          "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/mvfg120.elf",
+          "name": "mvfg120.elf",
+          "kind": "other",
+          "size": 22236456,
+          "sha256": "fbe669cff4906a026ff5814d5ba124a5f446883fd61825562731e88d52fbcf2c"
+        }
+      ],
+      "updated": "2026-12-03T03:59:55Z"
+    },
+    {
+      "id": "mod-rparagon-launcher-do-rafa",
+      "name": "Launcher-do-rafa",
+      "summary": "Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das releases). Não inclui arquivos do jogo.",
+      "kind": "launcher",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "NOASSERTION",
+      "version": "launcher-v3.0.90",
+      "repo": "https://github.com/RParagon/Launcher-do-rafa",
+      "trust": "A",
+      "risk": 10,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/RParagon/Launcher-do-rafa/releases/download/launcher-v3.0.90/LauncherDoRafa-linux-x64",
+          "name": "LauncherDoRafa-linux-x64",
+          "kind": "other",
+          "size": 108399498,
+          "sha256": "177fd486fcb07c6a58464cee57cdc115ba03adf99730f7fc9175c956370c5e2d"
+        },
+        {
+          "url": "https://github.com/RParagon/Launcher-do-rafa/releases/download/launcher-v3.0.90/LauncherDoRafa.exe",
+          "name": "LauncherDoRafa.exe",
+          "kind": "binary",
+          "size": 109125085,
+          "sha256": "100ef8edef3a6d8ab9656ee8c231a65d4b054f78729c5365c4f508aea219de8b"
+        },
+        {
+          "url": "https://github.com/RParagon/Launcher-do-rafa/releases/download/launcher-v3.0.90/LauncherDoRafa.exe.sha256",
+          "name": "LauncherDoRafa.exe.sha256",
+          "kind": "other",
+          "size": 85,
+          "sha256": "0a0588812ecf33e80cb081b4fb7565dc3b0fd6e148934840873fb982ffef603f"
+        }
+      ],
+      "updated": "2026-12-03T07:38:32Z"
+    },
+    {
+      "id": "mod-sandbar-developer-victory-sandbar",
+      "name": "VIctory-SandBar",
+      "summary": "VIctory continued: a unified-memory / resizable-BAR memory model for running an Xbox Series title on PC (D3D12)",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v0.3.1",
+      "repo": "https://github.com/SandBar-developer/VIctory-SandBar",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/SandBar-developer/VIctory-SandBar/releases/download/v0.3.1/VIctory-SandBar-0.3.1-d16230da.zip",
+          "name": "VIctory-SandBar-0.3.1-d16230da.zip",
+          "kind": "archive",
+          "size": 7864558,
+          "sha256": "6b1806b97a2add033956f7943fc260f04930e66b3672101d52a117ef0c3e388e"
+        }
+      ],
+      "updated": "2026-12-03T07:30:21Z"
+    },
+    {
+      "id": "mod-sammwyy-xvalkyrie",
+      "name": "xvalkyrie",
+      "summary": "Xbox One (Durango) & Series X|S (Scarlett) compatibility layer & shader translator for Windows and Linux",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "0.1.0",
+      "repo": "https://github.com/sammwyy/xvalkyrie",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/sammwyy/xvalkyrie/releases/download/0.1.0/XValkyrie-Linux-x86_64-Portable.tar.gz",
+          "name": "XValkyrie-Linux-x86_64-Portable.tar.gz",
+          "kind": "archive",
+          "size": 3142733,
+          "sha256": "6b781f3d216ce4d09f02a8f734df082e2b555bbf59882d6799e29679aef50c8c"
+        },
+        {
+          "url": "https://github.com/sammwyy/xvalkyrie/releases/download/0.1.0/XValkyrie-Win-x86_64-Portable.zip",
+          "name": "XValkyrie-Win-x86_64-Portable.zip",
+          "kind": "archive",
+          "size": 18315966,
+          "sha256": "ca819a7ae293a23e95059b5323a4cf3c88c2fde2b2c951a192eaf9b9f89864c6"
+        },
+        {
+          "url": "https://github.com/sammwyy/xvalkyrie/releases/download/0.1.0/XValkyrie-Win-x86_64.msi",
+          "name": "XValkyrie-Win-x86_64.msi",
+          "kind": "binary",
+          "size": 14663680,
+          "sha256": "3d5c8c5f853a6b406e4c687abc6a6e42b687f2b6eb394e8b53ed4f49c6c852fe"
+        }
+      ],
+      "updated": "2026-11-30T01:52:28Z"
+    },
+    {
+      "id": "mod-kemerd-broadside-rt",
+      "name": "Broadside-RT",
+      "summary": "The best performing NVIDIA native Xbox Series builds with ray-tracing, ray-reconstruction, 32:9 ultrawide, Nvidia Reflex, HDR10, DLSS, frame generation up to 6x, a one-click launcher, and real crash reports. DLSS5 soon.",
+      "kind": "launcher",
+      "category": "tools",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "rt-test-14",
+      "repo": "https://github.com/Kemerd/Broadside-RT",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/Kemerd/Broadside-RT/releases/download/rt-test-14/Broadside-RT-test-14.zip",
+          "name": "Broadside-RT-test-14.zip",
+          "kind": "archive",
+          "size": 14716207,
+          "sha256": "3d5f9120950b68068f6695fa965d9ea3addc50173639605dc10a0267938afc66"
+        }
+      ],
+      "updated": "2026-12-02T09:17:23Z"
+    },
+    {
+      "id": "mod-kemerd-broadside-rt-2",
+      "name": "Broadside-RT",
+      "summary": "The best performing NVIDIA native Xbox Series builds with ray-tracing, ray-reconstruction, 32:9 ultrawide, Nvidia Reflex, HDR10, DLSS, frame generation up to 6x, a one-click launcher, and real crash reports. DLSS5 soon.",
+      "kind": "launcher",
+      "category": "tools",
+      "targets": [
+        "ps5-jailbreak",
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "rt-test-14",
+      "repo": "https://github.com/Kemerd/Broadside-RT",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/Kemerd/Broadside-RT/releases/download/rt-test-14/Broadside-RT-test-14.zip",
+          "name": "Broadside-RT-test-14.zip",
+          "kind": "archive",
+          "size": 14716207,
+          "sha256": "3d5f9120950b68068f6695fa965d9ea3addc50173639605dc10a0267938afc66"
+        }
+      ],
+      "updated": "2026-12-02T09:17:23Z"
+    },
+    {
+      "id": "mod-holdmysocks-sixng",
+      "name": "SixNG",
+      "summary": "Asset extractor for your own GTA VI install (Xbox Series, RPF9): CLI and desktop app; models to glTF, textures, map data. GPL-3.0.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v0.31.5",
+      "repo": "https://github.com/holdmysocks/SixNG",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/holdmysocks/SixNG/releases/download/v0.31.5/SixNG-v0.31.5-linux-x64.tar.gz",
+          "name": "SixNG-v0.31.5-linux-x64.tar.gz",
+          "kind": "archive",
+          "size": 29211961,
+          "sha256": "effb7422e155245a927eb2814d4df04b9ecfef9ac2d8b37143d7cca7d845afe0"
+        },
+        {
+          "url": "https://github.com/holdmysocks/SixNG/releases/download/v0.31.5/SixNG-v0.31.5-macos-universal.tar.gz",
+          "name": "SixNG-v0.31.5-macos-universal.tar.gz",
+          "kind": "archive",
+          "size": 48951251,
+          "sha256": "bd1372a3fba4c1d815a09f3871cf353279d672eaf57b910d24063551b3ce610e"
+        },
+        {
+          "url": "https://github.com/holdmysocks/SixNG/releases/download/v0.31.5/SixNG-v0.31.5-windows-x64.zip",
+          "name": "SixNG-v0.31.5-windows-x64.zip",
+          "kind": "archive",
+          "size": 25621628,
+          "sha256": "82ec1abf7a0deccbffd2c8ea14e07605cb1189329d95196268f2db17db30d232"
+        }
+      ],
+      "updated": "2026-12-03T08:05:38Z"
+    },
+    {
+      "id": "mod-monte-alt-vesper",
+      "name": "vesper",
+      "summary": "AMD Radeon (RDNA 2+) Windows x64 DirectX 12 compatibility and renderer-porting runtime for Xbox Series titles, written in Rust. Native 1440p first.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v0.9.2",
+      "repo": "https://github.com/monte-alt/vesper",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/monte-alt/vesper/releases/download/v0.9.2/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "kind": "document",
+          "size": 252,
+          "sha256": "5d1c3ac6d803c3eef54d97a299ab9f8f8890fef3996d906f329f56cb4aec5b55"
+        },
+        {
+          "url": "https://github.com/monte-alt/vesper/releases/download/v0.9.2/Vesper-v0.9.2-win64.zip",
+          "name": "Vesper-v0.9.2-win64.zip",
+          "kind": "archive",
+          "size": 14560816,
+          "sha256": "7a2a303dc4cc07efd345448353ca6b57b3e6a47f96be93906dcac52f0cbc0f6a"
+        },
+        {
+          "url": "https://github.com/monte-alt/vesper/releases/download/v0.9.2/vesper.exe",
+          "name": "vesper.exe",
+          "kind": "binary",
+          "size": 15645696,
+          "sha256": "353afcabe7e06317509c9e611c1abac1ae83575852b2f4bed638ab7660770a92"
+        },
+        {
+          "url": "https://github.com/monte-alt/vesper/releases/download/v0.9.2/VesperLauncher.exe",
+          "name": "VesperLauncher.exe",
+          "kind": "binary",
+          "size": 20694016,
+          "sha256": "f7fd8c406895640c9810f8c84b54d880b3dae3e72adb5181ab478608a8f01531"
+        }
+      ],
+      "updated": "2026-12-02T21:07:21Z"
+    },
+    {
+      "id": "mod-tolimanl-victory-hydra",
+      "name": "VIctory-Hydra",
+      "summary": "Unified multi-fork VIctory D3D12 runtime & shader recompiler for GTA 6 Xbox Series recompilation — combining cool_fox, Neptune_VI, fxceless, Vice-Tay & community fixes for NVIDIA RTX / AMD.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "stage18",
+      "repo": "https://github.com/ToLIManl/VIctory-Hydra",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/ToLIManl/VIctory-Hydra/releases/download/stage18/VIctory-Hydra-v2.1-Stage18.zip",
+          "name": "VIctory-Hydra-v2.1-Stage18.zip",
+          "kind": "archive",
+          "size": 6856147,
+          "sha256": "0d1651b85b38842fe889b4f8090e8faf0e38180a170a81ad0fce7c33249a76d7"
+        }
+      ],
+      "updated": "2026-12-03T01:49:20Z"
+    },
+    {
+      "id": "mod-luckyhead11-vicelauncher",
+      "name": "ViceLauncher",
+      "summary": "Launcher for the public GTA VI PC port projects tracked at portwatch-vi.xyz. Installs, builds and runs them against your own game copy in a separate workspace, with presets, saves and run reports. Windows (WPF) and Linux (GTK 4 + Proton); contains no game files.",
+      "kind": "launcher",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "Apache-2.0",
+      "version": "v2.1.2",
+      "repo": "https://github.com/LuckyHead11/ViceLauncher",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/SHA256SUMS-win-2.1.2.txt",
+          "name": "SHA256SUMS-win-2.1.2.txt",
+          "kind": "document",
+          "size": 201,
+          "sha256": "0a3ecec054bdaf78d102339c67b995adafc12a83015e328cd6df076e7afd84fa"
+        },
+        {
+          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-2.1.2-linux-x86_64-SHA256SUMS.txt",
+          "name": "ViceLauncher-2.1.2-linux-x86_64-SHA256SUMS.txt",
+          "kind": "document",
+          "size": 518,
+          "sha256": "759930bdd7fbea3c54971eaf680c11530193d70f5974ef04e10da960ce347614"
+        },
+        {
+          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-2.1.2-linux-x86_64.AppImage",
+          "name": "ViceLauncher-2.1.2-linux-x86_64.AppImage",
+          "kind": "binary",
+          "size": 1202680,
+          "sha256": "e73dc123b0ace7142de9de300778d42a7a1af5dcde77fc0f129a31fe0d4be341"
+        },
+        {
+          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-2.1.2-linux-x86_64.deb",
+          "name": "ViceLauncher-2.1.2-linux-x86_64.deb",
+          "kind": "other",
+          "size": 229054,
+          "sha256": "d2019ecd3a68d5b1e9049dfb099e01fd20c83972a73dda3d5d7d50b75a877670"
+        },
+        {
+          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-2.1.2-linux-x86_64.rpm",
+          "name": "ViceLauncher-2.1.2-linux-x86_64.rpm",
+          "kind": "other",
+          "size": 306340,
+          "sha256": "1760b0611fb762325c151d46852fb7fb90e9dd281bbedc05fe473fb68508f828"
+        },
+        {
+          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-2.1.2-linux-x86_64.tar.gz",
+          "name": "ViceLauncher-2.1.2-linux-x86_64.tar.gz",
+          "kind": "archive",
+          "size": 277492,
+          "sha256": "2af4c09d5f43e2f8ffb4aaa926c00b4bfea28d0ac523cb628bcb9f76d7c04af4"
+        },
+        {
+          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-2.1.2-linux-x86_64.zip",
+          "name": "ViceLauncher-2.1.2-linux-x86_64.zip",
+          "kind": "archive",
+          "size": 329461,
+          "sha256": "ee20338a9127cd4cd66284aa10317ede239b3c41a1599309e5aa57e508a3499f"
+        },
+        {
+          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-2.1.2-portable-win-x64.zip",
+          "name": "ViceLauncher-2.1.2-portable-win-x64.zip",
+          "kind": "archive",
+          "size": 59149415,
+          "sha256": "014e6dfa4a3107bff8933b43bf8b8e94e6eaf47e3b8ac7a37dfe535d35805859"
+        },
+        {
+          "url": "https://github.com/LuckyHead11/ViceLauncher/releases/download/v2.1.2/ViceLauncher-Setup-2.1.2.exe",
+          "name": "ViceLauncher-Setup-2.1.2.exe",
+          "kind": "binary",
+          "size": 45081557,
+          "sha256": "e1932c9ab776b81deaa1c369bb6bce985948e5134056bd98c383a70d3e77dc87"
+        }
+      ],
+      "updated": "2026-12-03T05:04:30Z"
+    },
+    {
+      "id": "mod-californiaalmonds-openscarlett",
+      "name": "OpenScarlett",
+      "summary": "Open-source MIT C++20 Xbox Series X|S (Scarlett) translation layer for Windows 10/11 — D3D12, Vulkan 1.4, RDNA2 shader lifting, GDK shims, and real-binary telemetry",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v0.6.0-alpha",
+      "repo": "https://github.com/californiaAlmonds/OpenScarlett",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/download/v0.6.0-alpha/OpenScarlett-v0.6.0-alpha-win64.zip",
+          "name": "OpenScarlett-v0.6.0-alpha-win64.zip",
+          "kind": "archive",
+          "size": 28013858,
+          "sha256": "9d846a59db9cd2d87d9f531ff2d45b2ddb4b7bf0a6a9a47b3c907769e9090c14"
+        },
+        {
+          "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/download/v0.6.0-alpha/OpenScarlett-v0.6.0-alpha-win64.zip.sha256",
+          "name": "OpenScarlett-v0.6.0-alpha-win64.zip.sha256",
+          "kind": "other",
+          "size": 103,
+          "sha256": "883bd486ac40d8bbc8203c45e2cb4d53256e069976825789c41bd6a958d69267"
+        }
+      ],
+      "updated": "2026-12-02T13:00:08Z"
+    },
+    {
+      "id": "mod-baremetalvi-baremetalvi",
+      "name": "BareMetalVI",
+      "summary": "BareMetalVI: a console title running natively on Apple Silicon. Bring your own copy.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "launcher-v0.1.1",
+      "repo": "https://github.com/BareMetalVI/BareMetalVI",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/BareMetalVI/BareMetalVI/releases/download/launcher-v0.1.1/BareMetalVI-Launcher.zip",
+          "name": "BareMetalVI-Launcher.zip",
+          "kind": "archive",
+          "size": 880874,
+          "sha256": "c910a2a41178f98c77d00f3b7e3182163a1c678f622379988651aab80cc519fb"
+        }
+      ],
+      "updated": "2026-12-03T07:01:00Z"
+    },
+    {
+      "id": "mod-theobiet-openvi",
+      "name": "OpenVI",
+      "summary": "Unofficial, open-source file explorer and data-mining toolkit for GTA VI, in the spirit of OpenIV. Browse the RPF9 archives of your own install, view models, catalog game data. No decryption, no game files, not affiliated with Rockstar Games. Built entirely by AI.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v0.22.0",
+      "repo": "https://github.com/TheoBIET/OpenVI",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/latest.json",
+          "name": "latest.json",
+          "kind": "document",
+          "size": 7675,
+          "sha256": "4645527f885fcb5e539cfebbb9659669af30a6bd0d8a6b2e3c665bee5d8b0936"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI-0.22.0-1.x86_64.rpm",
+          "name": "OpenVI-0.22.0-1.x86_64.rpm",
+          "kind": "other",
+          "size": 14145826,
+          "sha256": "2c27f9d53fa814ac899316762ab0e8421886b6156c23a572276c9ab1d48354c7"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI-0.22.0-1.x86_64.rpm.sig",
+          "name": "OpenVI-0.22.0-1.x86_64.rpm.sig",
+          "kind": "other",
+          "size": 436,
+          "sha256": "1552a9c020b513b533842e79208834aa7d95398e7e866e802224fcc76c8b1ee4"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_aarch64.dmg",
+          "name": "OpenVI_0.22.0_aarch64.dmg",
+          "kind": "binary",
+          "size": 12281903,
+          "sha256": "04ae39fbcb2e90cbb4c13f8b48deb1a0836e7c9851aaa20682060f5e8b28628a"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_amd64.AppImage",
+          "name": "OpenVI_0.22.0_amd64.AppImage",
+          "kind": "binary",
+          "size": 91752952,
+          "sha256": "b8e3b65aaa429ddf48ab836e4a78069f34133dfcc4979b169c7c5b2ca9ce78d0"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_amd64.AppImage.sig",
+          "name": "OpenVI_0.22.0_amd64.AppImage.sig",
+          "kind": "other",
+          "size": 440,
+          "sha256": "992c4952586413ee8d6871977ebc9b56ce71765997a43c290346c7b6a538518e"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_amd64.deb",
+          "name": "OpenVI_0.22.0_amd64.deb",
+          "kind": "other",
+          "size": 14141822,
+          "sha256": "1e09f3561126a8bddd8d37a8154bd084a607e464862e6106dea576046a7b97dc"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_amd64.deb.sig",
+          "name": "OpenVI_0.22.0_amd64.deb.sig",
+          "kind": "other",
+          "size": 432,
+          "sha256": "818c1237301c8633a04a4a2b612ca2c78afb35093e35db85a8ce18e3a8b3b092"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_x64-setup.exe",
+          "name": "OpenVI_0.22.0_x64-setup.exe",
+          "kind": "binary",
+          "size": 9686524,
+          "sha256": "7fc64be7ac87bf6b59a4052d3a264483bf7bd1901a18b1249ebb0831b995a116"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_x64-setup.exe.sig",
+          "name": "OpenVI_0.22.0_x64-setup.exe.sig",
+          "kind": "other",
+          "size": 436,
+          "sha256": "9e203ecb62b173550b17ccf7ad8abd6a7180a930a0aa655932350abb85c0673a"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_x64.dmg",
+          "name": "OpenVI_0.22.0_x64.dmg",
+          "kind": "binary",
+          "size": 12626267,
+          "sha256": "8c74a742c46afa896136ea181e012ee8e30c034e2dd93d732fabc63c2a6e3af3"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_x64_en-US.msi",
+          "name": "OpenVI_0.22.0_x64_en-US.msi",
+          "kind": "binary",
+          "size": 12251136,
+          "sha256": "589c7d3573dedbe94532fda8e4486b2599e5b61220319090579b857015fcc029"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_0.22.0_x64_en-US.msi.sig",
+          "name": "OpenVI_0.22.0_x64_en-US.msi.sig",
+          "kind": "other",
+          "size": 436,
+          "sha256": "82d2a9255b4c81b31a5e0ef15882b6bc37ff59bfd7a33b4c9ae1444e7caf892a"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_aarch64.app.tar.gz",
+          "name": "OpenVI_aarch64.app.tar.gz",
+          "kind": "archive",
+          "size": 12476270,
+          "sha256": "486c697ce03ccda72f4207d8ce37c5e2f79f387a48d4b3fef18d30b1513584df"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_aarch64.app.tar.gz.sig",
+          "name": "OpenVI_aarch64.app.tar.gz.sig",
+          "kind": "other",
+          "size": 424,
+          "sha256": "349f19976e83d13c9851e6cdf624da5d5bb1d089ae4ffc0b36da1ff32af025cf"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_x64.app.tar.gz",
+          "name": "OpenVI_x64.app.tar.gz",
+          "kind": "archive",
+          "size": 12716888,
+          "sha256": "fff7bfbf75beaebbe6541055a8dd403429f3534464e5d046253a1ff9a4e7a15c"
+        },
+        {
+          "url": "https://github.com/TheoBIET/OpenVI/releases/download/v0.22.0/OpenVI_x64.app.tar.gz.sig",
+          "name": "OpenVI_x64.app.tar.gz.sig",
+          "kind": "other",
+          "size": 424,
+          "sha256": "5ee7c484a7fa0d766f83f56728f02c0b2e0133fb699d01068baae9dbad8693ad"
+        }
+      ],
+      "updated": "2026-11-29T22:09:22Z"
+    },
+    {
+      "id": "mod-nothgm-save-garage",
+      "name": "save-garage",
+      "summary": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or as a desktop app.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "ps5-jailbreak",
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v1.44.1",
+      "repo": "https://github.com/NotHGM/save-garage",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/NotHGM/save-garage/releases/download/v1.44.1/SaveGarage-1.44.1-linux-x64.tar.gz",
+          "name": "SaveGarage-1.44.1-linux-x64.tar.gz",
+          "kind": "archive",
+          "size": 20303117,
+          "sha256": "7d7a7091ec039db58000660a30669e2aae83ca026966f7f8d1afd78f61bcff15"
+        },
+        {
+          "url": "https://github.com/NotHGM/save-garage/releases/download/v1.44.1/SaveGarage-1.44.1-macos.dmg",
+          "name": "SaveGarage-1.44.1-macos.dmg",
+          "kind": "binary",
+          "size": 40617907,
+          "sha256": "7340e5450b268a37ed27668bf2ef6f0d7f76bd7a4ae4130ee4df4b887da786da"
+        },
+        {
+          "url": "https://github.com/NotHGM/save-garage/releases/download/v1.44.1/SaveGarage-1.44.1-macos.zip",
+          "name": "SaveGarage-1.44.1-macos.zip",
+          "kind": "archive",
+          "size": 11326871,
+          "sha256": "4d65339036215d44713ea74e093b509ee110bf24083babf9fabcaa7d90e6dcdd"
+        },
+        {
+          "url": "https://github.com/NotHGM/save-garage/releases/download/v1.44.1/SaveGarage-1.44.1-windows-x64-setup.exe",
+          "name": "SaveGarage-1.44.1-windows-x64-setup.exe",
+          "kind": "binary",
+          "size": 69111863,
+          "sha256": "4ff38a464e161b46b89df5d7b3cbc305b35cfd1df12bf50d84c584f9b77f0720"
+        },
+        {
+          "url": "https://github.com/NotHGM/save-garage/releases/download/v1.44.1/SaveGarage-1.44.1-windows-x64.zip",
+          "name": "SaveGarage-1.44.1-windows-x64.zip",
+          "kind": "archive",
+          "size": 27279965,
+          "sha256": "20b4d3fb8d2eeb0451fab3a4f9de9d8efd079174c82a674965cec3664badd5b4"
+        },
+        {
+          "url": "https://github.com/NotHGM/save-garage/releases/download/v1.44.1/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "kind": "document",
+          "size": 495,
+          "sha256": "aa107d36013f9790eb5969d245286dd0e2d6db4e6a9501824fe57db4edf3acf1"
+        },
+        {
+          "url": "https://github.com/NotHGM/save-garage/releases/download/v1.44.1/SHA256SUMS.txt.sig",
+          "name": "SHA256SUMS.txt.sig",
+          "kind": "other",
+          "size": 64,
+          "sha256": "661fdb64bee6e776f057c48b5d8156cbc4bbff42116d7f3c37a25981faa45319"
+        }
+      ],
+      "updated": "2026-12-03T02:28:00Z"
+    },
+    {
+      "id": "mod-designwithtommy-i95-gta6-pc-launcher",
+      "name": "i95-GTA6-PC-Launcher",
+      "summary": "[No longer maintained] GTA 6 PC launcher: try all 45 GTA VI PC ports (Vice-Tay, VIctory-NVIDIA, Vilocity, El1xr and more) from one free, open-source Windows app, and track 300+ more. Builds each from source on your PC: no prebuilt exes, malware lures filtered out, no game files. Not playable yet.",
+      "kind": "launcher",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v0.6.1",
+      "repo": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/releases/download/v0.6.1/i95-0.6.1.zip",
+          "name": "i95-0.6.1.zip",
+          "kind": "archive",
+          "size": 1721572,
+          "sha256": "dcff9dc1c2e655000d02dfc14fde8497b23e58014852f1bccf4d66974ddcd65a"
+        }
+      ],
+      "updated": "2026-12-01T03:05:06Z"
+    },
+    {
+      "id": "mod-rpatty-dev-percyscarlett",
+      "name": "PercyScarlett",
+      "summary": "Xbox Series X|S (Scarlett) translation layer for Windows 10/11, PercyScarlett",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-2.0",
+      "version": "v1.0.1",
+      "repo": "https://github.com/rpatty-dev/PercyScarlett",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/rpatty-dev/PercyScarlett/releases/download/v1.0.1/PercyScarlett_v1.0.1_runtime_Win64.zip",
+          "name": "PercyScarlett_v1.0.1_runtime_Win64.zip",
+          "kind": "archive",
+          "size": 6869098,
+          "sha256": "b924f62e2d78201040f649bfd8380e7cce485f9df927a7dc197b1f899c5ddff1"
+        }
+      ],
+      "updated": "2026-11-29T15:28:54Z"
+    },
+    {
+      "id": "mod-realblastex-flamingo",
+      "name": "flamingo",
+      "summary": "VIctory / victory-fork based compatibility layer that runs a freshly released Xbox Series title on Windows from your own copy, with an RDNA2 shader recompiler to D3D12.  Tuned for NVIDIA",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "progress-2026-11-25",
+      "repo": "https://github.com/realblastex/flamingo",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/realblastex/flamingo/releases/download/progress-2026-11-25/flamingo-512.png",
+          "name": "flamingo-512.png",
+          "kind": "other",
+          "size": 47582,
+          "sha256": "d82a8abb9b79c63fb61a649b65854f8ae79654ba1839d0fbbec6edc53cff86aa"
+        },
+        {
+          "url": "https://github.com/realblastex/flamingo/releases/download/progress-2026-11-25/prologue-window.png",
+          "name": "prologue-window.png",
+          "kind": "other",
+          "size": 1450719,
+          "sha256": "80ffee3a98e2a9d9f704ceb7f49588b7e9ed5e2387ac77f91c3e995128814ec2"
+        },
+        {
+          "url": "https://github.com/realblastex/flamingo/releases/download/progress-2026-11-25/stats-overlay.png",
+          "name": "stats-overlay.png",
+          "kind": "other",
+          "size": 6577,
+          "sha256": "c625d32390e0083990af8cde2203e56054403e83efa1606537a85172881265ab"
+        }
+      ],
+      "updated": "2026-11-29T04:35:49Z"
+    },
+    {
+      "id": "mod-dismalwraps-victory-launcher",
+      "name": "VIctory-Launcher",
+      "summary": "Launcher for VIctory (among others) and its forks: download, build, prepare, start, and measure what each fork runs at on your PC.",
+      "kind": "launcher",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v1.4.2",
+      "repo": "https://github.com/DismalWraps/VIctory-Launcher",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/DismalWraps/VIctory-Launcher/releases/download/v1.4.2/pad-bridge-1.zip",
+          "name": "pad-bridge-1.zip",
+          "kind": "archive",
+          "size": 136218,
+          "sha256": "708487c1aec1e9a9dc900d52ef05a3599b24af6f494c5e0764f06d52c7501202"
+        },
+        {
+          "url": "https://github.com/DismalWraps/VIctory-Launcher/releases/download/v1.4.2/VIctory-Launcher-1.4.2-scripts.zip",
+          "name": "VIctory-Launcher-1.4.2-scripts.zip",
+          "kind": "archive",
+          "size": 276353,
+          "sha256": "72ef00c51669222d5f12e1ae4f781d921fa79898dc94e3969cf7b195cd973974"
+        },
+        {
+          "url": "https://github.com/DismalWraps/VIctory-Launcher/releases/download/v1.4.2/VIctory-Launcher-1.4.2.zip",
+          "name": "VIctory-Launcher-1.4.2.zip",
+          "kind": "archive",
+          "size": 305557,
+          "sha256": "7fd7061f48532dddc29f5c5ab4f91a4f73edb539738fe331c8be52328c2e2260"
+        }
+      ],
+      "updated": "2026-12-01T12:41:59Z"
+    },
+    {
+      "id": "mod-two-play-openrage",
+      "name": "openRAGE",
+      "summary": "OpenIV alternative for Windows, Linux and Mac. Open-source explorer and modding toolkit for RAGE engine games (GTA VI, GTA V, GTA IV, RDR2)",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "ps5-jailbreak",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "NOASSERTION",
+      "version": "v0.7.0",
+      "repo": "https://github.com/Two-Play/openRAGE",
+      "trust": "A",
+      "risk": 10,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/gxt2-patch.orp",
+          "name": "gxt2-patch.orp",
+          "kind": "other",
+          "size": 35764,
+          "sha256": "deb7781090dfc853f5339332861a6a7a14bd16ec33ad01121fcd5ce877ce9e77"
+        },
+        {
+          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/hex-tools.orp",
+          "name": "hex-tools.orp",
+          "kind": "other",
+          "size": 62445,
+          "sha256": "871216864848a3867a44b6b09fbc543cbe6d31692cd74644a633caa883dd6a45"
+        },
+        {
+          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/obj-tools.orp",
+          "name": "obj-tools.orp",
+          "kind": "other",
+          "size": 138165,
+          "sha256": "1f1e14c3b840045549d97d6c5e6e338d68164389d4c79635813c3bd3b748dc27"
+        },
+        {
+          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/openrage-v0.7.0-all-platforms.zip",
+          "name": "openrage-v0.7.0-all-platforms.zip",
+          "kind": "archive",
+          "size": 122127852,
+          "sha256": "a29b1daff797ca2dcdd09312831fabe5500f5277fd66fea2f961f455b3ac3134"
+        },
+        {
+          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/openrage-v0.7.0-linux-x86_64.tar.gz",
+          "name": "openrage-v0.7.0-linux-x86_64.tar.gz",
+          "kind": "archive",
+          "size": 45873640,
+          "sha256": "54e25166259b69c423758dfadf51c60f67256bf1782961bad030c54e0edba6e9"
+        },
+        {
+          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/openrage-v0.7.0-macos-arm64.tar.gz",
+          "name": "openrage-v0.7.0-macos-arm64.tar.gz",
+          "kind": "archive",
+          "size": 39049869,
+          "sha256": "1ab161add20dbb6bc0a39534ffb985ef17efc251cc681526e481cf85b80ada9c"
+        },
+        {
+          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/openrage-v0.7.0-windows-x86_64.zip",
+          "name": "openrage-v0.7.0-windows-x86_64.zip",
+          "kind": "archive",
+          "size": 36992500,
+          "sha256": "d028fa0f2c2852a0c0d1d867aee1714d6081c7b3da09b8ebe8c32d70c5911a5a"
+        },
+        {
+          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/openrage-v0.7.0-x86_64.AppImage",
+          "name": "openrage-v0.7.0-x86_64.AppImage",
+          "kind": "binary",
+          "size": 42088952,
+          "sha256": "6592fca05272874706e15d68fa9d77b0355cc776ad8fccf5286a99a4d8a8934a"
+        },
+        {
+          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/openrage-v0.7.0-x86_64.flatpak",
+          "name": "openrage-v0.7.0-x86_64.flatpak",
+          "kind": "other",
+          "size": 31092144,
+          "sha256": "e427e86305add13f11db8561ac711765709aa8ce65604a5ad09bb5d4d79a80f5"
+        },
+        {
+          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "kind": "document",
+          "size": 918,
+          "sha256": "bf28dc604e8f428b898e699cfd662a4b1e14e7ab6151479fe40fb884b998e265"
+        },
+        {
+          "url": "https://github.com/Two-Play/openRAGE/releases/download/v0.7.0/strings.orp",
+          "name": "strings.orp",
+          "kind": "other",
+          "size": 34405,
+          "sha256": "e1dd533017641ea0badd388182f2c7180e44d85f3ed5f407f0aa366fb0e64b58"
+        }
+      ],
+      "updated": "2026-12-03T02:27:17Z"
+    },
+    {
+      "id": "mod-viper-community-viper",
+      "name": "viper",
+      "summary": "The Modding Framework for GTA VI",
+      "kind": "framework",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v0.2.21",
+      "repo": "https://github.com/viper-community/viper",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/viper-community/viper/releases/download/v0.2.21/update-v1.toml",
+          "name": "update-v1.toml",
+          "kind": "document",
+          "size": 876,
+          "sha256": "aaf367f064184ed1f9bfc655fc8e12cc66932eb21863f238510540e2c2d055ab"
+        },
+        {
+          "url": "https://github.com/viper-community/viper/releases/download/v0.2.21/update-v1.toml.sig",
+          "name": "update-v1.toml.sig",
+          "kind": "other",
+          "size": 129,
+          "sha256": "086429d3cc147f58ebe6e36741d4102a8641a598625d37cb811485de6eee73ea"
+        },
+        {
+          "url": "https://github.com/viper-community/viper/releases/download/v0.2.21/viper-0.2.21-windows.zip",
+          "name": "viper-0.2.21-windows.zip",
+          "kind": "archive",
+          "size": 2717087,
+          "sha256": "a0244c02f94a010089ee5a56051caf11477a51d4df2a64213ce076cc5a2818aa"
+        },
+        {
+          "url": "https://github.com/viper-community/viper/releases/download/v0.2.21/viper.exe",
+          "name": "viper.exe",
+          "kind": "binary",
+          "size": 5753344,
+          "sha256": "b1360203e6a15595a3baba2ff75c5b9429293f0bcd49c0d9f047184b05db153a"
+        }
+      ],
+      "updated": "2026-12-03T02:23:38Z"
+    },
+    {
+      "id": "mod-kylepelham-el1xr",
+      "name": "El1xr",
+      "summary": "El1xr: GTA VI (Xbox Series 1.0.2.1) running on a Windows PC. ~24 fps at 1440p in the open world (30 min, 0 crashes) on an RTX 5090. Fork of AnyXboxX, built on VIctory. GPL-3.0.",
+      "kind": "patch",
+      "category": "scripts",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v0.1.2",
+      "repo": "https://github.com/kylepelham/El1xr",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/kylepelham/El1xr/releases/download/v0.1.2/El1xr-0.1.2-win64.zip",
+          "name": "El1xr-0.1.2-win64.zip",
+          "kind": "archive",
+          "size": 12219426,
+          "sha256": "26183c967bd6d6c3f1e0821b66b0f1ce7f564b86c919f747d85d49a9203f5222"
+        },
+        {
+          "url": "https://github.com/kylepelham/El1xr/releases/download/v0.1.2/El1xr-0.1.2-win64.zip.sha256",
+          "name": "El1xr-0.1.2-win64.zip.sha256",
+          "kind": "other",
+          "size": 88,
+          "sha256": "9b628be40a5ee852f091d84bef92a446e756a3ff5d31d6e20534393673ec05dc"
+        }
+      ],
+      "updated": "2026-12-01T06:29:41Z"
+    },
+    {
+      "id": "mod-nullbrik-rageforge",
+      "name": "RageForge",
+      "summary": "Independent reverse engineering and research toolkit for Rockstar's RAGE engine, focused on GTA V/VI & RDR2 file formats, asset inspection, and real-time 3D visualization.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "LGPL-3.0",
+      "version": "v0.7.271126",
+      "repo": "https://github.com/nullbrik/RageForge",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/nullbrik/RageForge/releases/download/v0.7.271126/RageForge-cli-win-x64.zip",
+          "name": "RageForge-cli-win-x64.zip",
+          "kind": "archive",
+          "size": 33764993,
+          "sha256": "fa3a57104ab32b4baae7f8db9b62d108a4c6330083d345a512fd88167ca5944f"
+        },
+        {
+          "url": "https://github.com/nullbrik/RageForge/releases/download/v0.7.271126/RageForge-gui-win-x64.zip",
+          "name": "RageForge-gui-win-x64.zip",
+          "kind": "archive",
+          "size": 74018173,
+          "sha256": "e5b817189544b145f2054369bd53f8b86c5073172e5a8f6b128016d6f144b7da"
+        }
+      ],
+      "updated": "2026-11-27T15:33:58Z"
+    },
+    {
+      "id": "mod-noamb15-gta6-ps5-to-victory",
+      "name": "gta6-ps5-to-victory",
+      "summary": "GTA 6 / GTA VI save converter: transfer your PS5 save to PC (Victory or Mandy, the Xbox Series build) and back to PS5. Works with Garlic Save Manager and garlicsaves.com. Free, open source.",
+      "kind": "utility",
+      "category": "scripts",
+      "targets": [
+        "ps5-jailbreak",
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": "v2.2.0",
+      "repo": "https://github.com/Noamb15/gta6-ps5-to-victory",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/Noamb15/gta6-ps5-to-victory/releases/download/v2.2.0/gta6-ps5-to-victory-v2.2.0-source.zip",
+          "name": "gta6-ps5-to-victory-v2.2.0-source.zip",
+          "kind": "archive",
+          "size": 3992486,
+          "sha256": "960b093f26d60f12eec98e582a1cc3a3546ed66733343c21209eeaeeed713149"
+        },
+        {
+          "url": "https://github.com/Noamb15/gta6-ps5-to-victory/releases/download/v2.2.0/gta6save.exe",
+          "name": "gta6save.exe",
+          "kind": "binary",
+          "size": 2956288,
+          "sha256": "670646a2338ff14ff5503d4ddd6499b8c781912298c6d58a40e6efd344d932cb"
+        },
+        {
+          "url": "https://github.com/Noamb15/gta6-ps5-to-victory/releases/download/v2.2.0/PS5-save-to-Victory.exe",
+          "name": "PS5-save-to-Victory.exe",
+          "kind": "binary",
+          "size": 9196544,
+          "sha256": "a956e587419990b3648805fe035d483e7c2bd65e38ce6788c3a3b0f145447fac"
+        },
+        {
+          "url": "https://github.com/Noamb15/gta6-ps5-to-victory/releases/download/v2.2.0/Victory-save-to-PS5.exe",
+          "name": "Victory-save-to-PS5.exe",
+          "kind": "binary",
+          "size": 9373696,
+          "sha256": "2dc8ca05f5bd5a1c8a3395980910d72536a2921e9d10b993c36751ed576102fc"
+        }
+      ],
+      "updated": "2026-12-02T17:58:47Z"
+    },
+    {
+      "id": "mod-pablogonz12-scarlight",
+      "name": "ScarLight",
+      "summary": "ScarLight — experimental Xbox Series compatibility layer for Linux and Mesa, built on Proton.",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v11.14.12",
+      "repo": "https://github.com/pablogonz12/ScarLight",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/pablogonz12/ScarLight/releases/download/v11.14.12/Scarlight-11.14.12.tar.gz",
+          "name": "Scarlight-11.14.12.tar.gz",
+          "kind": "archive",
+          "size": 9712074,
+          "sha256": "e9d1a777dffbcc80bd988387a1a57fba8bc36b9d41baafe004e041a2a6e63a35"
+        },
+        {
+          "url": "https://github.com/pablogonz12/ScarLight/releases/download/v11.14.12/scarlight-source.tar.gz",
+          "name": "scarlight-source.tar.gz",
+          "kind": "archive",
+          "size": 2740452,
+          "sha256": "4f8ed2bd2c6ea6a3b560642639472b765d08a6021b2148f063bfbb002ec6a3d4"
+        },
+        {
+          "url": "https://github.com/pablogonz12/ScarLight/releases/download/v11.14.12/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "kind": "document",
+          "size": 275,
+          "sha256": "3074a7bf85451a5f5e6db79547506517e192292be0959169f9f108b95c4db24f"
+        },
+        {
+          "url": "https://github.com/pablogonz12/ScarLight/releases/download/v11.14.12/vkd3d-proton-source.tar.gz",
+          "name": "vkd3d-proton-source.tar.gz",
+          "kind": "archive",
+          "size": 40014027,
+          "sha256": "075d10324d62832ea8d70c835313b4dc19910b81a521fff8efba273a12296a37"
+        }
+      ],
+      "updated": "2026-12-03T06:19:55Z"
+    },
+    {
+      "id": "mod-utkarshxdev-xcl-mac",
+      "name": "xcl-mac",
+      "summary": "High-performance native macOS & Apple Silicon compatibility layer for XCL",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-2.0",
+      "version": "v0.1.0-stage6.4-menu",
+      "repo": "https://github.com/utkarshxdev/xcl-mac",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/utkarshxdev/xcl-mac/releases/download/v0.1.0-stage6.4-menu/xcl-mac-stage6.4-menu.zip",
+          "name": "xcl-mac-stage6.4-menu.zip",
+          "kind": "archive",
+          "size": 34147437,
+          "sha256": "d0cf51561411a8ebb83c66b043174ebc56226dc6df5ddae33463720a24263f23"
+        }
+      ],
+      "updated": "2026-12-03T07:48:18Z"
+    },
+    {
+      "id": "mod-ragetools-openrage",
+      "name": "openrage",
+      "summary": "OpenRage Cross platform App & Cli for GTA VI, GTA V, GTA V Enhanced, RDR 2",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": "v0.2.0",
+      "repo": "https://github.com/ragetools/openrage",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/ragetools/openrage/releases/download/v0.2.0/openrage-0.2.0-linux-x86_64.tar.gz",
+          "name": "openrage-0.2.0-linux-x86_64.tar.gz",
+          "kind": "archive",
+          "size": 95197179,
+          "sha256": "00e3df65a567cbfc202f680581cddaf4be15a27563658fd633c7604c0d060be3"
+        },
+        {
+          "url": "https://github.com/ragetools/openrage/releases/download/v0.2.0/openrage-0.2.0-linux-x86_64.tar.gz.sha256",
+          "name": "openrage-0.2.0-linux-x86_64.tar.gz.sha256",
+          "kind": "other",
+          "size": 101,
+          "sha256": "7ade44fc81c3964483dca644f41ae3c3c624d1999bc82e6f6a396e67c035ddd5"
+        },
+        {
+          "url": "https://github.com/ragetools/openrage/releases/download/v0.2.0/openrage-0.2.0-windows-x64.zip",
+          "name": "openrage-0.2.0-windows-x64.zip",
+          "kind": "archive",
+          "size": 85126018,
+          "sha256": "0633b85f68acd25ee7643c19adfbb73c0c30a5cf9fac6d1a364e8dc1305926fa"
+        },
+        {
+          "url": "https://github.com/ragetools/openrage/releases/download/v0.2.0/openrage-0.2.0-windows-x64.zip.sha256",
+          "name": "openrage-0.2.0-windows-x64.zip.sha256",
+          "kind": "other",
+          "size": 97,
+          "sha256": "48110627127f5b44e615a469191945260e63a3028299c3a6c018998bd6e20b9c"
+        },
+        {
+          "url": "https://github.com/ragetools/openrage/releases/download/v0.2.0/openrage-mod-loader-0.2.0-windows-x64.zip",
+          "name": "openrage-mod-loader-0.2.0-windows-x64.zip",
+          "kind": "archive",
+          "size": 217492,
+          "sha256": "d3a4afa925a04793c74d8e68db8e84005b584da1407bd35bb816033cc1a83493"
+        },
+        {
+          "url": "https://github.com/ragetools/openrage/releases/download/v0.2.0/openrage-mod-loader-0.2.0-windows-x64.zip.sha256",
+          "name": "openrage-mod-loader-0.2.0-windows-x64.zip.sha256",
+          "kind": "other",
+          "size": 108,
+          "sha256": "ef6946a2da8641e38f9b76093d1deb3db3c5d106bf66edb8f13523666f1a9001"
+        },
+        {
+          "url": "https://github.com/ragetools/openrage/releases/download/v0.2.0/openrage_0.2.0_amd64.deb",
+          "name": "openrage_0.2.0_amd64.deb",
+          "kind": "other",
+          "size": 94568566,
+          "sha256": "309016bda505ebb487fb5b3ae82690d37ce4aeea1c41c628c0f3796cf63b0a99"
+        },
+        {
+          "url": "https://github.com/ragetools/openrage/releases/download/v0.2.0/openrage_0.2.0_amd64.deb.sha256",
+          "name": "openrage_0.2.0_amd64.deb.sha256",
+          "kind": "other",
+          "size": 91,
+          "sha256": "bea6d11415daf8be9dff71e0f52a5fd2ffe1c5edd1c7d35921465869cf685916"
+        }
+      ],
+      "updated": "2026-12-03T08:50:21Z"
+    },
+    {
+      "id": "mod-oakboat-gta6master",
+      "name": "gta6master",
+      "summary": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports VIctory with Scarlett 1.0.2.1.",
+      "kind": "menu",
+      "category": "scripts",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": "2026-11-30",
+      "repo": "https://github.com/oakboat/gta6master",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/oakboat/gta6master/releases/download/2026-11-30/gta6master-2026-11-30-x64.zip",
+          "name": "gta6master-2026-11-30-x64.zip",
+          "kind": "archive",
+          "size": 1075672,
+          "sha256": "090db5ba9e6e27ea98423d1a1768f460b91e5bb302cd5022d2c637f2995d4238"
+        }
+      ],
+      "updated": "2026-12-02T06:21:16Z"
+    },
+    {
+      "id": "mod-woreksami-ttpf-studio",
+      "name": "ttpf-studio",
+      "summary": "Unofficial GTA 6 texture, archive and video tool: view/export/replace .ttpf textures, recover files from RPF9 archives, play Bink videos, searchable library",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": "v1.1.2",
+      "repo": "https://github.com/woreksami/ttpf-studio",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/woreksami/ttpf-studio/releases/download/v1.1.2/TTPF-Studio-windows.zip",
+          "name": "TTPF-Studio-windows.zip",
+          "kind": "archive",
+          "size": 39635898,
+          "sha256": "4537ca713947cb9e3e6b6a4a54322cec500dcb770606e58a9956e7d6d6a5bed8"
+        }
+      ],
+      "updated": "2026-11-23T11:06:22Z"
+    },
+    {
+      "id": "mod-paryzius-ttpf-viewer",
+      "name": "ttpf-viewer",
+      "summary": "Browse and extract textures from GTA VI .ttpf archives for Xbox Series X|S and PS5. Decode Xbox BCPack, preview HDR textures and cubemaps, and export PNGs or DDS files with mipmaps.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "ps5-jailbreak",
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": "v0.6.0",
+      "repo": "https://github.com/paryzius/ttpf-viewer",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/paryzius/ttpf-viewer/releases/download/v0.6.0/ttpf-viewer-windows-x64.exe",
+          "name": "ttpf-viewer-windows-x64.exe",
+          "kind": "binary",
+          "size": 15309312,
+          "sha256": "a36b2d9477ff15c43d723f3efbd88e91baa538b47f6584f8e941259fa78af25d"
+        }
+      ],
+      "updated": "2026-11-27T19:24:51Z"
+    },
+    {
+      "id": "mod-deya012-vivid",
+      "name": "VIvid",
+      "summary": "VIvid: GTA VI running natively on Apple Silicon, with Rust and Metal. No Wine, no CrossOver. Unofficial and experimental: reaches the prologue. No game files included.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v0.1.0",
+      "repo": "https://github.com/Deya012/VIvid",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/Deya012/VIvid/releases/download/v0.1.0/prison-yard-1080p.png",
+          "name": "prison-yard-1080p.png",
+          "kind": "other",
+          "size": 2692610,
+          "sha256": "513627bee2a34abc43c33f90a7c16e37616270fcaf1362ee733dc0fcb3ff1be2"
+        }
+      ],
+      "updated": "2026-12-02T13:29:55Z"
+    },
+    {
+      "id": "mod-librett0-vice-lens",
+      "name": "vice-lens",
+      "summary": "An unofficial, open-source explorer for the files of GTA VI (Xbox Series data): map, 3D models, vehicles, people, animations, cutscenes and a 3D world. No game files included: it reads your own copy.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": "v0.1.2",
+      "repo": "https://github.com/Librett0/vice-lens",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/Librett0/vice-lens/releases/download/v0.1.2/vice-lens-linux-x86_64.tar.gz",
+          "name": "vice-lens-linux-x86_64.tar.gz",
+          "kind": "archive",
+          "size": 22163669,
+          "sha256": "1a5b4fb206f46ce35db3a70d26532924a091842dd3de760b85065510ee496cb7"
+        },
+        {
+          "url": "https://github.com/Librett0/vice-lens/releases/download/v0.1.2/vice-lens-windows-x86_64.zip",
+          "name": "vice-lens-windows-x86_64.zip",
+          "kind": "archive",
+          "size": 21084806,
+          "sha256": "c0cbcbff16770cc4b3cbdfe10b187efdf610135397bf7b3bc6b283599da36a10"
+        }
+      ],
+      "updated": "2026-11-22T20:35:26Z"
+    },
+    {
+      "id": "mod-skornuta-victory-stas",
+      "name": "victory-stas",
+      "summary": "VIctory on NVIDIA, Series X native, tuned for 32 GB and 16 GB PCs: low-memory preset, launcher with shader warm-up, stutter fixes. Bring your own dump.",
+      "kind": "launcher",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v1.0",
+      "repo": "https://github.com/skornuta/victory-stas",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/skornuta/victory-stas/releases/download/v1.0/victory-stas-src.zip",
+          "name": "victory-stas-src.zip",
+          "kind": "archive",
+          "size": 2801679,
+          "sha256": "d667b7dda2c89eb6630b0ae36fbbe6fb6e402e9e37405741dc01f3fb0d304536"
+        },
+        {
+          "url": "https://github.com/skornuta/victory-stas/releases/download/v1.0/victory-stas.zip",
+          "name": "victory-stas.zip",
+          "kind": "archive",
+          "size": 4696291,
+          "sha256": "95641c2bff3302c23b614edf5bba12b3421e4087a8a0f6a544674b15900718a9"
+        }
+      ],
+      "updated": "2026-12-01T04:15:14Z"
+    },
+    {
+      "id": "mod-jzm1ckey-americaslauncher-macos",
+      "name": "AmericasLauncher-MacOS",
+      "summary": "macOS-only fork of Americas Launcher for Apple Silicon Macs (M1 and newer). Does not work on Windows or Linux. Work in progress.",
+      "kind": "launcher",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-2.0",
+      "version": "mac-2.0.10",
+      "repo": "https://github.com/JzM1ckey/AmericasLauncher-MacOS",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/JzM1ckey/AmericasLauncher-MacOS/releases/download/mac-2.0.10/AmericasLauncher-macOS-2.0.10-arm64.zip",
+          "name": "AmericasLauncher-macOS-2.0.10-arm64.zip",
+          "kind": "archive",
+          "size": 45896068,
+          "sha256": "fc50b76ebc8a26476e3701764b9326552b060b061eec48e7485be6475831597a"
+        }
+      ],
+      "updated": "2026-12-02T18:27:08Z"
+    },
+    {
+      "id": "mod-albotterin-awc-from-rpf9-extractor",
+      "name": "AWC_from_RPF9_Extractor",
+      "summary": "A Tool to Extract Music Streams from RPF9 Files, Play and Extract Soundtrack, Radio and Score form RPF9 Games with automatic grouping into radio stations with their logos extracted from game files. Also: Companion App for Android to Play RPF9 Radios on a phone.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": "v2.16.0",
+      "repo": "https://github.com/Albotterin/AWC_from_RPF9_Extractor",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/Albotterin/AWC_from_RPF9_Extractor/releases/download/v2.16.0/AWC-Radio.apk",
+          "name": "AWC-Radio.apk",
+          "kind": "other",
+          "size": 404502,
+          "sha256": "f30e85ac5f69b8803ec46765230c54ebdc196a94e92ea66d2323424c84e8ed90"
+        },
+        {
+          "url": "https://github.com/Albotterin/AWC_from_RPF9_Extractor/releases/download/v2.16.0/AWC-Tool-v2.16.0-win64.zip",
+          "name": "AWC-Tool-v2.16.0-win64.zip",
+          "kind": "archive",
+          "size": 67267846,
+          "sha256": "bba65482a923ae366e6f86bea5e2bfdf41c61a4e172945b2bec6baa4cd73f084"
+        },
+        {
+          "url": "https://github.com/Albotterin/AWC_from_RPF9_Extractor/releases/download/v2.16.0/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "kind": "document",
+          "size": 173,
+          "sha256": "8cd41c0f938e08c275b534e3b94350f48e3a57d9a40a5f83a33f3f2154740d2b"
+        }
+      ],
+      "updated": "2026-11-30T18:54:02Z"
+    },
+    {
+      "id": "mod-nineforge0-forge9",
+      "name": "forge9",
+      "summary": "General-purpose RPF9 archive toolkit — decrypt, inspect, extract, search, repack. The only tool with full TOC re-encryption.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": "v0.2.0",
+      "repo": "https://github.com/nineforge0/forge9",
+      "trust": "A",
+      "risk": 0,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/nineforge0/forge9/releases/download/v0.2.0/forge9-aarch64-apple-darwin",
+          "name": "forge9-aarch64-apple-darwin",
+          "kind": "other",
+          "size": 4086688,
+          "sha256": "e85e825c03a7a30a76c8c50689540e321d33a5907c89c39813a0cc7279d8cee2"
+        },
+        {
+          "url": "https://github.com/nineforge0/forge9/releases/download/v0.2.0/forge9-x86_64-apple-darwin",
+          "name": "forge9-x86_64-apple-darwin",
+          "kind": "other",
+          "size": 4409040,
+          "sha256": "939ab6c8d0dc2ea4ac3003373995451c36207cc4efff33cff034cb793d0af75d"
+        },
+        {
+          "url": "https://github.com/nineforge0/forge9/releases/download/v0.2.0/forge9-x86_64-pc-windows-msvc.exe",
+          "name": "forge9-x86_64-pc-windows-msvc.exe",
+          "kind": "binary",
+          "size": 3994112,
+          "sha256": "79ee07adcaaf0f7c6a4ef86db947c41c3b12b2e93e35eeaceba1a41529dca3a7"
+        },
+        {
+          "url": "https://github.com/nineforge0/forge9/releases/download/v0.2.0/forge9-x86_64-unknown-linux-gnu",
+          "name": "forge9-x86_64-unknown-linux-gnu",
+          "kind": "other",
+          "size": 4786840,
+          "sha256": "a1c39ae71dab1fa237b8616661e89de10393a26ebeb1bcbfed28b82c3b9f86ac"
+        }
+      ],
+      "updated": "2026-11-28T23:10:16Z"
+    },
+    {
+      "id": "mod-rpfexplorer-viceviewervi",
+      "name": "ViceViewerVI",
+      "summary": "Vice Viewer VI: browse, search and extract PS5 RPF9 archives",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "ps5-jailbreak"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": "v0.1.0",
+      "repo": "https://github.com/rpfexplorer/ViceViewerVI",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/rpfexplorer/ViceViewerVI/releases/download/v0.1.0/ViceViewerVI.exe",
+          "name": "ViceViewerVI.exe",
+          "kind": "binary",
+          "size": 4683968,
+          "sha256": "6590f25dfe5e0e5a3c26d116b8489439ac14fd9a3e9456f950354caf59624023"
+        }
+      ],
+      "updated": "2026-11-27T11:05:37Z"
+    },
+    {
+      "id": "mod-tim0219800-bcpack-decoder",
+      "name": "bcpack-decoder",
+      "summary": "Clean-room decoder for Xbox Series DirectStorage BCPack texture streams (BC1, bit-exact) / Décodeur BCPack salle blanche",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": "v0.2.0",
+      "repo": "https://github.com/Tim0219800/bcpack-decoder",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/Tim0219800/bcpack-decoder/releases/download/v0.2.0/bcpack-decoder-v0.2.0-windows-x64.zip",
+          "name": "bcpack-decoder-v0.2.0-windows-x64.zip",
+          "kind": "archive",
+          "size": 175932,
+          "sha256": "b5c17eddc19c3b8f183de76cf616b31af3d93233b815251c512a56917441e94e"
+        },
+        {
+          "url": "https://github.com/Tim0219800/bcpack-decoder/releases/download/v0.2.0/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "kind": "document",
+          "size": 104,
+          "sha256": "54ffb40d1d2bb3a77bd7c7ec1a83e0ae938bb911564ffe12c740ea4f2d3a43fc"
+        }
+      ],
+      "updated": "2026-11-22T18:22:59Z"
+    },
+    {
+      "id": "mod-cherryxiv-gta-vi-radiosimulator",
+      "name": "GTA-VI-RadioSimulator",
+      "summary": "A GTA VI Radio Simulator.",
+      "kind": "audio",
+      "category": "audio",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": "1.0.2",
+      "repo": "https://github.com/CherryXIV/GTA-VI-RadioSimulator",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/CherryXIV/GTA-VI-RadioSimulator/releases/download/1.0.2/GTA.VI.Radio.Simulator.zip",
+          "name": "GTA.VI.Radio.Simulator.zip",
+          "kind": "archive",
+          "size": 79127440,
+          "sha256": "4124b6dc1d7fad87ce9566e0483f30fae365054bea971d03fde84cba36824178"
+        }
+      ],
+      "updated": "2026-11-25T16:43:22Z"
+    },
+    {
+      "id": "mod-lowbit-ps5-gta6-weather",
+      "name": "ps5-gta6-weather",
+      "summary": "Fixes the stuck weather in GTA VI 01.002.001 on jailbroken PS5: seasons follow the story again, and weather locks scripts leave behind get released",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "ps5-jailbreak"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v1.1.0",
+      "repo": "https://github.com/lowbit/ps5-gta6-weather",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/lowbit/ps5-gta6-weather/releases/download/v1.1.0/gta6weather.elf",
+          "name": "gta6weather.elf",
+          "kind": "other",
+          "size": 119728,
+          "sha256": "a26c8533083827cccdb12c5292264bd7e38a0c3acbdd0110542c8784d3d91ae8"
+        }
+      ],
+      "updated": "2026-11-29T10:13:14Z"
+    },
+    {
+      "id": "mod-phialsbasement-gta6-mnk-mod",
+      "name": "gta6-mnk-mod",
+      "summary": "Mouse & keyboard for GTA VI on PS5 (chiaki-ng Remote Play): virtual DualSense, memory patches for linear aim, F-key cheats",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "ps5-jailbreak",
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "v0.3.1",
+      "repo": "https://github.com/PhialsBasement/gta6-mnk-mod",
+      "trust": "A",
+      "risk": 10,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/PhialsBasement/gta6-mnk-mod/releases/download/v0.3.1/gta6-mnk-mod-v0.3.1.zip",
+          "name": "gta6-mnk-mod-v0.3.1.zip",
+          "kind": "archive",
+          "size": 102665,
+          "sha256": "07124e143507fdc11a6480fe8668c6e3184966b1d82acb5bca2d4d755c779b19"
+        },
+        {
+          "url": "https://github.com/PhialsBasement/gta6-mnk-mod/releases/download/v0.3.1/ps5repl.elf",
+          "name": "ps5repl.elf",
+          "kind": "other",
+          "size": 155976,
+          "sha256": "27d48ff38a5fc8fc4a18d70d3071912b78ab8476524d468badb9de2bfc30c924"
+        }
+      ],
+      "updated": "2026-11-30T12:59:44Z"
+    },
+    {
+      "id": "mod-dhannyell-chomp",
+      "name": "chomp",
+      "summary": "Rust RPF9 explorer & extractor — RAGE engine textures, models, audio · D3D11 Bink2 player",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "Apache-2.0",
+      "version": "v1.2.0",
+      "repo": "https://github.com/dhannyell/chomp",
+      "trust": "A",
+      "risk": 10,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/dhannyell/chomp/releases/download/v1.2.0/chomp.exe",
+          "name": "chomp.exe",
+          "kind": "binary",
+          "size": 16249344,
+          "sha256": "15c3c6a2bf687cbe6b4f2a602e07e4cdf670b3df892f528d8aa9ae80ea149484"
+        }
+      ],
+      "updated": "2026-12-02T22:32:12Z"
+    },
+    {
+      "id": "mod-killiang-gta6-cheat-menu",
+      "name": "gta6-cheat-menu",
+      "summary": "In-game cheat menu for GTA 6 in VIctory, built on gta6-mod-sdk",
+      "kind": "framework",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": "v0.13.0",
+      "repo": "https://github.com/KillianG/gta6-cheat-menu",
+      "trust": "A",
+      "risk": 5,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/KillianG/gta6-cheat-menu/releases/download/v0.13.0/gta6-cheat-menu-v0.13.0.zip",
+          "name": "gta6-cheat-menu-v0.13.0.zip",
+          "kind": "archive",
+          "size": 444545,
+          "sha256": "e7b7e1c33e0b3ce5e5ea5438cbf8d8357615c4f0e1628d5dd5e6c673d91189ec"
+        }
+      ],
+      "updated": "2026-12-02T10:20:12Z"
+    },
+    {
+      "id": "mod-booomxd-rdna2-dis",
+      "name": "rdna2-dis",
+      "summary": "Disassembler and control-flow visualizer for AMD RDNA2 GPU code, in Rust and WebAssembly. Output matches llvm-objdump.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": "v0.2.0",
+      "repo": "https://github.com/booomxd/rdna2-dis",
+      "trust": "A",
+      "risk": 10,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/booomxd/rdna2-dis/releases/download/v0.2.0/rdna2-dis-v0.2.0-aarch64-apple-darwin.tar.gz",
+          "name": "rdna2-dis-v0.2.0-aarch64-apple-darwin.tar.gz",
+          "kind": "archive",
+          "size": 285451,
+          "sha256": "65f9b9d9bccdc25fb9695fb11aa29a9deba1a63dfe57659f8c5f585ed149c82a"
+        },
+        {
+          "url": "https://github.com/booomxd/rdna2-dis/releases/download/v0.2.0/rdna2-dis-v0.2.0-x86_64-pc-windows-msvc.zip",
+          "name": "rdna2-dis-v0.2.0-x86_64-pc-windows-msvc.zip",
+          "kind": "archive",
+          "size": 167012,
+          "sha256": "b478a863b7d34f3a45def912499a8876cdf452346321326f29b9bceca2d409a2"
+        },
+        {
+          "url": "https://github.com/booomxd/rdna2-dis/releases/download/v0.2.0/rdna2-dis-v0.2.0-x86_64-unknown-linux-gnu.tar.gz",
+          "name": "rdna2-dis-v0.2.0-x86_64-unknown-linux-gnu.tar.gz",
+          "kind": "archive",
+          "size": 318608,
+          "sha256": "c4e1a62694cef971cc81d2c376ce6db4f72c94d5f75900715044a06531f49166"
+        },
+        {
+          "url": "https://github.com/booomxd/rdna2-dis/releases/download/v0.2.0/SHA256SUMS",
+          "name": "SHA256SUMS",
+          "kind": "other",
+          "size": 336,
+          "sha256": "9c2c31c4c5390d50db30ab8cbf66cba2496b1c579110d549d68a9e432b72765d"
+        }
+      ],
+      "updated": "2026-11-24T10:37:24Z"
+    },
+    {
+      "id": "mod-0x000null-vicerpf",
+      "name": "vicerpf",
+      "summary": "OpenIV-style tool for GTA VI RPF9 archives: list, extract, search, mount, diff and repack. CLI, TUI, Rust crate, Python module, MCP server.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": "v0.2.1",
+      "repo": "https://github.com/0x000NULL/vicerpf",
+      "trust": "A",
+      "risk": 10,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/SHA256SUMS",
+          "name": "SHA256SUMS",
+          "kind": "other",
+          "size": 1128,
+          "sha256": "d330cb9b4467009bd1802dd0d93daca93788f544333c32bcefd0097dba29fbd8"
+        },
+        {
+          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-0.2.1-cp38-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
+          "name": "vicerpf-0.2.1-cp38-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl",
+          "kind": "other",
+          "size": 649166,
+          "sha256": "3d3fb98025bc38b3fbddacbc6f8cff21c8e4db53ec340a7d719c643cc5ff00b3"
+        },
+        {
+          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-0.2.1-cp38-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+          "name": "vicerpf-0.2.1-cp38-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+          "kind": "other",
+          "size": 364499,
+          "sha256": "1476a94cad7f9c3c8748b129c180f701ff702ce49841cfd24720884534937b8f"
+        },
+        {
+          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-0.2.1-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "name": "vicerpf-0.2.1-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "kind": "other",
+          "size": 376881,
+          "sha256": "a0359280898485d185e86ead2b5ed5a3343942ee4cf3f5920fe1b8c0d6789433"
+        },
+        {
+          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-0.2.1-cp38-abi3-win_amd64.whl",
+          "name": "vicerpf-0.2.1-cp38-abi3-win_amd64.whl",
+          "kind": "other",
+          "size": 226828,
+          "sha256": "aa43359a47fafa2eeba569b477d4b514499096a95c876241ffd8c1d2feb0b708"
+        },
+        {
+          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-v0.2.1-linux-arm64.tar.gz",
+          "name": "vicerpf-v0.2.1-linux-arm64.tar.gz",
+          "kind": "archive",
+          "size": 2598929,
+          "sha256": "adf8b43cc597bd4216a3bdfe0f47d6eb2c0d7130538aa2484dd582858ae412da"
+        },
+        {
+          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-v0.2.1-linux-x64.tar.gz",
+          "name": "vicerpf-v0.2.1-linux-x64.tar.gz",
+          "kind": "archive",
+          "size": 2631469,
+          "sha256": "85d709a8e8f146789bff7fa213c93ae592c5ca680efda60ae7d61ff239de9364"
+        },
+        {
+          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-v0.2.1-macos-arm64.tar.gz",
+          "name": "vicerpf-v0.2.1-macos-arm64.tar.gz",
+          "kind": "archive",
+          "size": 2392591,
+          "sha256": "9035ca1fa243268d02b70218de6e17b24df9f8eb3449882375e6f81a747e376f"
+        },
+        {
+          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-v0.2.1-macos-x64.tar.gz",
+          "name": "vicerpf-v0.2.1-macos-x64.tar.gz",
+          "kind": "archive",
+          "size": 2504451,
+          "sha256": "a9d19b4a7dfce73f6d669ce3c68b8b279a1ad284c076bcdf584d27e7e206e96b"
+        },
+        {
+          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-v0.2.1-windows-arm64.zip",
+          "name": "vicerpf-v0.2.1-windows-arm64.zip",
+          "kind": "archive",
+          "size": 2046421,
+          "sha256": "352126625bcf7bddad24e0e6402b5afd4f8227c58a7eb2274a142da556928fd5"
+        },
+        {
+          "url": "https://github.com/0x000NULL/vicerpf/releases/download/v0.2.1/vicerpf-v0.2.1-windows-x64.zip",
+          "name": "vicerpf-v0.2.1-windows-x64.zip",
+          "kind": "archive",
+          "size": 2142465,
+          "sha256": "c6f8ee71d572982db82eebf5b9b96a2736f5ee0575f22b49610c24587577a8c4"
+        }
+      ],
+      "updated": "2026-12-03T05:39:47Z"
+    },
+    {
+      "id": "mod-xcl-dev-xcl",
+      "name": "xcl",
+      "summary": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/xcl-dev/xcl",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-03T08:49:52Z"
+    },
+    {
+      "id": "mod-projectleonida-mandy",
+      "name": "mandy",
+      "summary": "A port interface for running Xbox games on PC",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/ProjectLeonida/mandy",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-03T04:28:31Z"
+    },
+    {
+      "id": "mod-omonkeyz-xbox-emulator",
+      "name": "xbox-emulator",
+      "summary": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/omonkeyz/xbox-emulator",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-25T13:47:56Z"
+    },
+    {
+      "id": "mod-lobomfz-victory-xmem",
+      "name": "VIctory-xmem",
+      "summary": null,
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/lobomfz/VIctory-xmem",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-03T03:58:19Z"
+    },
+    {
+      "id": "mod-zizc3-vi-patch",
+      "name": "VI-Patch",
+      "summary": "VI patches for PS5",
+      "kind": "patch",
+      "category": "scripts",
+      "targets": [
+        "ps5-jailbreak"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": "v1.9.1",
+      "repo": "https://github.com/ZiZc3/VI-Patch",
+      "trust": "B",
+      "risk": 12,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.1/PPSA38500-XML.zip",
+          "name": "PPSA38500-XML.zip",
+          "kind": "archive",
+          "size": 18596,
+          "sha256": "fcfc29aa37541281c5a622b9123994ea93c908a82483ffada940b1f465f0da07"
+        },
+        {
+          "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.1/vi-patch.elf",
+          "name": "vi-patch.elf",
+          "kind": "other",
+          "size": 979424,
+          "sha256": "38334bccd19fa12fe86b430b41873c0c635ec558c51f3ff53f03a487fa48eb2b"
+        }
+      ],
+      "updated": "2026-12-02T04:20:19Z"
+    },
+    {
+      "id": "mod-pragyaangaur-victory-macos",
+      "name": "VIctory-macOS",
+      "summary": "Attempting to run GTA VI on macOS.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/pragyaangaur/VIctory-macOS",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-03T08:40:06Z"
+    },
+    {
+      "id": "mod-vix0e0e-victory-lite",
+      "name": "VIctory-LITE",
+      "summary": "VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native 1080p menus/loading, low SHARED footprint, fast scene streaming)",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/vix0e0e/VIctory-LITE",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-01T06:14:43Z"
+    },
+    {
+      "id": "mod-brcly-tuxbox",
+      "name": "TuxBox",
+      "summary": "Open-source Xbox Series X|S runtime and RDNA 2 shader translator for running unpacked console titles on Linux (via Proton) and Windows.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "Apache-2.0",
+      "version": null,
+      "repo": "https://github.com/brcly/TuxBox",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-03T01:05:21Z"
+    },
+    {
+      "id": "mod-slaktarn700-slaktarnvi",
+      "name": "SlaktarnVI",
+      "summary": "Linux + AMD Radeon only. Valhalla, by Slaktarn: an Xbox Series compatibility layer for Linux under Proton, built on VIctory-xmem and tuned for the AMD RX 9070 XT. Not for Windows, NVIDIA or Intel. No game files.",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/Slaktarn700/SlaktarnVI",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-02T16:22:54Z"
+    },
+    {
+      "id": "mod-eizovoid-gta-vi-ps5-patches",
+      "name": "gta-vi-ps5-patches",
+      "summary": "GTA VI XML patches for PS5 and PS5 Pro (PPSA38500). Includes 32 entries for 01.002.002 and 34 for 01.002.001, with HSgod v1.21 FPS presets, EizoVoid’s 768×432 preset, an in-game FPS counter, mission autosaves with cheats, first-person mode and ZiZc3’s Uncensored patch. Standalone downloads available.",
+      "kind": "patch",
+      "category": "scripts",
+      "targets": [
+        "ps5-jailbreak"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": "v1.5.0",
+      "repo": "https://github.com/Eizovoid/gta-vi-ps5-patches",
+      "trust": "B",
+      "risk": 17,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-01.002.001-Cheat-Replacements.zip",
+          "name": "GTA-VI-01.002.001-Cheat-Replacements.zip",
+          "kind": "archive",
+          "size": 3785,
+          "sha256": "474d816b16aed102593cad45fea883b533e85d01e76159a0c9e2cbc3d17a8c10"
+        },
+        {
+          "url": "https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-01.002.001-In-game-FPS-Counter.zip",
+          "name": "GTA-VI-01.002.001-In-game-FPS-Counter.zip",
+          "kind": "archive",
+          "size": 895,
+          "sha256": "6e44547b3891710d9fbdfb8e838ff577e441800cff1d7090eb66b7a5441048e5"
+        },
+        {
+          "url": "https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-01.002.001-Mission-AutoSaves-with-Cheats.zip",
+          "name": "GTA-VI-01.002.001-Mission-AutoSaves-with-Cheats.zip",
+          "kind": "archive",
+          "size": 833,
+          "sha256": "42ac3e2812090cc78b741a01765c69d07fd3c55324a9b70927210dde3758831d"
+        },
+        {
+          "url": "https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-01.002.002-All-Patches.zip",
+          "name": "GTA-VI-01.002.002-All-Patches.zip",
+          "kind": "archive",
+          "size": 11795,
+          "sha256": "cbb50df867bf4a945962c6d7c123003519ebb2b4632669407bda6006f18e5a46"
+        },
+        {
+          "url": "https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-01.002.002-Cheat-Replacements.zip",
+          "name": "GTA-VI-01.002.002-Cheat-Replacements.zip",
+          "kind": "archive",
+          "size": 3785,
+          "sha256": "ded918debf93270f46eedb0582a6c2812a5a84051802b61f8a27287a97c181c7"
+        },
+        {
+          "url": "https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-01.002.002-HSgod-FPS-Unlocker-v1.21.zip",
+          "name": "GTA-VI-01.002.002-HSgod-FPS-Unlocker-v1.21.zip",
+          "kind": "archive",
+          "size": 1786,
+          "sha256": "c12a34bcb233b8471f79d517be0d05255f297844c23de0d70f55f7a20e36712c"
+        },
+        {
+          "url": "https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-01.002.002-In-game-FPS-Counter.zip",
+          "name": "GTA-VI-01.002.002-In-game-FPS-Counter.zip",
+          "kind": "archive",
+          "size": 894,
+          "sha256": "56f5570b18440446dfb23fb2c90cd165e05b562de6aa28cac62831dd3efe143c"
+        },
+        {
+          "url": "https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-01.002.002-Mission-AutoSaves-with-Cheats.zip",
+          "name": "GTA-VI-01.002.002-Mission-AutoSaves-with-Cheats.zip",
+          "kind": "archive",
+          "size": 831,
+          "sha256": "fd7a217d1f96645a3079e9fcb830f0f9e5664d87b4536d3cf536e09a327b2eda"
+        },
+        {
+          "url": "https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-All-Patches.zip",
+          "name": "GTA-VI-All-Patches.zip",
+          "kind": "archive",
+          "size": 11892,
+          "sha256": "b02181168249e2e9c0647b01deb41073b06608df0db8d6c530015efccb0c502b"
+        },
+        {
+          "url": "https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-Close-Game-Hang-Fix.zip",
+          "name": "GTA-VI-Close-Game-Hang-Fix.zip",
+          "kind": "archive",
+          "size": 463,
+          "sha256": "498d6084f587eddc74857b015dd2886f8a27fb5ef9b86925941efd6e52834054"
+        },
+        {
+          "url": "https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-HSgod-FPS-Unlocker-v1.21.zip",
+          "name": "GTA-VI-HSgod-FPS-Unlocker-v1.21.zip",
+          "kind": "archive",
+          "size": 1786,
+          "sha256": "76f48f32e60f83f326a6fae597d53ea4b9b5d7b7821377627ef8287385cdb46c"
+        }
+      ],
+      "updated": "2026-12-03T03:14:35Z"
+    },
+    {
+      "id": "mod-aykhanium-macbox",
+      "name": "MacBox",
+      "summary": "Experimental Apple Silicon (ARM macOS) compatibility layer for XCL using CrossOver, Rosetta 2 and D3DMetal. Native ARM64 runtime is not implemented; retail gameplay is unverified.",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/aykhanium/MacBox",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-28T21:39:13Z"
+    },
+    {
+      "id": "mod-ranveersoni98-xenora",
+      "name": "Xenora",
+      "summary": "An experimental Xbox Series X|S recompilation framework for Apple Silicon, targeting native ARM64 execution and RDNA-to-Metal graphics translation through XenoMetal.",
+      "kind": "framework",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/ranveersoni98/Xenora",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-03T08:45:21Z"
+    },
+    {
+      "id": "mod-avivetech-leonida",
+      "name": "Leonida",
+      "summary": "Leonida (GPL-3.0), continued here after ItsNotRexed/Leonida went offline on 2026-11-24. main = last upstream main; forge/* = the original maintainers' integration forge (git.notrexed.dev/enx/leonida).",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/avivetech/Leonida",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-24T00:52:11Z"
+    },
+    {
+      "id": "mod-pixl27-projectrecity",
+      "name": "ProjectReCity",
+      "summary": "Project ReCity: GTA VI (Xbox Series) static recompilation for Windows, built on your PC from your own copy. No game files included.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/pixl27/ProjectReCity",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-29T17:23:01Z"
+    },
+    {
+      "id": "mod-spaghetih-victory-sley-fork",
+      "name": "victory-sley-fork",
+      "summary": "VIctory fork for NVIDIA PC FSR 3.1 upscaler, card-side buffer compares, borderless full screen, live ambient light tuning.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/Spaghetih/victory-sley-fork",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-28T10:40:54Z"
+    },
+    {
+      "id": "mod-ka1qux-brvictory-ka1qux",
+      "name": "BRVIctory-ka1qux",
+      "summary": "Runs an Xbox Series title natively on Windows: a compatibility layer. Fork of VIctory and victory-fork, developed and measured on an AMD Radeon RX 7800 XT.",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/ka1qux/BRVIctory-ka1qux",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-26T15:17:36Z"
+    },
+    {
+      "id": "mod-bymsec-victory-rx580",
+      "name": "victory-rx580",
+      "summary": "VIctory fork that runs the game on GPUs without mesh shaders, tested on RX 580 8 GB. Old Wolf launcher included.",
+      "kind": "launcher",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/bymsec/victory-rx580",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-02T23:00:57Z"
+    },
+    {
+      "id": "mod-z-rox-mandyhub",
+      "name": "mandyhub",
+      "summary": "Community launcher",
+      "kind": "launcher",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": "v0.1.6",
+      "repo": "https://github.com/Z-rox/mandyhub",
+      "trust": "B",
+      "risk": 17,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/Z-rox/mandyhub/releases/download/v0.1.6/Mandyhub.exe",
+          "name": "Mandyhub.exe",
+          "kind": "binary",
+          "size": 7944192,
+          "sha256": "7db9ac42de45c52cc90a4b43b9f3c63cea1ecef1c63b003cdcd8a31d0ad66af6"
+        }
+      ],
+      "updated": "2026-11-27T17:48:19Z"
+    },
+    {
+      "id": "mod-breadbbbb-rpf9-explorer",
+      "name": "rpf9-explorer",
+      "summary": "Windows RPF archive explorer with model, texture, audio and video previews, asset export, and saved replacement projects.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": "v1.4",
+      "repo": "https://github.com/breadbbbb/rpf9-explorer",
+      "trust": "B",
+      "risk": 12,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/breadbbbb/rpf9-explorer/releases/download/v1.4/rpf9-explorer-1.4-linux-arm64.tar.gz",
+          "name": "rpf9-explorer-1.4-linux-arm64.tar.gz",
+          "kind": "archive",
+          "size": 70107932,
+          "sha256": "bdaa2413a9771e63f5953b6b533f023de7ab2722a773eb59ff92e9494340a7d2"
+        },
+        {
+          "url": "https://github.com/breadbbbb/rpf9-explorer/releases/download/v1.4/rpf9-explorer-1.4-linux-x64.tar.gz",
+          "name": "rpf9-explorer-1.4-linux-x64.tar.gz",
+          "kind": "archive",
+          "size": 74159862,
+          "sha256": "97e807144252c6188c610a79af849fb0c47f006b93c3fd6634f118101e0e40d2"
+        },
+        {
+          "url": "https://github.com/breadbbbb/rpf9-explorer/releases/download/v1.4/rpf9-explorer-1.4-osx-arm64.tar.gz",
+          "name": "rpf9-explorer-1.4-osx-arm64.tar.gz",
+          "kind": "archive",
+          "size": 74137804,
+          "sha256": "7bd088886acee6a3e6f5b2e0e30fc9fe32e16bb64dbc5c31ccbcc4846f69e644"
+        },
+        {
+          "url": "https://github.com/breadbbbb/rpf9-explorer/releases/download/v1.4/rpf9-explorer-1.4-osx-x64.tar.gz",
+          "name": "rpf9-explorer-1.4-osx-x64.tar.gz",
+          "kind": "archive",
+          "size": 77833010,
+          "sha256": "473087e895765c414a7bdb9d4c758006f606e8040075e9f6c60479a00c511021"
+        },
+        {
+          "url": "https://github.com/breadbbbb/rpf9-explorer/releases/download/v1.4/rpf9-explorer-1.4-SHA256SUMS.txt",
+          "name": "rpf9-explorer-1.4-SHA256SUMS.txt",
+          "kind": "document",
+          "size": 599,
+          "sha256": "c0b7b20644e435a5892bb6db73d90173663dac3a4a71ed4f618a30496644159b"
+        },
+        {
+          "url": "https://github.com/breadbbbb/rpf9-explorer/releases/download/v1.4/rpf9-explorer-1.4-source.zip",
+          "name": "rpf9-explorer-1.4-source.zip",
+          "kind": "archive",
+          "size": 1600758,
+          "sha256": "e204b65981a2b49654deabd7bfb4a01934e7e7c1237148ec68856d8d864edb99"
+        },
+        {
+          "url": "https://github.com/breadbbbb/rpf9-explorer/releases/download/v1.4/rpf9-explorer-1.4-windows-x64.zip",
+          "name": "rpf9-explorer-1.4-windows-x64.zip",
+          "kind": "archive",
+          "size": 95851922,
+          "sha256": "a43727ef46d62db361f11ac9d2315d4473277a8bdd0bdd745e23aa83fc59efe2"
+        }
+      ],
+      "updated": "2026-11-24T07:58:59Z"
+    },
+    {
+      "id": "mod-jamescicada-gtavi-recomp",
+      "name": "GTAVI-Recomp",
+      "summary": "A translation layer for the PS5 version of the game to work natively on the PC",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "ps5-jailbreak"
+      ],
+      "status": "verified",
+      "license": "GPL-2.0",
+      "version": null,
+      "repo": "https://github.com/JamesCicada/GTAVI-Recomp",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-27T22:38:24Z"
+    },
+    {
+      "id": "mod-rorodev6-victory",
+      "name": "victory",
+      "summary": "GTA VI (Xbox Series) native runtime for Windows - no game data included",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/rorodev6/victory",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-25T19:55:10Z"
+    },
+    {
+      "id": "mod-desertgamer-viport",
+      "name": "VIPort",
+      "summary": "VIPort: independent, community-built project on the VIctory codebase. Runs GTA VI (Xbox) on Windows. Not playable yet, reaches the first cutscene. No game data. Help wanted.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/DesertGamer/VIPort",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-26T15:39:59Z"
+    },
+    {
+      "id": "mod-whiteh4cker-tr-victory-sm86",
+      "name": "VIctory_sm86",
+      "summary": "VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": "0.1.0",
+      "repo": "https://github.com/whiteh4cker-tr/VIctory_sm86",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-29T15:08:33Z"
+    },
+    {
+      "id": "mod-kyles98-victory-neo",
+      "name": "VIctory-Neo",
+      "summary": "The Xbox Series build of the title running natively on a Windows PC from your own dump: 33 fps at 2560x1440 on an RTX 3090 Ti (66 shown with frame generation), 38-39 at 1080p. A measured build of VIctory (via foxhound and VIctory-NVIDIA): mirrors reflect, every shader translates on NVIDIA cards. No game files.",
+      "kind": "patch",
+      "category": "scripts",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/KyleS98/VIctory-Neo",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-03T08:43:17Z"
+    },
+    {
+      "id": "mod-airkyzzz-victory-turing",
+      "name": "VIctory-Turing",
+      "summary": "VIctory build tuned for RTX 20-series, 6 GB VRAM and 16 GB RAM PCs (GPL-3.0, based on VIctory-NVIDIA + low-end fork fixes). Results and setup: TURING.md. Bring your own copy of the title.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/AirKyzzZ/VIctory-Turing",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-02T11:01:00Z"
+    },
+    {
+      "id": "mod-paveledits-scarlettmac",
+      "name": "ScarlettMac",
+      "summary": "Xbox Series X|S compatibility on Apple Silicon. Built on XCL with CrossOver and D3DMetal.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-2.0",
+      "version": null,
+      "repo": "https://github.com/paveledits/ScarlettMac",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-28T18:02:44Z"
+    },
+    {
+      "id": "mod-caiocpl-victory-low-end",
+      "name": "victory-low-end",
+      "summary": "Xbox Series GDK compatibility layer tuned for low-end PCs (4C/8T CPU, 8 GB GPU)",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/caiocpl/victory-low-end",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-01T03:48:39Z"
+    },
+    {
+      "id": "mod-defiater-ps-patch-miami-complete-edition",
+      "name": "ps-patch-miami-complete-edition",
+      "summary": "Single merged XML patch for PS Patch System combining GTA 6 (Grand Theft Auto VI) community patches",
+      "kind": "patch",
+      "category": "scripts",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": "v4.0",
+      "repo": "https://github.com/deFIATer/ps-patch-miami-complete-edition",
+      "trust": "B",
+      "risk": 17,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/download/v4.0/PPSA38500.xml",
+          "name": "PPSA38500.xml",
+          "kind": "other",
+          "size": 68673,
+          "sha256": "37137a59f2b2280d8f59d3a5859653158395e4824889ae589ef02895ef03619e"
+        }
+      ],
+      "updated": "2026-12-01T09:33:35Z"
+    },
+    {
+      "id": "mod-onlymoisties-gta6-boottest",
+      "name": "GTA6-BootTest",
+      "summary": "Stand-in DLLs and harness that boot the Xbox Series X|S GTA VI build on Windows up to the GPU wall. No game code or data.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": "v0.1.0",
+      "repo": "https://github.com/OnlyMoisties/GTA6-BootTest",
+      "trust": "B",
+      "risk": 17,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/OnlyMoisties/GTA6-BootTest/releases/download/v0.1.0/GTA6-BootTest-v0.1.0-win64.zip",
+          "name": "GTA6-BootTest-v0.1.0-win64.zip",
+          "kind": "archive",
+          "size": 656298,
+          "sha256": "9d193b66e71dc31173001e45c578e7382808a2d259efd62d1cb043798c53e8e9"
+        }
+      ],
+      "updated": "2026-11-24T01:09:59Z"
+    },
+    {
+      "id": "mod-jadeowaowa-scarlett-layer",
+      "name": "scarlett-layer",
+      "summary": "Experimental Windows x64 / D3D12 compatibility layer for unpacked, unencrypted Xbox Series X|S (GDK) executables",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "Apache-2.0",
+      "version": null,
+      "repo": "https://github.com/jadeowaowa/scarlett-layer",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-24T00:30:36Z"
+    },
+    {
+      "id": "mod-modpapi-scripthook-vi",
+      "name": "scripthook-vi",
+      "summary": "Script hook, C/C++ SDK, typed NativeDB and mod-menu toolkit for GTA VI story mode (offline only). Runs today on the Xbox build under a VIctory-based layer.",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/modpapi/scripthook-vi",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-02T16:03:21Z"
+    },
+    {
+      "id": "mod-iamnotsiob-leonida-ce",
+      "name": "leonida-ce",
+      "summary": "Leonida CE: community edition of Leonida, GTA VI (Xbox Series) static recompilation, built on your PC from your own copy. GPLv3.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/IAmNotSiob/leonida-ce",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-02T07:45:43Z"
+    },
+    {
+      "id": "mod-64bitmango-gdkrt-macos",
+      "name": "gdkrt-macos",
+      "summary": "Runs Xbox Series (GDK) x86-64 applications on Apple Silicon Macs through Wine and Rosetta 2, with a native Metal backend.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/64bitMango/gdkrt-macos",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-03T04:57:02Z"
+    },
+    {
+      "id": "mod-fabriziodee-3r1-graphics-macos",
+      "name": "3r1-Graphics-macOS",
+      "summary": "Experimental Graphics V5 launcher and VIctory setup for Apple Silicon macOS",
+      "kind": "launcher",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/fabriziodee/3r1-Graphics-macOS",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-03T00:10:43Z"
+    },
+    {
+      "id": "mod-lukamanstein-chimera",
+      "name": "CHIMERA",
+      "summary": "Runs an Xbox Series title natively on Windows 10/11 (Direct3D 12), tuned for NVIDIA. Built on victory-fork with VItoriaBr's shader fixes and vx-layer's texture copy-back; installer included. No game files.",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/LukaManstein/CHIMERA",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-26T09:56:11Z"
+    },
+    {
+      "id": "mod-aoody743-metalvi",
+      "name": "MetalVI",
+      "summary": "Run the Game on Apple Silicon Macs (M1–M5): native Metal backend, zero-copy unified memory, Metal Shader Converter. Bring your own game.",
+      "kind": "utility",
+      "category": "scripts",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/Aoody743/MetalVI",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-02T13:59:49Z"
+    },
+    {
+      "id": "mod-soldsawn-ps5-gta6-rawaim",
+      "name": "ps5-gta6-rawaim",
+      "summary": "PC-like Mouse & Keyboard support for GTA VI (PPSA38500) on jailbroken PS5 — true 1:1 raw mouse aim + automatic on-foot/vehicle/menu switching.",
+      "kind": "menu",
+      "category": "scripts",
+      "targets": [
+        "ps5-jailbreak"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": "v1.2.1",
+      "repo": "https://github.com/soldsawn/ps5-gta6-rawaim",
+      "trust": "B",
+      "risk": 17,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/soldsawn/ps5-gta6-rawaim/releases/download/v1.2.1/ps5-gta6-gyro.elf",
+          "name": "ps5-gta6-gyro.elf",
+          "kind": "other",
+          "size": 113696,
+          "sha256": "e5eaaee5c127aed0b47f07953599d5e2d75d491b556d45b9c640b70955a128f2"
+        },
+        {
+          "url": "https://github.com/soldsawn/ps5-gta6-rawaim/releases/download/v1.2.1/ps5-kbm-bridge-rawaim.elf",
+          "name": "ps5-kbm-bridge-rawaim.elf",
+          "kind": "other",
+          "size": 1450064,
+          "sha256": "c80540e198ad94df31dcb96323ad91a319e61ce881a77830fe2e91a80b6f1c0b"
+        }
+      ],
+      "updated": "2026-12-01T20:22:42Z"
+    },
+    {
+      "id": "mod-sentinelinteractive-0x52504639",
+      "name": "0x52504639",
+      "summary": "RPF9 format research notes, catalogues and tooling for GTA VI. Own-copy research; no game assets.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/SentinelInteractive/0x52504639",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-30T15:26:18Z"
+    },
+    {
+      "id": "mod-voidgrain-vice-suite",
+      "name": "vice-suite",
+      "summary": "Sleek 4K frosted-glass story-mode mod menu for GTA VI on PS5 — 254 vehicles, world & chaos tools, visual fixes, and auto-loader.",
+      "kind": "menu",
+      "category": "scripts",
+      "targets": [
+        "ps5-jailbreak"
+      ],
+      "status": "verified",
+      "license": "NOASSERTION",
+      "version": "v1.4.1",
+      "repo": "https://github.com/voidgrain/vice-suite",
+      "trust": "B",
+      "risk": 15,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/voidgrain/vice-suite/releases/download/v1.4.1/SHA256SUMS.txt",
+          "name": "SHA256SUMS.txt",
+          "kind": "document",
+          "size": 257,
+          "sha256": "33c73280eff1b8d1cbb06d58c7c3703fe98f6069f5be010b85ec223b3bda0877"
+        },
+        {
+          "url": "https://github.com/voidgrain/vice-suite/releases/download/v1.4.1/ViceSuiteAutoLoader.elf",
+          "name": "ViceSuiteAutoLoader.elf",
+          "kind": "other",
+          "size": 756264,
+          "sha256": "6cb56b92cd48b50eabdf87486fd0a4b5f9bca982846aaeed2f7952d7f910c85a"
+        },
+        {
+          "url": "https://github.com/voidgrain/vice-suite/releases/download/v1.4.1/ViceSuiteLoader.elf",
+          "name": "ViceSuiteLoader.elf",
+          "kind": "other",
+          "size": 739720,
+          "sha256": "95b37fa4fb5f8899b9abc1f4a2f6141c9fc353ff923ba70eab9469b05a42183d"
+        },
+        {
+          "url": "https://github.com/voidgrain/vice-suite/releases/download/v1.4.1/vice_suite.elf",
+          "name": "vice_suite.elf",
+          "kind": "other",
+          "size": 697816,
+          "sha256": "aa793cb0c865128a41a6cc4ad2e1696c53f5bda0d0c593063f93f1f535c94b8d"
+        }
+      ],
+      "updated": "2026-12-01T18:39:08Z"
+    },
+    {
+      "id": "mod-kalinizer-victory-polaris",
+      "name": "victory-polaris",
+      "summary": "GTA VI Xbox emulator patches for AMD Polaris (RX 560 XT / GCN 4): mesh emulation, GFX10 shader translation, PresentX compositing, memory fixes. Source only - no game data.",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/kalinizer/victory-polaris",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-30T12:36:17Z"
+    },
+    {
+      "id": "mod-gookie-dev-g6shim",
+      "name": "g6shim",
+      "summary": "Clean-room replacements for console system DLLs that let console game executables run natively on Windows, without emulation. ",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/gookie-dev/g6shim",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-26T00:43:02Z"
+    },
+    {
+      "id": "mod-cyberpulse2077-opensix",
+      "name": "OpenSix",
+      "summary": "Browse and extract GTA VI RPF9 archives on Windows. Preview models, textures, audio, and video, then export FBX, GLB, or DDS.",
+      "kind": "audio",
+      "category": "audio",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "NOASSERTION",
+      "version": "v1.6.0",
+      "repo": "https://github.com/cyberpulse2077/OpenSix",
+      "trust": "B",
+      "risk": 15,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/cyberpulse2077/OpenSix/releases/download/v1.6.0/OpenSix-native-source.zip",
+          "name": "OpenSix-native-source.zip",
+          "kind": "archive",
+          "size": 20745103,
+          "sha256": "5a2feeaad583b00b9b25d80186caa11c6aff851b5ae2037c55645405c3df75ab"
+        },
+        {
+          "url": "https://github.com/cyberpulse2077/OpenSix/releases/download/v1.6.0/OpenSix.exe",
+          "name": "OpenSix.exe",
+          "kind": "binary",
+          "size": 146415105,
+          "sha256": "afe19e9828d624416e4cbc57c5af6438cf696bb7079d5c2900f6015289bffb2c"
+        }
+      ],
+      "updated": "2026-11-29T00:44:46Z"
+    },
+    {
+      "id": "mod-sub-north-xbox-hle-lab",
+      "name": "xbox-hle-lab",
+      "summary": "Xbox Series to Windows runtime lab: xcl patches, crash-time probes, verified first-run notes and falsified hypotheses.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/sub-north/xbox-hle-lab",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-24T15:35:47Z"
+    },
+    {
+      "id": "mod-sstgxf-scarlettcompat",
+      "name": "ScarlettCompat",
+      "summary": "a quick possible tester before recomp for giggles ",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/SSTGxf/ScarlettCompat",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-26T22:55:43Z"
+    },
+    {
+      "id": "mod-macosporters-betterxen",
+      "name": "betterxen",
+      "summary": "Hybrid-first Apple Silicon compatibility research built around CrossOver (externally installed), with BetterXen integration, diagnostics and benchmarking, and preserved independent native ARM64 and Metal research (paused).",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/MacosPorters/betterxen",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-03T03:39:41Z"
+    },
+    {
+      "id": "mod-shitisix-native-victory-macos",
+      "name": "native-victory-macos",
+      "summary": "Native macOS port of VIctory for Apple Silicon: the Xbox Series build running on Metal. No game files included.",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/shitisix/native-victory-macos",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-01T12:29:25Z"
+    },
+    {
+      "id": "mod-justyyin-cyberleek-gta6-malware",
+      "name": "Cyberleek-Gta6-Malware",
+      "summary": "How Cyberleek hacks you / Wie Cyberleek euch hackt: malware analysis of the fake GTA VI \"Cyberleek Launcher\". EN/DE, IOCs, Sigma, YARA.",
+      "kind": "launcher",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "NOASSERTION",
+      "version": "v1.9",
+      "repo": "https://github.com/Justyyin/Cyberleek-Gta6-Malware",
+      "trust": "B",
+      "risk": 15,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/Justyyin/Cyberleek-Gta6-Malware/releases/download/v1.9/Cyberleek-Analyse_DE.pdf",
+          "name": "Cyberleek-Analyse_DE.pdf",
+          "kind": "document",
+          "size": 14932472,
+          "sha256": "d3e6a18288095bd51657f64950e8c4dd31641c778e4384fb5410bb7c7fb06e89"
+        },
+        {
+          "url": "https://github.com/Justyyin/Cyberleek-Gta6-Malware/releases/download/v1.9/Cyberleek-Analysis_EN.pdf",
+          "name": "Cyberleek-Analysis_EN.pdf",
+          "kind": "document",
+          "size": 14889326,
+          "sha256": "3cdae9fff53334d2d68becd795305fd566199194f99c11a5862b1b2879f9540c"
+        }
+      ],
+      "updated": "2026-11-29T14:19:34Z"
+    },
+    {
+      "id": "mod-cloverfield11-metvl",
+      "name": "MetVL",
+      "summary": "MetVL: Native Apple Silicon Metal & Rosetta 2 Runtime for GTA VI (Americas) - Fork of VIctory",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/cloverfield11/MetVL",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-27T16:37:58Z"
+    },
+    {
+      "id": "mod-hussnuss-6stars",
+      "name": "6stars",
+      "summary": "Independent world explorer engine for GTA VI",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": "0.1.0",
+      "repo": "https://github.com/HussNuss/6stars",
+      "trust": "B",
+      "risk": 12,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/HussNuss/6stars/releases/download/0.1.0/6stars-windows-x64-0.1.0.zip",
+          "name": "6stars-windows-x64-0.1.0.zip",
+          "kind": "archive",
+          "size": 35264487,
+          "sha256": "8d3155d7f8ed27eb030437a217c48b98b3399f7396b99f9f1a91fef0f630670f"
+        }
+      ],
+      "updated": "2026-11-24T11:40:12Z"
+    },
+    {
+      "id": "mod-pomxark-bcpack-gpu-hlsl",
+      "name": "bcpack-gpu-hlsl",
+      "summary": "Clean-room Xbox Series BCPack GPU decoder & 4K AAA benchmark (DX12 HLSL SM 6.6 + Vulkan 1.3 SPIR-V): 11.33 GB/s BC1, 6.02 GB/s BC7 rANS, Zero-Copy C-ABI, 1.25M Descriptor Paging, 12.41M Mesh Shaders + Hi-Z @ 150.6 FPS on RTX 5080 (19/19 PASS).",
+      "kind": "patch",
+      "category": "scripts",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "NOASSERTION",
+      "version": "v0.10.0",
+      "repo": "https://github.com/POMXARK/bcpack-gpu-hlsl",
+      "trust": "B",
+      "risk": 15,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/POMXARK/bcpack-gpu-hlsl/releases/download/v0.10.0/bcpack-gpu-demos-v0.10.0-win64.zip",
+          "name": "bcpack-gpu-demos-v0.10.0-win64.zip",
+          "kind": "archive",
+          "size": 3158330,
+          "sha256": "788b1c610859e9f04c8ffb0c7cacac4210d93b7c10eff0b9982b057d2feab5e4"
+        },
+        {
+          "url": "https://github.com/POMXARK/bcpack-gpu-hlsl/releases/download/v0.10.0/bcpack-gpu-sdk-v0.10.0-win64.zip",
+          "name": "bcpack-gpu-sdk-v0.10.0-win64.zip",
+          "kind": "archive",
+          "size": 478283,
+          "sha256": "780da66d2a8fc492e59e90789a916c5e1895b0a762320081e1032021d3256d06"
+        }
+      ],
+      "updated": "2026-11-29T06:53:12Z"
+    },
+    {
+      "id": "mod-5headsmartbtw-leonida-framelab",
+      "name": "leonida-framelab",
+      "summary": "Independent experimental rendering SDK for DLSS Super Resolution and Frame Generation. Vulkan and Direct3D 12 backends, portable C ABI, explicit GPU synchronization, resource lifetime management and reproducible cross-GPU validation.",
+      "kind": "framework",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/5headsmartbtw/leonida-framelab",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-28T12:43:57Z"
+    },
+    {
+      "id": "mod-codingkoala-bink2-decoder",
+      "name": "bink2-decoder",
+      "summary": "Open Bink 2 (.bk2) video decoder",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "Apache-2.0",
+      "version": null,
+      "repo": "https://github.com/codingkoala/bink2-decoder",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-23T18:04:37Z"
+    },
+    {
+      "id": "mod-killiang-gta6-mod-sdk",
+      "name": "gta6-mod-sdk",
+      "summary": "Native mod SDK for the Xbox Series GTA 6 build on PC via VIctory: C ABI, hooks, overlay, cheat menu (god mode, teleport, money, time)",
+      "kind": "framework",
+      "category": "tools",
+      "targets": [
+        "ps5-jailbreak",
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/KillianG/gta6-mod-sdk",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-02T10:18:55Z"
+    },
+    {
+      "id": "mod-0x000null-vicehook",
+      "name": "vicehook",
+      "summary": "GTA VI script hook, .asi plugin loader and trainer (ViceMenu mod menu) for story mode under VIctory. Native console, call tracer, spawning SDK.",
+      "kind": "framework",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "NOASSERTION",
+      "version": "v0.3.0",
+      "repo": "https://github.com/0x000NULL/vicehook",
+      "trust": "B",
+      "risk": 15,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.3.0/ViceHook-0.3.0.zip",
+          "name": "ViceHook-0.3.0.zip",
+          "kind": "archive",
+          "size": 639866,
+          "sha256": "94c2aee873ee5368d86db2e5fe1f2b6cde636bda07961ae1b7aed021e699e051"
+        }
+      ],
+      "updated": "2026-12-01T22:01:09Z"
+    },
+    {
+      "id": "mod-dxhiio-victory-belobug-amd",
+      "name": "VIctory-Belobug-AMD",
+      "summary": "Mirror of https://github.com/Belobug/VIctory-Belobug-AMD",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/Dxhiio/VIctory-Belobug-AMD",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-26T18:54:11Z"
+    },
+    {
+      "id": "mod-ahmet-dedeler-weather-study",
+      "name": "weather-study",
+      "summary": "Open-source WebGL2 weather engine and timecycle visualizer with volumetric clouds, ocean reflections, branching lightning, and 4K capture. Inspired by RPF9 research.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/Ahmet-Dedeler/weather-study",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-24T13:03:56Z"
+    },
+    {
+      "id": "mod-ahmet-dedeler-xcl",
+      "name": "xcl",
+      "summary": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-2.0",
+      "version": null,
+      "repo": "https://github.com/Ahmet-Dedeler/xcl",
+      "trust": "B",
+      "risk": 20,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-26T05:00:05Z"
+    },
+    {
+      "id": "mod-pomxark-bcpack-gpu-sdk",
+      "name": "bcpack-gpu-sdk",
+      "summary": "Clean-room Xbox Series BCPack (MDU rANS) GPU Compute SDK: Zero-Copy DX12 C-ABI DLL, Gfx10 Detiler, SM 6.6 Descriptor Pager, Compute RayQuery RTGI & Vulkan 1.3 SPIR-V Kernels",
+      "kind": "framework",
+      "category": "tools",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "NOASSERTION",
+      "version": "v0.16.0",
+      "repo": "https://github.com/POMXARK/bcpack-gpu-sdk",
+      "trust": "B",
+      "risk": 20,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/POMXARK/bcpack-gpu-sdk/releases/download/v0.16.0/bcpack_gpu.dll",
+          "name": "bcpack_gpu.dll",
+          "kind": "binary",
+          "size": 901632,
+          "sha256": "d59386ab5de0c0b0ec371176630f5e1b7c30ee223776c798bfd7488766a81efb"
+        },
+        {
+          "url": "https://github.com/POMXARK/bcpack-gpu-sdk/releases/download/v0.16.0/bcpack_gpu.dll.lib",
+          "name": "bcpack_gpu.dll.lib",
+          "kind": "other",
+          "size": 7352,
+          "sha256": "930707473d22cfbcec31f53daf87c7b2c62321e65dd19746bcd5ad206c347000"
+        },
+        {
+          "url": "https://github.com/POMXARK/bcpack-gpu-sdk/releases/download/v0.16.0/bcpack_gpu.h",
+          "name": "bcpack_gpu.h",
+          "kind": "other",
+          "size": 12163,
+          "sha256": "077d04b01a90e65f36d28ccc98da5e769b9622f368b82de299b2fc1b303ca1d1"
+        }
+      ],
+      "updated": "2026-11-29T03:40:06Z"
+    },
+    {
+      "id": "mod-4lwayz-portwatch-vi",
+      "name": "portwatch-vi",
+      "summary": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": null,
+      "repo": "https://github.com/4lwayz/portwatch-vi",
+      "trust": "C",
+      "risk": 32,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-03T06:23:24Z"
+    },
+    {
+      "id": "mod-ahmet-dedeler-awesome-gta6-reverse-engineering",
+      "name": "awesome-gta6-reverse-engineering",
+      "summary": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "ps5-jailbreak",
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "NOASSERTION",
+      "version": null,
+      "repo": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-02T23:40:09Z"
+    },
+    {
+      "id": "mod-freminet-scarlettx",
+      "name": "ScarlettX",
+      "summary": "Experimental, clean-room Xbox Series X|S (Scarlett) HLE and compatibility layer for Windows x64.",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": null,
+      "repo": "https://github.com/Freminet/ScarlettX",
+      "trust": "C",
+      "risk": 32,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-22T10:38:07Z"
+    },
+    {
+      "id": "mod-plutonusdev-openera",
+      "name": "OpenEra",
+      "summary": "An open-source compatibility layer and runtime environment for running Xbox One / Series X|S (Era / GameCore) titles natively on Windows.",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/PlutonusDev/OpenEra",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-03T08:04:28Z"
+    },
+    {
+      "id": "mod-0xjohnnydev-macbox-gdk",
+      "name": "macbox-gdk",
+      "summary": "General-purpose Xbox Series X|S (GDK) compatibility layer with a native Metal backend for Apple Silicon macOS",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/0xjohnnydev/macbox-gdk",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-02T16:42:17Z"
+    },
+    {
+      "id": "mod-rpatty-dev-percystar",
+      "name": "PercyStar",
+      "summary": "PercyStar — High-speed Rust RPF9 archive explorer, D3D11 Bink2 player, and ADAT Opus audio decoder",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "NOASSERTION",
+      "version": "v1.7.1",
+      "repo": "https://github.com/rpatty-dev/PercyStar",
+      "trust": "C",
+      "risk": 30,
+      "install": "download-asset",
+      "artifacts": [
+        {
+          "url": "https://github.com/rpatty-dev/PercyStar/releases/download/v1.7.1/PercyStar.exe",
+          "name": "PercyStar.exe",
+          "kind": "binary",
+          "size": 12017664,
+          "sha256": "adadddfeeea78747cf904718cb5bd6afe88227afd78bfe25b052ea74b880f59c"
+        },
+        {
+          "url": "https://github.com/rpatty-dev/PercyStar/releases/download/v1.7.1/PercyStar_v1.7.1_Win64.zip",
+          "name": "PercyStar_v1.7.1_Win64.zip",
+          "kind": "archive",
+          "size": 5758239,
+          "sha256": "70b38a2d9909c7edd679f1ace96243ab9f4e3463b62e8c639a4b9bd97fd6bee5"
+        }
+      ],
+      "updated": "2026-11-29T15:27:54Z"
+    },
+    {
+      "id": "mod-opencommunityedition-openscarlett",
+      "name": "OpenScarlett",
+      "summary": null,
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "AGPL-3.0",
+      "version": null,
+      "repo": "https://github.com/OpenCommunityEdition/OpenScarlett",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-25T09:45:19Z"
+    },
+    {
+      "id": "mod-drycheetah84-tombox",
+      "name": "TomBox",
+      "summary": "A Xbox Series X|S Emulator Designed to map and shim system apis to run games seamlessly",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": null,
+      "repo": "https://github.com/drycheetah84/TomBox",
+      "trust": "C",
+      "risk": 32,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-22T22:42:07Z"
+    },
+    {
+      "id": "mod-fxceless-blackbebec",
+      "name": "blackbebec",
+      "summary": "BBC (blackbebec): a recompilation-style translation layer for running a console title on a Windows PC, with its launcher BBL (blackbebelauncher). Work in progress. No game files.",
+      "kind": "launcher",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/fxceless/blackbebec",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-01T19:44:36Z"
+    },
+    {
+      "id": "mod-projectleonida-mandy-macos",
+      "name": "Mandy-MacOS",
+      "summary": "VIctory-based MacOS port of GTA VI. Contains no game files.",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/ProjectLeonida/Mandy-MacOS",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-30T22:45:15Z"
+    },
+    {
+      "id": "mod-ahmet-dedeler-percy6stars",
+      "name": "Percy6Stars",
+      "summary": "Percy6Stars: Rust RPF9/TTPF archive explorer with in-app BK2 video, AWC audio previews and 3D model browsing on macOS and Windows. Built on PercyStar by rpatty-dev.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "NOASSERTION",
+      "version": null,
+      "repo": "https://github.com/Ahmet-Dedeler/Percy6Stars",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-02T23:40:58Z"
+    },
+    {
+      "id": "mod-mrseeo-victory-intel-arc",
+      "name": "VIctory-Intel-Arc",
+      "summary": "Fork of VIctory for Intel videocards",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/MRSEEO/VIctory-Intel-Arc",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-27T22:00:50Z"
+    },
+    {
+      "id": "mod-fabriziodee-3r1-native-metal",
+      "name": "3r1-Native-Metal",
+      "summary": "Experimental native ARM64 Metal graphics backend for Apple Silicon and VIctory",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "NOASSERTION",
+      "version": null,
+      "repo": "https://github.com/fabriziodee/3r1-Native-Metal",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-02T23:15:04Z"
+    },
+    {
+      "id": "mod-lynxnathan-rage-tools-vi",
+      "name": "rage-tools-vi",
+      "summary": "RPF9 extraction and analysis toolkit",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "ps5-jailbreak"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/lynxnathan/rage-tools-vi",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-28T12:01:54Z"
+    },
+    {
+      "id": "mod-holyroses-gta6-explorer",
+      "name": "gta6-explorer",
+      "summary": "Read-only, dependency-free Python toolkit for exploring GTA VI packages and extracting textures, audio, video, shaders, and metadata.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/HolyRoses/gta6-explorer",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-02T15:24:11Z"
+    },
+    {
+      "id": "mod-ahmet-dedeler-bcpack-rs",
+      "name": "bcpack-rs",
+      "summary": "Decoder for Xbox Series BCPack (MDU rANS) textures. Rust library decodes BC1, BC3, BC4, BC5 and BC7; CLI exports BC1 to PNG/DDS; BC6H entropy solved. No game data.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "NOASSERTION",
+      "version": null,
+      "repo": "https://github.com/Ahmet-Dedeler/bcpack-rs",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-29T04:42:47Z"
+    },
+    {
+      "id": "mod-designwithtommy-6to5m",
+      "name": "6to5m",
+      "summary": "GTA VI (Xbox Series X|S) to GTA V / FiveM converter: pure-Rust CLI + MCP server for RPF9, BCPack, ydr/ytd/ybn/ymap",
+      "kind": "utility",
+      "category": "scripts",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/DesignWithTommy/6to5m",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-23T23:52:40Z"
+    },
+    {
+      "id": "mod-coreylyu76-gta6-save-editor",
+      "name": "gta6-save-editor",
+      "summary": "Edit the money in your GTA VI story-mode save on PS5. No jailbreak needed. Free and open source.",
+      "kind": "utility",
+      "category": "scripts",
+      "targets": [
+        "ps5-jailbreak"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/CoreyLyu76/gta6-save-editor",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-23T17:27:58Z"
+    },
+    {
+      "id": "mod-shrewbrewsh-openrpf9",
+      "name": "OpenRPF9",
+      "summary": "A lightweight Windows tool for inspecting and carving data out of Rockstar RPF9 archives.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/shrewbrewsh/OpenRPF9",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-23T02:51:38Z"
+    },
+    {
+      "id": "mod-daeken-xsxemu",
+      "name": "XSXEmu",
+      "summary": "Experimental Xbox Series X|S Emulator for macOS",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/daeken/XSXEmu",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-27T17:36:19Z"
+    },
+    {
+      "id": "mod-xavifortes-copperframe",
+      "name": "Copperframe",
+      "summary": "Xbox Series Emulator, mainly focused on AMD GPUs (RDNA)",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/XaviFortes/Copperframe",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-02T17:37:34Z"
+    },
+    {
+      "id": "mod-ahmet-dedeler-rage9-re",
+      "name": "rage9-re",
+      "summary": "Decoder for RAGE9 script.rpf and anim.rpf (PSO script data, crAnimation channels) with glTF 2.0 export. Rust + Python.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "NOASSERTION",
+      "version": null,
+      "repo": "https://github.com/Ahmet-Dedeler/rage9-re",
+      "trust": "C",
+      "risk": 35,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-24T03:07:23Z"
+    },
+    {
+      "id": "mod-kry-vex-gta-xbox-inspector",
+      "name": "XBOX-Inspector",
+      "summary": "An independent Rust toolkit for recompiling Xbox Series XIS files, inspecting open streams, and running static compatibility pre-checks. It is being developed as an emulator aimed at running GTA VI.",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/kry-vex-gta/XBOX-Inspector",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-23T18:20:58Z"
+    },
+    {
+      "id": "mod-ybucaille-nativ64",
+      "name": "nativ64",
+      "summary": "Windows host APIs reimplemented natively on Linux, so Xbox Series games run without Wine or Proton. Rust, base-agnostic, function by function.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "Apache-2.0",
+      "version": null,
+      "repo": "https://github.com/Ybucaille/nativ64",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-03T06:18:39Z"
+    },
+    {
+      "id": "mod-joshrob297-rpf9-research",
+      "name": "rpf9-research",
+      "summary": "Ingenieria inversa del contenedor RPF9 de GTA VI (Xbox Series): cabecera, TOC y tabla de nombres",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/JoshRob297/rpf9-research",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-24T19:42:10Z"
+    },
+    {
+      "id": "mod-lilbigjp-ztrx-ps5-save-import",
+      "name": "ztrx-ps5-save-import",
+      "summary": "Load decrypted PS5 GTA VI saves in the Xbox build under ztrx (save converter + ztrx patch). No game files.",
+      "kind": "patch",
+      "category": "scripts",
+      "targets": [
+        "ps5-jailbreak",
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/LilBigJP/ztrx-ps5-save-import",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-25T03:57:05Z"
+    },
+    {
+      "id": "mod-firtoz-leonida-unfolded",
+      "name": "leonida-unfolded",
+      "summary": "An independent browser viewer for exploring Leonida in 3D with your own game files",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/firtoz/leonida-unfolded",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-01T07:31:52Z"
+    },
+    {
+      "id": "mod-metalwatch-vi-metalwatch-vi-github-io",
+      "name": "metalwatch-vi.github.io",
+      "summary": "Independent Apple Silicon (M1–M6) & PS5 compatibility tracker for VI / Leonida console builds — Native Metal, ARM64 AOT, CrossOver/D3DMetal & audited Mac benchmarks.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "ps5-jailbreak",
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/metalwatch-vi/metalwatch-vi.github.io",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-02T09:34:27Z"
+    },
+    {
+      "id": "mod-zeozeozeo-rpf9",
+      "name": "rpf9",
+      "summary": "Rust reader for RPF9 (9FPR / 0x52504639) archives used in Large Steal Car 6",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "Unlicense",
+      "version": null,
+      "repo": "https://github.com/zeozeozeo/rpf9",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-23T19:41:10Z"
+    },
+    {
+      "id": "mod-sebsilent-vilkan",
+      "name": "vilkan",
+      "summary": "Xbox Series X runtime for Linux — native Vulkan translation",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/SebSilent/vilkan",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-25T20:13:54Z"
+    },
+    {
+      "id": "mod-nothgm-gta6-hash-database",
+      "name": "gta6-hash-database",
+      "summary": "GTA 6 (GTA VI) hash database: 1.1M joaat hashes with names, the PS5 story save decoded (stats, items, vehicles, missions, save keys), radio songs. Searchable TSV + lookup tool.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "ps5-jailbreak"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": "v1.0.0",
+      "repo": "https://github.com/NotHGM/gta6-hash-database",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-01T06:53:59Z"
+    },
+    {
+      "id": "mod-ahmed605-gta6-stringsdatabase",
+      "name": "GTA6-StringsDatabase",
+      "summary": null,
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/ahmed605/GTA6-StringsDatabase",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-clone",
+      "artifacts": [],
+      "updated": "2026-11-30T16:44:09Z"
+    },
+    {
+      "id": "mod-jaylikesbunda-rpf9-audio",
+      "name": "rpf9-audio",
+      "summary": "read-only RPF9/AWC container and audio research toolkit",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/jaylikesbunda/rpf9-audio",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-20T09:00:56Z"
+    },
+    {
+      "id": "mod-frenzy42069-rpf9-tools",
+      "name": "RPF9-tools",
+      "summary": "This repository doesn't contain any code owned, distributed, or created by Take-Two, Rockstar Games, or any of their affiliated companies. All the descriptions are AI hallucinations, and none of the code works, leaving no reason to even look at this repository. *Its use is not recommended for ANYONE.*",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "Unlicense",
+      "version": null,
+      "repo": "https://github.com/frenzy42069/RPF9-tools",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-22T15:51:17Z"
+    },
+    {
+      "id": "mod-ljm-233-xbgtasix",
+      "name": "Xbgtasix",
+      "summary": null,
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/ljm-233/Xbgtasix",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-03T05:49:19Z"
+    },
+    {
+      "id": "mod-ifbars-rage-texture",
+      "name": "rage-texture",
+      "summary": "Rust library and CLI for Xbox BCPack textures. BC1/3/4/5/6H/7 decoding, DDS export, PNG previews and Python bindings. Cache-disabled benchmarks and output-parity checks. No game data.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/ifBars/rage-texture",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-23T23:27:55Z"
+    },
+    {
+      "id": "mod-batatinhafcbatatinha-pixel-xseriesrecomp",
+      "name": "xseriesrecomp",
+      "summary": "Xbox Series X|S game recompilation and compatibility layer",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/batatinhafcbatatinha-pixel/xseriesrecomp",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-03T04:42:50Z"
+    },
+    {
+      "id": "mod-fluffycyannova-bk2tomp4",
+      "name": "BK2toMP4",
+      "summary": "Batch convert Bink 2 (.bk2) videos to MP4 on Windows via RAD Video Tools, with an optional RPF9 Bink carver.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/FluffyCyanNova/BK2toMP4",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-22T18:50:47Z"
+    },
+    {
+      "id": "mod-hoshino-114514-gta6-video-reader",
+      "name": "gta6-video-reader",
+      "summary": "Read and convert Bink2 (.bk2) video streams from RAGE RPF9 archives: carving, decode-pipeline behavior notes, and verification tooling. No game media, no proprietary binaries, no keys.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/hoshino-114514/gta6-video-reader",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-23T11:49:55Z"
+    },
+    {
+      "id": "mod-leonidaforge-leonida-forge",
+      "name": "leonida-forge",
+      "summary": "An open-source GTA VI research and modding toolkit featuring a native desktop app, CLI, asset explorer, script decompiler, and format converters.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/leonidaforge/leonida-forge",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-02T23:31:13Z"
+    },
+    {
+      "id": "mod-leonidaforge-research",
+      "name": "research",
+      "summary": "Open research, documentation, and specifications for GTA VI file formats, scripting systems, and RAGE engine internals.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/leonidaforge/research",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-02T00:32:12Z"
+    },
+    {
+      "id": "mod-kalijerry-victory-xcl-graft",
+      "name": "victory-xcl-graft",
+      "summary": "VIctory as the base, XCL as the shader translator: a process-boundary bridge that gives VIctory's 4,003 refused RDNA2 programs a translation instead of dropping the draws",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/kalijerry/victory-xcl-graft",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-25T19:20:17Z"
+    },
+    {
+      "id": "mod-ahmet-dedeler-bink-player-mac",
+      "name": "bink-player-mac",
+      "summary": "Bink 2 (.bk2) and Bink (.bik) video player for macOS. Open BK2 files on Apple Silicon Macs with QuickTime-style controls: seek bar, pause, volume, fullscreen.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/Ahmet-Dedeler/bink-player-mac",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-24T03:07:28Z"
+    },
+    {
+      "id": "mod-theairbornecoder-lineup",
+      "name": "Lineup",
+      "summary": "A character viewer built on your PC from your own copy.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/TheAirborneCoder/Lineup",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-24T19:03:35Z"
+    },
+    {
+      "id": "mod-starsix55-rustory-vi",
+      "name": "rustory-vi",
+      "summary": "Native Apple Silicon runtime for VIctory: Rust + Metal, no Wine. Unofficial community build, no game files.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/starsix55/rustory-vi",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-02T13:21:22Z"
+    },
+    {
+      "id": "mod-baptistsec-ttpf-spec",
+      "name": "ttpf-spec",
+      "summary": "The GTA VI .ttpf texture container layout as a structured spec and Kaitai Struct definition.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/BaptistSec/ttpf-spec",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-24T10:59:41Z"
+    },
+    {
+      "id": "mod-uiliannn-vitoriabr2-0",
+      "name": "VitoriaBr2.0",
+      "summary": null,
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/uiliannn/VitoriaBr2.0",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-01T05:49:28Z"
+    },
+    {
+      "id": "mod-nineforge0-forge9-mods",
+      "name": "forge9-mods",
+      "summary": "Patch-only mod packs for RPF9 archives, built and applied with forge9. No game files.",
+      "kind": "patch",
+      "category": "scripts",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/nineforge0/forge9-mods",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-clone",
+      "artifacts": [],
+      "updated": "2026-11-25T00:57:09Z"
+    },
+    {
+      "id": "mod-jim-chen2008-gta-vi-audio-rpf-dump",
+      "name": "gta-vi-audio.rpf-dump",
+      "summary": "Export every audio stream of a GTA VI audio.rpf (Opus music/blocks + XMA2) to per-bank folders. Pure Python, no ffmpeg needed.",
+      "kind": "audio",
+      "category": "audio",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/Jim-Chen2008/gta-vi-audio.rpf-dump",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-24T04:36:21Z"
+    },
+    {
+      "id": "mod-akimfomin-portbridge",
+      "name": "PortBridge",
+      "summary": "A shared workspace for Xbox Series compatibility teams. Find related fixes, reuse tests, and share verified results across projects.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": "v0.2.0",
+      "repo": "https://github.com/akimfomin/PortBridge",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-30T11:52:59Z"
+    },
+    {
+      "id": "mod-wifi-revenge-rdna-isa-ref",
+      "name": "rdna-isa-ref",
+      "summary": "LLVM-verified opcode tables and instruction-length decoder for AMD GFX10 (RDNA1/RDNA2) shader code. no_std Rust crate, test corpus and comparison tool.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "Apache-2.0",
+      "version": null,
+      "repo": "https://github.com/wifi-revenge/rdna-isa-ref",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-25T00:46:14Z"
+    },
+    {
+      "id": "mod-alexdeliu-rdna2-conformance",
+      "name": "rdna2-conformance",
+      "summary": "GPU driver probes for console RDNA2 -> DXIL shader translators (VIctory, XCL): which AMD/NVIDIA/Intel drivers break which DXIL",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/alexdeliu/rdna2-conformance",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-25T17:50:37Z"
+    },
+    {
+      "id": "mod-aeroup-scarlettmac-native",
+      "name": "scarlettmac-native",
+      "summary": "Native Xbox Series S runtime for Apple Silicon Macs (Rosetta + Rust + Metal)",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-2.0",
+      "version": null,
+      "repo": "https://github.com/AeroUp/scarlettmac-native",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-30T16:16:37Z"
+    },
+    {
+      "id": "mod-zhangheng815323856-gta6-asset-info",
+      "name": "GTA6-Asset-Info",
+      "summary": "Mirror/backup of https://github.com/TrinitronClient/GTA6-Asset-Info",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/zhangheng815323856/GTA6-Asset-Info",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-clone",
+      "artifacts": [],
+      "updated": "2026-11-25T06:55:15Z"
+    },
+    {
+      "id": "mod-tarekmania-gta6-namehash",
+      "name": "gta6-namehash",
+      "summary": "Shared hash-to-name dictionary for GTA 6 file-format research, built from public GTA V name lists. No game files.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/tarekmania/gta6-namehash",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-12-03T05:52:43Z"
+    },
+    {
+      "id": "mod-ragengineer-gtavi-native-database",
+      "name": "GTAVI-Native-Database",
+      "summary": "Open-source GTA VI native function database, hashes, parameter signatures, and calling convention types.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "MIT",
+      "version": null,
+      "repo": "https://github.com/RAGEngineer/GTAVI-Native-Database",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-29T12:40:56Z"
+    },
+    {
+      "id": "mod-solarthis-victory-macos-m5",
+      "name": "victory-macos-m5",
+      "summary": "GTA VI on Apple Silicon: a fork of VIctory-macOS with runtime changes and frame-time measurements from a MacBook Pro M5. Not playable yet (about 5 FPS). No game files. Help wanted.",
+      "kind": "patch",
+      "category": "scripts",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/Solarthis/victory-macos-m5",
+      "trust": "C",
+      "risk": 25,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-30T00:14:49Z"
+    },
+    {
+      "id": "mod-rafa23xz-victory-shader-census",
+      "name": "victory-shader-census",
+      "summary": "Censo por etapa da tradução de shaders Xbox Series (RDNA2) para DXIL no VIctory - sem dados do jogo",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": "GPL-3.0",
+      "version": null,
+      "repo": "https://github.com/Rafa23xz/victory-shader-census",
+      "trust": "C",
+      "risk": 30,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-24T07:51:45Z"
+    },
+    {
+      "id": "mod-skornuta-victory-memory-stack",
+      "name": "victory-memory-stack",
+      "summary": "Memory stack for any VIctory fork: opt-in patches, a porting guide for coding agents, and the patch series (VRAM 12.6 -> 8.55 GB, same picture)",
+      "kind": "patch",
+      "category": "scripts",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": null,
+      "repo": "https://github.com/skornuta/victory-memory-stack",
+      "trust": "D",
+      "risk": 37,
+      "install": "git-clone",
+      "artifacts": [],
+      "updated": "2026-11-27T20:29:25Z"
+    },
+    {
+      "id": "mod-meetox80-6stars",
+      "name": "6stars",
+      "summary": "[Metal] Independent simple engine for GTA VI map",
+      "kind": "map",
+      "category": "maps",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": null,
+      "repo": "https://github.com/meetox80/6stars",
+      "trust": "D",
+      "risk": 37,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-22T12:37:16Z"
+    },
+    {
+      "id": "mod-offs-rpf9-extract",
+      "name": "rpf9-extract",
+      "summary": "hello r* no copyright material used or provided.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": null,
+      "repo": "https://github.com/offs/rpf9-extract",
+      "trust": "D",
+      "risk": 37,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-20T05:04:23Z"
+    },
+    {
+      "id": "mod-durtyfree-gta-vi-data-dumps",
+      "name": "gta-vi-data-dumps",
+      "summary": "Dodos Rise up and use this GTA VI Data dumps creating content for GTA VI, like mods or scripts.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": null,
+      "repo": "https://github.com/DurtyFree/gta-vi-data-dumps",
+      "trust": "D",
+      "risk": 37,
+      "install": "git-clone",
+      "artifacts": [],
+      "updated": "2026-11-24T15:42:08Z"
+    },
+    {
+      "id": "mod-oguzhanozfe-gta-vi-port-research",
+      "name": "gta-vi-port-research",
+      "summary": "Independent GTA VI Xbox-to-PC research handbook: file formats, reproducible inspection tools, and porting milestones.",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": null,
+      "repo": "https://github.com/oguzhanozfe/gta-vi-port-research",
+      "trust": "D",
+      "risk": 37,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-21T01:09:47Z"
+    },
+    {
+      "id": "mod-dariulone-vi-vr-port",
+      "name": "VI-vr-port",
+      "summary": null,
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": null,
+      "repo": "https://github.com/dariulone/VI-vr-port",
+      "trust": "D",
+      "risk": 37,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-24T07:31:45Z"
+    },
+    {
+      "id": "mod-liam-mcelhaney122-gta6-modding-sdk",
+      "name": "gta6-modding-sdk",
+      "summary": "Modding SDK for GTA VI 1.0.2.1 (single-player, offline): C ABI, generated C/C++/Python/Luau bindings, runtime loader DLL, API docs and PSO schema. Built and self-tested offline; not yet run in-game.",
+      "kind": "framework",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": null,
+      "repo": "https://github.com/liam-mcelhaney122/gta6-modding-sdk",
+      "trust": "D",
+      "risk": 42,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-26T16:10:52Z"
+    },
+    {
+      "id": "mod-openvi-ce-team-gta6-stringsdatabase",
+      "name": "GTA6-StringsDatabase",
+      "summary": "Known file names for Grand Theft Auto VI, by OpenVI-CE.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": "NOASSERTION",
+      "version": null,
+      "repo": "https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase",
+      "trust": "D",
+      "risk": 40,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-28T01:19:38Z"
+    },
+    {
+      "id": "mod-vibecoders-gmanka-gta6-wiki",
+      "name": "gta6-wiki",
+      "summary": "GTA VI runtime testing on AMD GPUs under Linux",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc-port"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": null,
+      "repo": "https://github.com/vibecoders-gmanka/gta6-wiki",
+      "trust": "D",
+      "risk": 37,
+      "install": "git-clone",
+      "artifacts": [],
+      "updated": "2026-12-03T08:52:50Z"
+    },
+    {
+      "id": "mod-riddlerailwaypowder-rdna2-metal-lab",
+      "name": "rdna2-metal-lab",
+      "summary": "Metal harness, input search, mutation testing and equivalence provers for RDNA2 shaders translated to Metal",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "verified",
+      "license": null,
+      "version": null,
+      "repo": "https://github.com/RiddleRailwayPowder/rdna2-metal-lab",
+      "trust": "D",
+      "risk": 42,
+      "install": "git-build",
+      "artifacts": [],
+      "updated": "2026-11-25T00:56:37Z"
+    }
+  ]
+}

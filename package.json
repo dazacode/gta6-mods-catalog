@@ -1,0 +1,25 @@
+{
+  "name": "gta6-mods-catalog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Verified, deduplicated GTA VI mod catalog for PS5 and PC. Machine-readable, launcher-ready.",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "scrape": "node tools/scrape.mjs",
+    "details": "node tools/fetch-details.mjs",
+    "links": "node tools/check-links.mjs",
+    "github": "node tools/enrich-github.mjs",
+    "vt": "node tools/virustotal.mjs",
+    "build": "node tools/build-catalog.mjs",
+    "validate": "node tools/validate.mjs",
+    "refresh": "node tools/refresh.mjs",
+    "cat": "node tools/cat.mjs",
+    "diff-report": "node tools/diff-report.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  }
+}

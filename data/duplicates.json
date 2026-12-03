@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-03T00:00:00Z",
+  "groups": [
+    {
+      "keep": "listing-gtamodding-net-natural-vision-redux",
+      "drop": "listing-gtamodding-net-naturalvision-vi",
+      "similarity": 1,
+      "cross_source": false,
+      "keep_name": "Natural Vision Redux",
+      "drop_name": "NaturalVision VI"
+    }
+  ]
+}

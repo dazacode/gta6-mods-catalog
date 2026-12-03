@@ -1,0 +1,629 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-03T00:00:00Z",
+  "note": "Defects found by the crawl. Re-check before promoting an entry.",
+  "issues": [
+    {
+      "id": "mod-belobug-victory-belobug-amd",
+      "type": "dead_upstream",
+      "url": "https://github.com/Belobug/VIctory-Belobug-AMD",
+      "status": 404,
+      "evidence": "GitHub API 404"
+    },
+    {
+      "id": "mod-trinitronclient-gta6-asset-info",
+      "type": "dead_upstream",
+      "url": "https://github.com/TrinitronClient/GTA6-Asset-Info",
+      "status": 404,
+      "evidence": "GitHub API 404"
+    },
+    {
+      "id": "mod-walkthestars-gta6-asset-info",
+      "type": "dead_upstream",
+      "url": "https://github.com/walkthestars/GTA6-Asset-Info",
+      "status": 404,
+      "evidence": "GitHub API 404"
+    },
+    {
+      "id": "listing-mods-vc-35mm-golden-hour",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-26-0-visual-presets/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-after-dark-traffic",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-17-2-gameplay/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-afterhours-safehouse-setup",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-34-2-savegames/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-afterhours-street-spec",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-2-2-cars/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-azure-air-charter-edition",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-5-1-aircraft/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-bayside-naked-750",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-3-1-motorcycles/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-bayside-residence",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-23-1-interiors/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-bayside-weekend-start",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-34-1-savegames/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-blacksite-finish-pack",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-15-2-weapon-packs/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-blackwater-38-night-runner",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-4-2-boats/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-boardwalk-block-refresh",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-24-1-map-edits/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-boardwalk-locals",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-10-1-peds/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-boardwalk-motion-set",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-12-1-animations/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-boulevard-classics-collection",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-7-0-vehicle-packs/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-boulevard-life",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-17-0-gameplay/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-coast-fm-weekend-rotation",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-31-1-radio-music/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-coastal-patrol-fleet-refresh",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-6-1-emergency-vehicles/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-coastal-range-arsenal",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-15-1-weapon-packs/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-coastal-surfaces-hd",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-27-1-textures/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-coastal-v8-sound-profile",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-30-1-sound-effects/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-coastline-asset-inspector",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-33-1-tools/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-coastline-sandbox",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-19-1-trainers-menus/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-coastline-weekend-outfit",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-11-1-clothing/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-comet-rsr-78",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-2-0-cars/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-concrete-flow-parkour-basics",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-12-0-animations/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-coral-frame-sidearm",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-14-1-weapon-models/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-coral-gt-restomod",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-2-1-cars/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-coral-quay-courier",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-18-1-missions/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-coral-quay-marina",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-22-0-map-additions/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-deco-district-streetscape",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-24-0-map-edits/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-deco-facades-retextured",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-27-0-textures/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-downtown-commuters",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-10-0-peds/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-free-roam-workshop",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-19-0-trainers-menus/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-garage-bench-mod-manager",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-33-0-tools/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-garage-session-keeper",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-20-1-utilities/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-gunsmiths-bench-collection",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-15-0-weapon-packs/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-handling-notes-companion",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-20-0-utilities/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-harbour-lights-promenade",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-22-2-map-additions/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-heritage-track-jacket",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-11-0-clothing/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-keys-to-the-coast",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-34-0-savegames/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-last-pickup-at-midnight",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-18-2-missions/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-late-shift-citizens",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-10-2-peds/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-leonida-highway-unit",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-6-0-emergency-vehicles/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-leonida-late-sun",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-28-0-weather-lighting/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-lowrider-meet-props",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-35-0-other/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-m1911-workshop-custom",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-14-0-weapon-models/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-mara-boardwalk-edition",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-9-1-player-models/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-mara-city-after-hours",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-9-2-player-models/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-mara-coastal-casual",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-9-0-player-models/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-marlin-38-offshore",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-4-0-boats/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-metro-interceptor-after-dark",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-6-2-emergency-vehicles/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-midnight-exhaust-mix",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-30-2-sound-effects/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-midnight-motor-society",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-7-2-vehicle-packs/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-neon-meet-scene-kit",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-35-2-other/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-neon-row-restoration",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-24-2-map-edits/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-neon-storm-atmosphere",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-28-2-weather-lighting/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-night-run-logger",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-20-2-utilities/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-night-session-trainer",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-19-2-trainers-menus/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-night-signal-103-6",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-31-2-radio-music/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-nightjar-rr-neon-kit",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-3-2-motorcycles/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-nightshift-package-checker",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-33-2-tools/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-nocturne-technical-jacket",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-11-2-clothing/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-obsidian-tactical-pistol",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-14-2-weapon-models/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-ocean-glass-penthouse",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-23-0-interiors/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-pastel-coast-garage",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-7-1-vehicle-packs/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-pelican-407-coastal-helicopter",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-5-0-aircraft/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-postcards-from-the-coast",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-35-1-other/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-rainwashed-city-materials",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-27-2-textures/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-salt-air-colour-grade",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-26-1-visual-presets/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-sandbar-900-streetfighter",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-3-0-motorcycles/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-seabreeze-32-sport",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-4-1-boats/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-seabreeze-boardwalk-extension",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-22-1-map-additions/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-skyline-executive-night-pack",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-5-2-aircraft/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-skyline-lounge-penthouse",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-23-2-interiors/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-small-block-exhaust-notes",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-30-0-sound-effects/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-sunline-radio-88-4",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-31-0-radio-music/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-the-marina-handoff",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-18-0-missions/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-trade-wind-skies",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-28-1-weather-lighting/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-urban-momentum",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-12-2-animations/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-vice-after-dark-lut",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-26-2-visual-presets/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-mods-vc-weekend-on-the-coast",
+      "type": "empty_archive",
+      "url": "https://mods.vc/mods/preview-17-1-gameplay/download",
+      "evidence": "22-byte zip (end-of-central-directory only)"
+    },
+    {
+      "id": "listing-gta6-mods-fr-atmosphere-overhaul-enhanced-volumetric-clouds",
+      "type": "empty_archive_by_policy",
+      "url": "https://gta6-mods.fr/en/atmosphere-overhaul-enhanced-volumetric-clouds/",
+      "evidence": "site states the downloadable archives are empty demo files"
+    },
+    {
+      "id": "listing-gta6-mods-fr-classic-wood-furniture-for-pump-shotgun",
+      "type": "empty_archive_by_policy",
+      "url": "https://gta6-mods.fr/en/classic-wood-furniture-for-pump-shotgun/",
+      "evidence": "site states the downloadable archives are empty demo files"
+    },
+    {
+      "id": "listing-gta6-mods-fr-guardian-6-6-apc-add-on",
+      "type": "empty_archive_by_policy",
+      "url": "https://gta6-mods.fr/en/guardian-6x6-apc-add-on/",
+      "evidence": "site states the downloadable archives are empty demo files"
+    },
+    {
+      "id": "listing-gta6-mods-fr-jason-8k-ultra-hd-character-textures",
+      "type": "empty_archive_by_policy",
+      "url": "https://gta6-mods.fr/en/jason-8k-ultra-hd-character-textures/",
+      "evidence": "site states the downloadable archives are empty demo files"
+    },
+    {
+      "id": "listing-gta6-mods-fr-lamborghini-aventador-2020",
+      "type": "empty_archive_by_policy",
+      "url": "https://gta6-mods.fr/en/lamborghini-aventador-2020/",
+      "evidence": "site states the downloadable archives are empty demo files"
+    },
+    {
+      "id": "listing-gta6-mods-fr-lamborghini-aventador-police-skin",
+      "type": "empty_archive_by_policy",
+      "url": "https://gta6-mods.fr/en/lamborghini-aventador-police-skin/",
+      "evidence": "site states the downloadable archives are empty demo files"
+    },
+    {
+      "id": "listing-gta6-mods-fr-leonida-regional-express-add-on-train",
+      "type": "empty_archive_by_policy",
+      "url": "https://gta6-mods.fr/en/leonida-regional-express-add-on-train/",
+      "evidence": "site states the downloadable archives are empty demo files"
+    },
+    {
+      "id": "listing-gta6-mods-fr-leonida-visuals-complete-graphics-overhaul",
+      "type": "empty_archive_by_policy",
+      "url": "https://gta6-mods.fr/en/leonida-visuals-complete-graphics-overhaul/",
+      "evidence": "site states the downloadable archives are empty demo files"
+    },
+    {
+      "id": "listing-gta6-mods-fr-nomad-24-travel-trailer",
+      "type": "empty_archive_by_policy",
+      "url": "https://gta6-mods.fr/en/nomad-24-travel-trailer/",
+      "evidence": "site states the downloadable archives are empty demo files"
+    },
+    {
+      "id": "listing-gta6-mods-fr-palm-royale-restaurant-add-on-interior",
+      "type": "empty_archive_by_policy",
+      "url": "https://gta6-mods.fr/en/palm-royale-restaurant-add-on-interior/",
+      "evidence": "site states the downloadable archives are empty demo files"
+    },
+    {
+      "id": "listing-gta6-mods-fr-photon-light-saber",
+      "type": "empty_archive_by_policy",
+      "url": "https://gta6-mods.fr/en/photon-light-saber/",
+      "evidence": "site states the downloadable archives are empty demo files"
+    },
+    {
+      "id": "listing-gta6-mods-fr-pyrofx-enhanced-explosions",
+      "type": "empty_archive_by_policy",
+      "url": "https://gta6-mods.fr/en/pyrofx-enhanced-explosions/",
+      "evidence": "site states the downloadable archives are empty demo files"
+    },
+    {
+      "id": "listing-gta6-mods-fr-scripthook-vi-native-script-runtime",
+      "type": "empty_archive_by_policy",
+      "url": "https://gta6-mods.fr/en/scripthook-vi-native-script-runtime/",
+      "evidence": "site states the downloadable archives are empty demo files"
+    },
+    {
+      "id": "listing-gta6-mods-fr-sunset-international-raceway-add-on-map",
+      "type": "empty_archive_by_policy",
+      "url": "https://gta6-mods.fr/en/sunset-international-raceway-add-on-map/",
+      "evidence": "site states the downloadable archives are empty demo files"
+    },
+    {
+      "id": "listing-gta6-mods-fr-titan-320-excavator-add-on",
+      "type": "empty_archive_by_policy",
+      "url": "https://gta6-mods.fr/en/titan-320-excavator-add-on/",
+      "evidence": "site states the downloadable archives are empty demo files"
+    },
+    {
+      "id": "listing-gta6-mods-fr-worldforge-vi-in-game-map-editor",
+      "type": "empty_archive_by_policy",
+      "url": "https://gta6-mods.fr/en/worldforge-vi-in-game-map-editor/",
+      "evidence": "site states the downloadable archives are empty demo files"
+    },
+    {
+      "id": "listing-modland-net-mod-menu-travers-for-pc-cheat-menu",
+      "type": "html_wall",
+      "url": "https://www.modland.net/download/654037",
+      "status": 200,
+      "evidence": "text/html; charset=UTF-8"
+    },
+    {
+      "id": "listing-gta-6-mods-com-audi-r8-v10",
+      "type": "inert_download_button",
+      "url": "https://gta-6-mods.com/mods/audi-r8-v10",
+      "evidence": "'Go to Download Page' is a <button> with no href and no URL in the page payload"
+    },
+    {
+      "id": "listing-gta-6-mods-com-scripthook-vi-net",
+      "type": "inert_download_button",
+      "url": "https://gta-6-mods.com/mods/scripthook-vi-net",
+      "evidence": "'Go to Download Page' is a <button> with no href and no URL in the page payload"
+    }
+  ]
+}

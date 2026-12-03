@@ -1,0 +1,32 @@
+name: validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - name: Schema and invariants
+        run: npm run validate
+      - name: Build is reproducible from raw
+        run: |
+          npm run build
+          git diff --exit-code data/catalog.json data/index.json data/placeholders.json data/issues.json data/duplicates.json
+      - name: No placeholder in the feed
+        run: |
+          node -e '
+          const i = require("./data/index.json");
+          const bad = i.entries.filter((e) => e.status !== "verified");
+          if (bad.length) { console.error(bad.map((e) => e.id)); process.exit(1); }
+          '

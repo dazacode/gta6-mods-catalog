@@ -1,0 +1,5 @@
+The JSON in this directory (everything except raw/) is released under CC0-1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+raw/ holds HTML captured from third-party sites for audit purposes; copyright
+in that markup stays with each source. See ../LEGAL.md.

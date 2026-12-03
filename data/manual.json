@@ -1,0 +1,27 @@
+{
+  "_note": "Hand-verified evidence, applied at build time.",
+  "listing-modland-net-mod-menu-travers-for-pc-cheat-menu": {
+    "artifact_url": "https://v2.seolink.cfd/GTA6_Travers_Cheat_Menu.zip",
+    "sha256": "4a6a00c536573832b6c08dabac8ec22623eb0d85a74b443eb6d7ef43c9b2f5e6",
+    "artifact_bytes": 1749973,
+    "files": [
+      {
+        "name": "GTA6Injector.exe",
+        "bytes": 129536
+      },
+      {
+        "name": "GTA6.dll",
+        "bytes": 3923968
+      }
+    ],
+    "signed": false,
+    "contents_audited": true,
+    "notes": "Zip listing and PE security directory checked; both files are unsigned x64. Contents not run.",
+    "download_page": "https://www.modland.net/download/654037",
+    "mirror_note": "ModLand's own /download returns an HTML shell; this is the author's mirror linked from the listing."
+  },
+  "listing-gta6-mods-io-percystar": {
+    "repo": "rpatty-dev/PercyStar",
+    "note": "gta6-mods.io mirrors the GitHub project; merge into the upstream entry."
+  }
+}

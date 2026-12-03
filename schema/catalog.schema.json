@@ -1,0 +1,585 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dazacode/gta6-mods-catalog/schema/catalog.schema.json",
+  "title": "GTA VI mod catalog",
+  "description": "Full catalog record set. One entry per distinct artefact. See docs/FEED.md for the launcher contract.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated_at",
+    "game",
+    "counts",
+    "entries"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "game": {
+      "type": "object",
+      "required": [
+        "title",
+        "platforms_shipped",
+        "pc_status",
+        "note"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "platforms_shipped": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "pc_status": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "required": [
+        "entries",
+        "usable",
+        "placeholder",
+        "dead",
+        "duplicates",
+        "issues"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "entries": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "usable": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "placeholder": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "dead": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "duplicates": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "issues": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    }
+  },
+  "$defs": {
+    "grade": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "status": {
+      "enum": [
+        "verified",
+        "listed",
+        "placeholder",
+        "dead",
+        "archived",
+        "stale",
+        "duplicate"
+      ],
+      "description": "verified = installable with an upstream; listed = real but no reachable file; placeholder = demo/coming soon; dead = upstream gone; archived/stale = upstream abandoned; duplicate = merged into another id"
+    },
+    "kind": {
+      "enum": [
+        "tool",
+        "framework",
+        "patch",
+        "menu",
+        "port",
+        "launcher",
+        "research",
+        "utility",
+        "vehicle",
+        "map",
+        "graphics",
+        "audio",
+        "weapon",
+        "character",
+        "guide"
+      ]
+    },
+    "target": {
+      "enum": [
+        "pc",
+        "pc-port",
+        "ps5-jailbreak",
+        "xbox"
+      ]
+    },
+    "flag": {
+      "enum": [
+        "archived",
+        "closed_source",
+        "dead_download",
+        "dead_upstream",
+        "demo_content",
+        "download_gated",
+        "duplicate",
+        "empty_archive",
+        "html_wall",
+        "license_unclear",
+        "listing_only",
+        "low_stars",
+        "no_checksum",
+        "no_download_target",
+        "no_license",
+        "paid",
+        "placeholder",
+        "repo_page_not_artifact",
+        "same_name_different_repo",
+        "single_contributor",
+        "stale_180d",
+        "stale_90d",
+        "thirdparty_filehost",
+        "uniform_stats",
+        "unsigned_binary",
+        "vt_flagged",
+        "vt_malicious"
+      ]
+    },
+    "artifact": {
+      "type": "object",
+      "required": [
+        "url",
+        "kind"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "kind": {
+          "enum": [
+            "archive",
+            "binary",
+            "document",
+            "other"
+          ]
+        },
+        "size": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-f0-9]{64}$",
+          "description": "Present only when the upstream publishes a digest or a human verified it."
+        }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "category",
+        "targets",
+        "status",
+        "install",
+        "risk",
+        "provenance"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(mod|listing)-[a-z0-9-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "summary": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "kind": {
+          "$ref": "#/$defs/kind"
+        },
+        "category": {
+          "type": "string"
+        },
+        "targets": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/target"
+          }
+        },
+        "author": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "github": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "url": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "repo": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "homepage": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "download_page": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "price_usd": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "size": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "first_seen": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "last_seen": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "install": {
+          "type": "object",
+          "required": [
+            "method",
+            "artifacts"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "method": {
+              "enum": [
+                "download-asset",
+                "download-direct",
+                "git-build",
+                "git-clone",
+                "manual",
+                "purchase"
+              ]
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "artifacts": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/artifact"
+              }
+            },
+            "requires": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "conflicts": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "trust": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "stars": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "forks": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "pushed_at": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "last_commit_at": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "age_days": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "archived": {
+              "type": "boolean"
+            },
+            "contributors": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "has_ci": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "has_release": {
+              "type": "boolean"
+            },
+            "release_asset_digests": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "asset_total_downloads": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "risk": {
+          "type": "object",
+          "required": [
+            "score",
+            "grade",
+            "flags"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "score": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "grade": {
+              "$ref": "#/$defs/grade"
+            },
+            "flags": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/flag"
+              }
+            }
+          }
+        },
+        "virustotal": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "status": {
+              "enum": [
+                "clean",
+                "flagged",
+                "malicious"
+              ]
+            },
+            "detections": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "permalink": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "contents_audited": {
+          "type": "boolean"
+        },
+        "signed": {
+          "type": "boolean"
+        },
+        "artifact_files": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "bytes": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "duplicate_of": {
+          "type": "string"
+        },
+        "same_name_as": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "related": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "flags": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/flag"
+          }
+        },
+        "provenance": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "source",
+              "url"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "source": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "title": {
+                "type": "string"
+              },
+              "http_status": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "crawled_at": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "virus_scan_reported": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-03T00:00:00Z",
+  "note": "What each source actually provided on the crawl date.",
+  "sources": [
+    {
+      "id": "inxanitylabs.com",
+      "role": "curated tracker",
+      "rows": 36,
+      "with_target": 0,
+      "dead_target": 0,
+      "verdict": "highest signal; links upstream"
+    },
+    {
+      "id": "mods.vc",
+      "role": "marketplace",
+      "rows": 81,
+      "with_target": 81,
+      "dead_target": 0,
+      "verdict": "demo previews; every download is an empty zip"
+    },
+    {
+      "id": "gtamodding.net",
+      "role": "marketplace",
+      "rows": 115,
+      "with_target": 0,
+      "dead_target": 0,
+      "verdict": "115 entries, all 'coming soon' but one"
+    },
+    {
+      "id": "gta6-mods.fr",
+      "role": "marketplace",
+      "rows": 16,
+      "with_target": 0,
+      "dead_target": 0,
+      "verdict": "demo content, site says archives are empty"
+    },
+    {
+      "id": "gta-6-mods.com",
+      "role": "marketplace",
+      "rows": 2,
+      "with_target": 0,
+      "dead_target": 0,
+      "verdict": "download button is inert"
+    },
+    {
+      "id": "gta6-mods.io",
+      "role": "marketplace",
+      "rows": 1,
+      "with_target": 1,
+      "dead_target": 0,
+      "verdict": "one tool, honestly marked unscanned, links GitHub"
+    },
+    {
+      "id": "modland.net",
+      "role": "marketplace",
+      "rows": 2,
+      "with_target": 1,
+      "dead_target": 0,
+      "verdict": "63 entries, 57 news, 1 real file"
+    },
+    {
+      "id": "github",
+      "role": "upstream",
+      "rows": 188,
+      "verdict": "source of truth for code and digests"
+    }
+  ]
+}

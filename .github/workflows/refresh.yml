@@ -1,0 +1,60 @@
+name: refresh
+
+on:
+  schedule:
+    - cron: "17 4 * * 1,4" # Mon + Thu, 04:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+
+      - name: Crawl
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          npm run scrape
+          npm run details
+          npm run repo-list
+          npm run github
+          npm run links
+          npm run build
+
+      - name: VirusTotal (optional)
+        env:
+          VT_API_KEY: ${{ secrets.VT_API_KEY }}
+        run: |
+          if [ -n "$VT_API_KEY" ]; then npm run vt && npm run build; fi
+
+      - name: Validate
+        run: npm run validate
+
+      - name: Change report
+        run: node tools/diff-report.mjs
+
+      - name: Open PR
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: refresh/auto
+          delete-branch: true
+          title: "refresh: scheduled crawl"
+          body-path: refresh-report.md
+          add-paths: |
+            data/**/*.json
+            data/**/*.jsonl
+            data/raw/**
+          commit-message: "refresh: scheduled crawl"

@@ -1,0 +1,4664 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-03T00:00:00Z",
+  "note": "Listed by a marketplace but not yet installable. Do not show as download-ready.",
+  "entries": [
+    {
+      "id": "listing-gtamodding-net-2025-vehicle-pack-vol-1",
+      "name": "2025 Vehicle Pack Vol. 1",
+      "summary": "A hand-picked pack of 18 modern 2025 supercars with fully modeled interiors, functional dashboards, realistic handling curves and accurate engine sounds. Comes with both add-on and replace versions.",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-35mm-golden-hour",
+      "name": "35mm Golden Hour",
+      "summary": "A warm photographic grading preset with soft highlight roll-off, amber sunlight and readable shadows on coastal streets.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-26-0-visual-presets/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-4k-road-textures",
+      "name": "4K Road Textures",
+      "summary": "Photorealistic textures for asphalt, sidewalks and intersections. This is a placeholder listing for now. Actual downloads will be uploaded by nextgen modding on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-80s-fashion-collection",
+      "name": "80s Fashion Collection",
+      "summary": "Authentic Vice City-era clothes and accessories. This is a temporary pre-launch page. Downloadable items will be posted by vice collective on the day of launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-80s-radio-station",
+      "name": "80s Radio Station",
+      "summary": "Hand-picked 80s synth and pop station with DJ segments. This listing is a pre-launch placeholder. Actual download links will be posted by midtown audio on the day of launch.",
+      "kind": "audio",
+      "category": "audio",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-80s-shopping-mall-mlo",
+      "name": "80s Shopping Mall MLO",
+      "summary": "True-to-period retro mall, food court included. This is a temporary pre-launch page. Downloadable items will be posted by vice collective on the day of launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-80s-sports-coupe-pack",
+      "name": "80s Sports Coupe Pack",
+      "summary": "Era-correct 1980s coupes for your Vice City builds. This is a temporary pre-launch page. Downloadable items will be posted by vice collective on the day of launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-8k-character-skins",
+      "name": "8K Character Skins",
+      "summary": "Jason and Lucia get ultra-high-resolution skin textures. This is a placeholder listing for now. Actual downloads will be uploaded by nextgen modding on launch day.",
+      "kind": "character",
+      "category": "characters",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-abandoned-amusement-park",
+      "name": "Abandoned Amusement Park",
+      "summary": "Decrepit theme-park map for horror or photo mode. This is a placeholder pre-launch listing. Downloadable content will be uploaded by modforge studios on the day of launch.",
+      "kind": "map",
+      "category": "maps",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-advanced-gun-sounds",
+      "name": "Advanced Gun Sounds",
+      "summary": "Swaps every weapon&#x27;s sound effects for studio-recorded samples of real firearms. Includes directional audio, suppressor variants and distant crack-and-thump modeling.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-after-dark-traffic",
+      "name": "After Dark Traffic",
+      "summary": "A night-time ambience preset with later traffic peaks, brighter social areas and calmer residential side streets.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-17-2-gameplay/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-afterhours-safehouse-setup",
+      "name": "Afterhours Safehouse Setup",
+      "summary": "A night-drive save scenario with a waterfront safehouse, a custom street car and a ready-to-use dock arrangement.",
+      "kind": "utility",
+      "category": "scripts",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-34-2-savegames/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-afterhours-street-spec",
+      "name": "Afterhours Street Spec",
+      "summary": "A midnight street build with dark bodywork, restrained pink accents and responsive handling for the city grid.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-2-2-cars/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-ambient-city-soundscape",
+      "name": "Ambient City Soundscape",
+      "summary": "Improved city ambiance for day and night. This listing is a pre-launch placeholder. Actual download links will be posted by midtown audio on the day of launch.",
+      "kind": "audio",
+      "category": "audio",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-ammo-types-expansion",
+      "name": "Ammo Types Expansion",
+      "summary": "Hollow-point, AP, tracer and incendiary rounds - real-world ammo variety. This is just a placeholder listing until launch. The actual files will be uploaded by north arms on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-athletic-wear-collection",
+      "name": "Athletic Wear Collection",
+      "summary": "Gym attire, running gear and yoga wear with working rigging. Placeholder pre-launch listing. Downloads will be posted by neon couture on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gta6-mods-fr-atmosphere-overhaul-enhanced-volumetric-clouds",
+      "name": "Atmosphere Overhaul – Enhanced Volumetric Clouds",
+      "summary": "",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-audio-format-converter",
+      "name": "Audio Format Converter",
+      "summary": "Turns WAV/MP3 files into the game&#x27;s audio format. This listing is a pre-launch placeholder. Actual download links will be posted by midtown audio on the day of launch.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-autosave-improved",
+      "name": "Autosave Improved",
+      "summary": "Autosaves occur more frequently with multiple rotating slots. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-azure-air-charter-edition",
+      "name": "Azure Air Charter Edition",
+      "summary": "A light coastal helicopter dressed in pastel charter colours, with clear cabin windows and a refined passenger interior.",
+      "kind": "map",
+      "category": "maps",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-5-1-aircraft/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-bayside-naked-750",
+      "name": "Bayside Naked 750",
+      "summary": "A lightweight naked bike with pastel accent panels, satin engine covers and a comfortable everyday riding position.",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-3-1-motorcycles/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-bayside-residence",
+      "name": "Bayside Residence",
+      "summary": "A bright coastal apartment interior with pale upholstery, warm wood and a broad view over the marina.",
+      "kind": "map",
+      "category": "maps",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-23-1-interiors/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-bayside-weekend-start",
+      "name": "Bayside Weekend Start",
+      "summary": "A laid-back coastal save scenario with a bright waterfront starting point, a casual driving setup and a boat close by.",
+      "kind": "utility",
+      "category": "scripts",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-34-1-savegames/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-beach-summer-pack",
+      "name": "Beach & Summer Pack",
+      "summary": "Beach-ready swimwear, cover-ups and accessories. This is a temporary pre-launch page. Downloadable items will be posted by vice collective on the day of launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-beach-sand-water-textures",
+      "name": "Beach Sand & Water Textures",
+      "summary": "Photoreal shaders for sand, surf and the ocean. This is a placeholder listing ahead of launch. Actual downloads will be posted by aurora visuals on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-beachside-mansion-mlo",
+      "name": "Beachside Mansion MLO",
+      "summary": "An 8-bedroom beachfront mansion with a fully modeled interior. Features a 6-car garage, infinity pool, wine cellar, home theater and rooftop helipad.",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-blacksite-finish-pack",
+      "name": "Blacksite Finish Pack",
+      "summary": "A restrained dark-finish collection for three weapon models, with subtle coloured details and low-glare materials.",
+      "kind": "weapon",
+      "category": "weapons",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-15-2-weapon-packs/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-blackwater-38-night-runner",
+      "name": "Blackwater 38 Night Runner",
+      "summary": "A dark-hulled speedboat with magenta detailing and subtle cockpit lighting made for late-night coastal runs.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-4-2-boats/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-boardwalk-block-refresh",
+      "name": "Boardwalk Block Refresh",
+      "summary": "A lighter coastal streetscape edit with pastel shopfront details, tidier paths and more deliberate tropical planting.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-24-1-map-edits/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-boardwalk-locals",
+      "name": "Boardwalk Locals",
+      "summary": "A casual pedestrian wardrobe set for warm coastal neighbourhoods, with relaxed summer outfits and subtle local character.",
+      "kind": "character",
+      "category": "characters",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-10-1-peds/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-boardwalk-motion-set",
+      "name": "Boardwalk Motion Set",
+      "summary": "A lighter traversal set for waterfront paths, with smooth low-wall vaults and relaxed movement between obstacles.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-12-1-animations/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-boulevard-classics-collection",
+      "name": "Boulevard Classics Collection",
+      "summary": "Three street-ready classics—a fastback, a muscle coupe and a lowrider—finished for relaxed boulevard cruising.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-7-0-vehicle-packs/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-boulevard-life",
+      "name": "Boulevard Life",
+      "summary": "A free-roam ambience tweak that gives coastal streets a slower rhythm, with more street-side activity and relaxed traffic pacing.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-17-0-gameplay/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-building-texture-overhaul",
+      "name": "Building Texture Overhaul",
+      "summary": "4K facade textures for downtown and residential building blocks. This is a placeholder listing for now. Actual downloads will be uploaded by nextgen modding on launch day.",
+      "kind": "map",
+      "category": "maps",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-cinematic-hud-overhaul",
+      "name": "Cinematic HUD Overhaul",
+      "summary": "Hide / fade out HUD elements to capture film-quality footage. This is a placeholder listing ahead of launch. Actual downloads will be posted by aurora visuals on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-cinematic-reshade-preset",
+      "name": "Cinematic ReShade Preset",
+      "summary": "Cinema-quality tone mapping, film grain and color grading. This is a placeholder listing ahead of launch. Actual downloads will be posted by aurora visuals on launch day.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-civilian-ped-pack",
+      "name": "Civilian Ped Pack",
+      "summary": "60 new diverse ped variants for more realistic street scenes. This pre-launch listing is a placeholder. Actual downloads will be posted by leonida builders at launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-classic-muscle-pack-vol-1",
+      "name": "Classic Muscle Pack Vol. 1",
+      "summary": "Five 70s American muscle cars. Includes authentic engine audio. This is a temporary pre-launch listing. Downloadable content will be uploaded by south bay garage on launch day.",
+      "kind": "audio",
+      "category": "audio",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gta6-mods-fr-classic-wood-furniture-for-pump-shotgun",
+      "name": "Classic Wood Furniture for Pump Shotgun",
+      "summary": "",
+      "kind": "weapon",
+      "category": "weapons",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-coast-fm-weekend-rotation",
+      "name": "Coast FM — Weekend Rotation",
+      "summary": "A fictional daytime station with breezy instrumental tracks, soft synth textures and a light weekend feel.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-31-1-radio-music/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-coastal-mansion-mlo",
+      "name": "Coastal Mansion MLO",
+      "summary": "Multi-level mansion on the beach with a pool and yacht dock. This is a placeholder pre-launch listing. Downloadable content will be uploaded by modforge studios on the day of launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-coastal-patrol-fleet-refresh",
+      "name": "Coastal Patrol Fleet Refresh",
+      "summary": "A clean coastal police cruiser package with updated fleet paint, polished trim and a simpler patrol equipment setup.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-6-1-emergency-vehicles/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-coastal-range-arsenal",
+      "name": "Coastal Range Arsenal",
+      "summary": "A three-weapon appearance collection with soft accent colours, satin metal and clean workshop presentation.",
+      "kind": "weapon",
+      "category": "weapons",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-15-1-weapon-packs/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-coastal-surfaces-hd",
+      "name": "Coastal Surfaces HD",
+      "summary": "A daylight material pack for pastel facades, warm paving and tropical street details, built to look consistent at walking distance.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-27-1-textures/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-coastal-v8-sound-profile",
+      "name": "Coastal V8 Sound Profile",
+      "summary": "A warmer V8 sound setup with a clear idle, smoother part-throttle transitions and a more relaxed cruising balance.",
+      "kind": "audio",
+      "category": "audio",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-30-1-sound-effects/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-coastal-yacht-fleet",
+      "name": "Coastal Yacht Fleet",
+      "summary": "Five luxury yachts with functioning interior lights. This is a placeholder pre-launch listing. Downloadable content will be uploaded by modforge studios on the day of launch.",
+      "kind": "map",
+      "category": "maps",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-coastline-asset-inspector",
+      "name": "Coastline Asset Inspector",
+      "summary": "A small asset-inspection tool concept for checking vehicle materials, texture references and common packaging mistakes.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-33-1-tools/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-coastline-sandbox",
+      "name": "Coastline Sandbox",
+      "summary": "A lightweight free-roam menu for setting up a coastal scene, choosing the time of day and placing a few test vehicles.",
+      "kind": "menu",
+      "category": "scripts",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-19-1-trainers-menus/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-coastline-weekend-outfit",
+      "name": "Coastline Weekend Outfit",
+      "summary": "An easy-going weekend outfit with a light jacket, washed trousers and soft colour accents for coastal streets.",
+      "kind": "character",
+      "category": "characters",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-11-1-clothing/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-comet-rsr-78",
+      "name": "Comet RSR '78",
+      "summary": "A wide-bodied retro coupe built for slow coastal drives, with deep-dish wheels, period trim and a warm metallic finish.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-2-0-cars/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-competitive-hud-fps",
+      "name": "Competitive HUD (FPS)",
+      "summary": "Compact HUD built for competitive FPS play. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "patch",
+      "category": "scripts",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-concrete-flow-parkour-basics",
+      "name": "Concrete Flow — Parkour Basics",
+      "summary": "A grounded movement set focused on low-wall vaults, clean landings and transitions that preserve a sense of weight.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-12-0-animations/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-coral-frame-sidearm",
+      "name": "Coral Frame Sidearm",
+      "summary": "A custom sidearm finish combining a pale coral frame, satin metal and dark grip panels for a distinctive workshop build.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-14-1-weapon-models/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-coral-gt-restomod",
+      "name": "Coral GT Restomod",
+      "summary": "A classic fastback with rose-metallic paint, a retrimmed cabin and modern brakes tucked behind vintage wheels.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-2-1-cars/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-coral-quay-courier",
+      "name": "Coral Quay Courier",
+      "summary": "A coastal courier job with a marina pickup, a car waiting near the boardwalk and a choice of routes across town.",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-18-1-missions/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-coral-quay-marina",
+      "name": "Coral Quay Marina",
+      "summary": "A small waterfront marina with timber walkways, practical moorings and a low-key cafe facing the bay.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-22-0-map-additions/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-custom-mission-pack-vol-1",
+      "name": "Custom Mission Pack Vol. 1",
+      "summary": "20 side missions with branching outcomes. This pre-launch listing is a placeholder. Actual downloads will be posted by leonida builders at launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-custom-pause-menu",
+      "name": "Custom Pause Menu",
+      "summary": "Pause menu overhaul with hooks for mod managers. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "menu",
+      "category": "scripts",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 96,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-custom-pedestrian-voices",
+      "name": "Custom Pedestrian Voices",
+      "summary": "Over 200 new ped voice lines for diverse street scenes. This listing is a pre-launch placeholder. Actual download links will be posted by midtown audio on the day of launch.",
+      "kind": "audio",
+      "category": "audio",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-custom-radio-stations",
+      "name": "Custom Radio Stations",
+      "summary": "Six fresh in-game radio stations with full DJ segments, jingles and hand-picked playlists. Genres include synthwave, 80s rap, country rock, lo-fi hip hop, reggaeton and house.",
+      "kind": "audio",
+      "category": "audio",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-custom-throwables-mod",
+      "name": "Custom Throwables Mod",
+      "summary": "Throw-anything physics for bricks, bottles, knives and fireworks. This is just a placeholder listing until launch. The actual files will be uploaded by north arms on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-deco-district-streetscape",
+      "name": "Deco District Streetscape",
+      "summary": "A careful refresh of a coastal art deco street corner, with repaired paving, cleaner planting edges and restored facade details.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-24-0-map-edits/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-deco-facades-retextured",
+      "name": "Deco Facades Retextured",
+      "summary": "A close-up material refresh for coastal stucco, decorative stone and worn art deco trim, with visible surface character.",
+      "kind": "character",
+      "category": "characters",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-27-0-textures/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-dialogue-overhaul-mod",
+      "name": "Dialogue Overhaul Mod",
+      "summary": "A rework of NPC dialogue trees and reactions. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-dlc-list-manager",
+      "name": "DLC List Manager",
+      "summary": "Graphical interface for safely managing dlclist.xml entries. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-downtown-commuters",
+      "name": "Downtown Commuters",
+      "summary": "A grounded pedestrian wardrobe refresh for downtown streets, with office layers, commuter bags and ordinary everyday outfits.",
+      "kind": "character",
+      "category": "characters",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-10-0-peds/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-downtown-leonida-overhaul",
+      "name": "Downtown Leonida Overhaul",
+      "summary": "Downtown blocks remade to add more alleys and businesses. This pre-launch listing is a placeholder. Actual downloads will be posted by leonida builders at launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-downtown-nightlife-mlo-bundle",
+      "name": "Downtown Nightlife MLO Bundle",
+      "summary": "Interiors for three nightclubs plus a rooftop bar. This is a temporary pre-launch page. Downloadable items will be posted by vice collective on the day of launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-dynamic-events-system",
+      "name": "Dynamic Events System",
+      "summary": "Street crimes, festivals and emergencies that spawn at random. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-engine-sound-pack-motorcycles",
+      "name": "Engine Sound Pack: Motorcycles",
+      "summary": "Authentic-sounding engine and exhaust audio for motorcycles. This is a temporary pre-launch listing. Downloadable content will be uploaded by south bay garage on launch day.",
+      "kind": "audio",
+      "category": "audio",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-engine-sound-pack-supercars",
+      "name": "Engine Sound Pack: Supercars",
+      "summary": "Supercar engine and exhaust audio recorded in the studio. This is a temporary pre-launch listing. Downloadable content will be uploaded by south bay garage on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-enhanced-blood-fx",
+      "name": "Enhanced Blood FX",
+      "summary": "Particle-based blood effects, persistent wound decals, splatter on surfaces and vehicles, plus arterial spray and blood pooling.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-enhanced-stealth-mechanics",
+      "name": "Enhanced Stealth Mechanics",
+      "summary": "Reworks stealth from the ground up, adding vision cones and noise tracking. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-explosives-pack",
+      "name": "Explosives Pack",
+      "summary": "A realistic set of grenades, satchels and demolition charges. This is just a placeholder listing until launch. The actual files will be uploaded by north arms on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-faster-loading-screens",
+      "name": "Faster Loading Screens",
+      "summary": "Optimized asset loader reduces loading times by ~40%. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-foliage-overhaul-pack",
+      "name": "Foliage Overhaul Pack",
+      "summary": "High-quality grass, tree and landscaping textures. This is a placeholder listing for now. Actual downloads will be uploaded by nextgen modding on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-food-truck-collection",
+      "name": "Food Truck Collection",
+      "summary": "Food truck models built for street-vendor RP scenes. This pre-launch listing is a placeholder. Actual downloads will be posted by leonida builders at launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-free-roam-workshop",
+      "name": "Free Roam Workshop",
+      "summary": "A compact sandbox trainer for testing vehicle setups, saving a parking arrangement and returning to a familiar waterfront test spot.",
+      "kind": "menu",
+      "category": "scripts",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-19-0-trainers-menus/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-fuel-mechanic-system",
+      "name": "Fuel & Mechanic System",
+      "summary": "Vehicles consume fuel, take damage and need repairs. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-garage-bench-mod-manager",
+      "name": "Garage Bench Mod Manager",
+      "summary": "A compact mod-management concept with named profiles, clear folder previews and an easy way to compare garage setups.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-33-0-tools/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-garage-session-keeper",
+      "name": "Garage Session Keeper",
+      "summary": "A lightweight utility for keeping track of a coastal garage session, including chosen vehicles, appearance notes and test reminders.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-20-1-utilities/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-garage-toolkit-vehicle-garage-development-kit",
+      "name": "Garage Toolkit – Vehicle & Garage Development Kit",
+      "summary": "Garage Toolkit – Vehicle & Garage Development Kit An original development resource package designed for developers interested in building vehicle and garage management systems. **Included Resources** - Lua source code for vehicle and garage management logic - Vehicle categorization and storage functionality - Garage capacity and vehicle state management - Editable JSON configuration files - Example resources and testing materials - English documentation and customization guidance **Important Compatibility Notice** This package is a development toolkit, not a finished or playable GTA 6 modification. It has not been integrated with or tested in GTA 6 and does not provide a working in-game garage interface. **Installation and Usage** 1. Download and extract the ZIP archive. 2. Read the included README documentation. 3. Review the Lua source files and configuration examples. 4. Adapt the resources to a compatible development environment. 5. Test and integrate the code into your own project. **Original Work** This is an independently created development resource package. No official Rockstar Games assets are included. Recommended for developers and modding enthusiasts who want to study or extend vehicle and garage management logic.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gta6-mods-fr-guardian-6-6-apc-add-on",
+      "name": "Guardian 6×6 APC [Add-On]",
+      "summary": "",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-gunsmiths-bench-collection",
+      "name": "Gunsmith's Bench Collection",
+      "summary": "A coordinated visual refresh for a sidearm, carbine and shotgun, with worn metal and consistent grip materials.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-15-0-weapon-packs/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-handling-notes-companion",
+      "name": "Handling Notes Companion",
+      "summary": "A small vehicle-tuning helper for keeping setup notes beside your test car and comparing changes between sessions.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-20-0-utilities/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-harbour-lights-promenade",
+      "name": "Harbour Lights Promenade",
+      "summary": "A waterfront promenade addition with subtle night lighting, cafe seating and a clear view across the city waterline.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-22-2-map-additions/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-heavy-duty-trucks-pack",
+      "name": "Heavy-Duty Trucks Pack",
+      "summary": "Pickup trucks, semi trucks, and utility vehicles for work mods. This is a placeholder pre-launch listing. Downloadable content will be uploaded by modforge studios on the day of launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-heritage-track-jacket",
+      "name": "Heritage Track Jacket",
+      "summary": "A relaxed streetwear outfit built around a worn varsity jacket, straight-cut trousers and clean retro trainers.",
+      "kind": "character",
+      "category": "characters",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-11-0-clothing/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-highway-extension-pack",
+      "name": "Highway Extension Pack",
+      "summary": "Adds 12km worth of inland highways with rest stops included. This is a placeholder pre-launch listing. Downloadable content will be uploaded by modforge studios on the day of launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-historical-revolver-collection",
+      "name": "Historical Revolver Collection",
+      "summary": "Old West revolvers with single-action mechanics. This is just a placeholder listing until launch. The actual files will be uploaded by north arms on launch day.",
+      "kind": "weapon",
+      "category": "weapons",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-hospital-er-mlo",
+      "name": "Hospital ER MLO",
+      "summary": "Emergency, operating and recovery rooms modeled for medical RP. This pre-launch listing is a placeholder. Actual downloads will be posted by leonida builders at launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-industrial-port-expansion",
+      "name": "Industrial Port Expansion",
+      "summary": "Custom cargo terminal complete with cranes and loading bays. This is a placeholder pre-launch listing. Downloadable content will be uploaded by modforge studios on the day of launch.",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-interior-textures-pack",
+      "name": "Interior Textures Pack",
+      "summary": "4K textures for MLO furniture, walls and floors. This is a placeholder listing for now. Actual downloads will be uploaded by nextgen modding on launch day.",
+      "kind": "map",
+      "category": "maps",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gta6-mods-fr-jason-8k-ultra-hd-character-textures",
+      "name": "Jason 8K – Ultra HD Character Textures",
+      "summary": "",
+      "kind": "character",
+      "category": "characters",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-jason-character-overhaul",
+      "name": "Jason Character Overhaul",
+      "summary": "Enhanced face textures, hairstyles and tattoo options for Jason. Placeholder pre-launch listing. Downloads will be posted by neon couture on launch day.",
+      "kind": "character",
+      "category": "characters",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-job-system-framework",
+      "name": "Job System Framework",
+      "summary": "16 RP jobs: taxi, EMS, mechanic, fishing, etc. This pre-launch listing is a placeholder. Actual downloads will be posted by leonida builders at launch.",
+      "kind": "framework",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-keys-to-the-coast",
+      "name": "Keys to the Coast",
+      "summary": "A free-roam save scenario starting at a waterfront home, with a tidy garage and a speedboat ready at the private dock.",
+      "kind": "utility",
+      "category": "scripts",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-34-0-savegames/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gta6-mods-fr-lamborghini-aventador-2020",
+      "name": "Lamborghini Aventador 2020",
+      "summary": "",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gta6-mods-fr-lamborghini-aventador-police-skin",
+      "name": "Lamborghini Aventador Police Skin",
+      "summary": "",
+      "kind": "character",
+      "category": "characters",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-last-pickup-at-midnight",
+      "name": "Last Pickup at Midnight",
+      "summary": "An after-hours delivery job beginning outside a waterfront warehouse, with a quiet meeting and a city run under neon lights.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-18-2-missions/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-late-shift-citizens",
+      "name": "Late Shift Citizens",
+      "summary": "A night-time pedestrian wardrobe refresh with light jackets, work shirts and practical clothing for the city after dark.",
+      "kind": "character",
+      "category": "characters",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-10-2-peds/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-latin-hits-station",
+      "name": "Latin Hits Station",
+      "summary": "Reggaeton, salsa and bachata station with DJ banter. This listing is a pre-launch placeholder. Actual download links will be posted by midtown audio on the day of launch.",
+      "kind": "audio",
+      "category": "audio",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-leonida-highway-unit",
+      "name": "Leonida Highway Unit",
+      "summary": "A road patrol cruiser with a restrained black-and-white finish, realistic equipment placement and clear emergency lighting.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-6-0-emergency-vehicles/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-leonida-late-sun",
+      "name": "Leonida Late Sun",
+      "summary": "A coastal lighting preset with low amber sunlight, layered clouds and a softer transition into the evening.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-28-0-weather-lighting/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gta6-mods-fr-leonida-regional-express-add-on-train",
+      "name": "Leonida Regional Express [Add-On Train]",
+      "summary": "",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-leonida-taxi-fleet",
+      "name": "Leonida Taxi Fleet",
+      "summary": "Yellow taxis, rideshare vehicles and a dispatch radio audio bundle. This pre-launch listing is a placeholder. Actual downloads will be posted by leonida builders at launch.",
+      "kind": "audio",
+      "category": "audio",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gta6-mods-fr-leonida-visuals-complete-graphics-overhaul",
+      "name": "Leonida Visuals – Complete Graphics Overhaul",
+      "summary": "",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.5",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-liberty-city-imports",
+      "name": "Liberty City Imports",
+      "summary": "A pack of 25 vehicles inspired by vintage NYC taxis, delivery vans, NYPD cruisers and 2000s-era staples, all retrofitted for GTA 6&#x27;s vehicle system.",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-light-aircraft-pack",
+      "name": "Light Aircraft Pack",
+      "summary": "Cessnas and other prop planes, plus an air-tour helicopter. This is a placeholder pre-launch listing. Downloadable content will be uploaded by modforge studios on the day of launch.",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-lo-fi-chill-radio",
+      "name": "Lo-Fi Chill Radio",
+      "summary": "Modern lo-fi study station for those late-night drives. This listing is a pre-launch placeholder. Actual download links will be posted by midtown audio on the day of launch.",
+      "kind": "audio",
+      "category": "audio",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-lowrider-meet-props",
+      "name": "Lowrider Meet Props",
+      "summary": "A small set of street-meet props for a waterfront lowrider scene, with folding chairs, barriers and subtle decorative details.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-35-0-other/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-lspdfr-for-gta-6",
+      "name": "LSPDFR for GTA 6",
+      "summary": "The legendary LSPDFR mod, now ported to GTA 6. Patrol Leonida as a cop with dispatch calls, traffic stops, pursuits and full ELS lightbar support.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-lucia-character-overhaul",
+      "name": "Lucia Character Overhaul",
+      "summary": "Higher quality face textures, hair and tattoo options for Lucia. Placeholder pre-launch listing. Downloads will be posted by neon couture on launch day.",
+      "kind": "character",
+      "category": "characters",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-luxury-formal-wear",
+      "name": "Luxury Formal Wear",
+      "summary": "Formal suits, gowns and accessories for upper-class roleplay. Placeholder pre-launch listing. Downloads will be posted by neon couture on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-luxury-sedan-collection",
+      "name": "Luxury Sedan Collection",
+      "summary": "Executive-class sedans, each with a detailed leather interior. This is a temporary pre-launch listing. Downloadable content will be uploaded by south bay garage on launch day.",
+      "kind": "map",
+      "category": "maps",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-m1911-workshop-custom",
+      "name": "M1911 Workshop Custom",
+      "summary": "A workshop-finished sidearm with brushed metal, dark textured grips and carefully worn contact surfaces.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-14-0-weapon-models/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-mara-boardwalk-edition",
+      "name": "Mara — Boardwalk Edition",
+      "summary": "A daytime wardrobe variation for Mara with pale denim, lighter fabric tones and subtle accessories suited to the boardwalk.",
+      "kind": "character",
+      "category": "characters",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-9-1-player-models/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-mara-city-after-hours",
+      "name": "Mara — City After Hours",
+      "summary": "An evening variation of the Mara player model with dark denim, muted layers and skin materials balanced for city lighting.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-9-2-player-models/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-mara-coastal-casual",
+      "name": "Mara — Coastal Casual",
+      "summary": "An original adult player model with tied-back hair, a fitted neutral tee and worn denim for everyday life around the coast.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-9-0-player-models/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-marlin-38-offshore",
+      "name": "Marlin 38 Offshore",
+      "summary": "A low-slung offshore powerboat with a long foredeck, a detailed cockpit and handling tuned for sweeping coastal runs.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-4-0-boats/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-melee-overhaul-mod",
+      "name": "Melee Overhaul Mod",
+      "summary": "Fists, bats and blades get new animations and damage profiles. This is just a placeholder listing until launch. The actual files will be uploaded by north arms on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-memory-extender-utility",
+      "name": "Memory Extender Utility",
+      "summary": "Increases the script memory limit for heavy mod stacks. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-metro-interceptor-after-dark",
+      "name": "Metro Interceptor After Dark",
+      "summary": "A dark urban patrol build with crisp lightbar reflections, a detailed interior and a discreet street presence.",
+      "kind": "map",
+      "category": "maps",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-6-2-emergency-vehicles/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-mid-engine-supercar-2026",
+      "name": "Mid-Engine Supercar 2026",
+      "summary": "Modern hypercar add-on. Includes a full interior and tuning slots. This is a temporary pre-launch listing. Downloadable content will be uploaded by south bay garage on launch day.",
+      "kind": "map",
+      "category": "maps",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-midnight-exhaust-mix",
+      "name": "Midnight Exhaust Mix",
+      "summary": "A deeper night-drive exhaust mix with a clean idle, restrained overrun and a fuller low-end response.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-30-2-sound-effects/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-midnight-motor-society",
+      "name": "Midnight Motor Society",
+      "summary": "A night-meet collection of three custom street cars with dark paint, restrained neon details and distinct silhouettes.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-7-2-vehicle-packs/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-minimal-hud-pack",
+      "name": "Minimal HUD Pack",
+      "summary": "Cleaner HUD with optional minimap and health overlays. This is a placeholder listing ahead of launch. Actual downloads will be posted by aurora visuals on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-minimap-zoom-levels",
+      "name": "Minimap Zoom Levels",
+      "summary": "5 zoom levels with hotkey cycling. This is a placeholder listing ahead of launch. Actual downloads will be posted by aurora visuals on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-mod-installer-suite",
+      "name": "Mod Installer Suite",
+      "summary": "Click once to install/uninstall popular mods. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-model-converter-pro",
+      "name": "Model Converter Pro",
+      "summary": "Converts Blender / Maya models into a game-ready format. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-modern-firearms-pack",
+      "name": "Modern Firearms Pack",
+      "summary": "12 modern handguns and rifles with HD models. This is just a placeholder listing until launch. The actual files will be uploaded by north arms on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-money-economy-overhaul",
+      "name": "Money & Economy Overhaul",
+      "summary": "Realistic pay rates, taxes and a banking system. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-motorcycle-leather-pack",
+      "name": "Motorcycle Leather Pack",
+      "summary": "Biker jackets, helmets, and riding gear for bike RP. Placeholder pre-launch listing. Downloads will be posted by neon couture on launch day.",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-mountain-resort-village",
+      "name": "Mountain Resort Village",
+      "summary": "Mountain trails, cabins and a ski lodge for winter settings. This is a placeholder pre-launch listing. Downloadable content will be uploaded by modforge studios on the day of launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-natural-vision-redux",
+      "name": "Natural Vision Redux",
+      "summary": "Overhauled colors, weather, and lighting effects. This is a placeholder listing ahead of launch. Actual downloads will be posted by aurora visuals on launch day.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-neon-meet-scene-kit",
+      "name": "Neon Meet Scene Kit",
+      "summary": "A small night-meet scene kit with lowrider parking suggestions, understated props and a waterfront skyline backdrop.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-35-2-other/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-neon-row-restoration",
+      "name": "Neon Row Restoration",
+      "summary": "A night-focused art deco block refresh with repaired facade lighting, tidier sidewalks and more controlled neon intensity.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-24-2-map-edits/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-neon-storm-atmosphere",
+      "name": "Neon Storm Atmosphere",
+      "summary": "A night-time weather and lighting preset with deep cloud layers, restrained purple skies and readable wet streets.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-28-2-weather-lighting/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-night-lighting-overhaul",
+      "name": "Night Lighting Overhaul",
+      "summary": "Street lights, neon and headlight LUTs, all reworked. This is a placeholder listing ahead of launch. Actual downloads will be posted by aurora visuals on launch day.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-night-run-logger",
+      "name": "Night Run Logger",
+      "summary": "A compact session log for night-time vehicle testing, with setup labels, lighting notes and clear comparison entries.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-20-2-utilities/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-night-session-trainer",
+      "name": "Night Session Trainer",
+      "summary": "A small trainer focused on night scenes, with vehicle placement tools, time control and quick lighting comparisons.",
+      "kind": "menu",
+      "category": "scripts",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-19-2-trainers-menus/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-night-signal-103-6",
+      "name": "Night Signal 103.6",
+      "summary": "A fictional late-night station built around original synth instrumentals, sparse station IDs and a calm after-hours mood.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-31-2-radio-music/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-nightjar-rr-neon-kit",
+      "name": "Nightjar RR Neon Kit",
+      "summary": "An aggressive street-bike conversion with dark fairings, subtle cyan running lights and a custom sunset tank graphic.",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-3-2-motorcycles/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-nightshift-package-checker",
+      "name": "Nightshift Package Checker",
+      "summary": "A focused package-checking tool concept for reviewing a mod archive before release, with readable file and dependency summaries.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-33-2-tools/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-nocturne-technical-jacket",
+      "name": "Nocturne Technical Jacket",
+      "summary": "A dark layered streetwear set with subtle reflective trim, practical cargo pockets and low-key evening colours.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-11-2-clothing/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gta6-mods-fr-nomad-24-travel-trailer",
+      "name": "Nomad 24 Travel Trailer",
+      "summary": "",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-notification-system-mod",
+      "name": "Notification System Mod",
+      "summary": "Toast notifications in place of lower-screen alerts. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-obsidian-tactical-pistol",
+      "name": "Obsidian Tactical Pistol",
+      "summary": "A dark sidearm model with textured grip surfaces, muted magenta accents and restrained metal reflections.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-14-2-weapon-models/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-ocean-glass-penthouse",
+      "name": "Ocean Glass Penthouse",
+      "summary": "A warm modern penthouse with cream seating, timber details and broad windows framing the coast at golden hour.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-23-0-interiors/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-off-road-4x4-pack",
+      "name": "Off-Road 4x4 Pack",
+      "summary": "SUVs and pickups built for the trail, with upgraded suspension. This is a temporary pre-launch listing. Downloadable content will be uploaded by south bay garage on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-outfit-pack-vol-2",
+      "name": "Outfit Pack Vol. 2",
+      "summary": "40 brand-new character outfits, from streetwear and luxury fashion to beachwear and business attire. Made to fit both male and female player models, with accurate cloth physics.",
+      "kind": "character",
+      "category": "characters",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gta6-mods-fr-palm-royale-restaurant-add-on-interior",
+      "name": "Palm Royale Restaurant [Add-On Interior]",
+      "summary": "",
+      "kind": "map",
+      "category": "maps",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-pastel-coast-garage",
+      "name": "Pastel Coast Garage",
+      "summary": "A coordinated three-car garage with coral, lemon and seafoam finishes, matching trim and everyday road manners.",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-7-1-vehicle-packs/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-pelican-407-coastal-helicopter",
+      "name": "Pelican 407 Coastal Helicopter",
+      "summary": "A civilian utility helicopter with cream-and-coral paint, a detailed glass cockpit and a compact waterfront footprint.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-5-0-aircraft/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gta6-mods-fr-photon-light-saber",
+      "name": "Photon Light Saber",
+      "summary": "",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-physics-playground-mod",
+      "name": "Physics Playground Mod",
+      "summary": "Sandbox-style physics tweaks, like bouncy peds and low-friction roads. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-police-dispatch-framework",
+      "name": "Police Dispatch Framework",
+      "summary": "A complete LEO call system: dispatch, units and pursuit AI. This pre-launch listing is a placeholder. Actual downloads will be posted by leonida builders at launch.",
+      "kind": "framework",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-police-interceptor-pack",
+      "name": "Police Interceptor Pack",
+      "summary": "Patrol cars (marked and unmarked) fit for LSPD-style RP. This pre-launch listing is a placeholder. Actual downloads will be posted by leonida builders at launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-police-station-interior-mlo",
+      "name": "Police Station Interior MLO",
+      "summary": "Full PD interior, complete with bullpen, cells, and briefing room. This pre-launch listing is a placeholder. Actual downloads will be posted by leonida builders at launch.",
+      "kind": "map",
+      "category": "maps",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-postcards-from-the-coast",
+      "name": "Postcards from the Coast",
+      "summary": "A collection of coastal photo-scene presets with suggested viewpoints, parked-car arrangements and daylight settings.",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-35-1-other/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gta6-mods-fr-pyrofx-enhanced-explosions",
+      "name": "PyroFX – Enhanced Explosions",
+      "summary": "",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-radar-overlay-pack",
+      "name": "Radar Overlay Pack",
+      "summary": "Five radar overlay styles, including tactical, classic and neon. This is a placeholder listing ahead of launch. Actual downloads will be posted by aurora visuals on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-rainwashed-city-materials",
+      "name": "Rainwashed City Materials",
+      "summary": "A material refresh for night streets, balancing wet pavement reflections, painted walls and weathered architectural details.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-27-2-textures/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-realistic-ballistics-overhaul",
+      "name": "Realistic Ballistics Overhaul",
+      "summary": "Bullet drop, drag, magnetism, and a full ballistic accuracy pass. This is just a placeholder listing until launch. The actual files will be uploaded by north arms on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-realistic-civilian-ai",
+      "name": "Realistic Civilian AI",
+      "summary": "Improved pedestrian and vehicle AI. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-realistic-injury-system",
+      "name": "Realistic Injury System",
+      "summary": "Lingering injuries impact movement and combat. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-realistic-lighting-overhaul",
+      "name": "Realistic Lighting Overhaul",
+      "summary": "A complete lighting revamp that swaps GTA 6&#x27;s default shaders for physically-based lighting, volumetric fog, custom LUTs and a bundled ReShade preset. Four time-of-day presets are included: Golden Hour, Neon Night, Overcast and Storm.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-rpf-archive-editor",
+      "name": "RPF Archive Editor",
+      "summary": "Allows editing and extracting files from the game&#x27;s RPF archives. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-salt-air-colour-grade",
+      "name": "Salt Air Colour Grade",
+      "summary": "A clean coastal colour preset with lighter shadows, softer pastels and a restrained turquoise-water treatment.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-26-1-visual-presets/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-sandbar-900-streetfighter",
+      "name": "Sandbar 900 Streetfighter",
+      "summary": "A stripped-back road bike with compact lighting, exposed mechanical detail and a planted stance for coastal roads.",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-3-0-motorcycles/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-script-hook-framework",
+      "name": "Script Hook Framework",
+      "summary": "Loads your custom C# / Lua scripts for use with the modern engine. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "framework",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gta6-mods-fr-scripthook-vi-native-script-runtime",
+      "name": "ScriptHook VI – Native Script Runtime",
+      "summary": "",
+      "kind": "framework",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.1",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-seabreeze-32-sport",
+      "name": "Seabreeze 32 Sport",
+      "summary": "A turquoise-water cruiser with pastel hull accents, a clean open cockpit and enough pace for a run between marinas.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-4-1-boats/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-seabreeze-boardwalk-extension",
+      "name": "Seabreeze Boardwalk Extension",
+      "summary": "A pastel waterfront addition with shaded seating, planted edges and a short boardwalk connecting the marina to nearby shops.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-22-1-map-additions/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-skip-intro-utility",
+      "name": "Skip Intro Utility",
+      "summary": "Skips game intro, loads directly into main menu. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "menu",
+      "category": "scripts",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-skyline-executive-night-pack",
+      "name": "Skyline Executive Night Pack",
+      "summary": "An executive helicopter with dark paint, understated neon trim and low-glare cabin lighting for city flights.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-5-2-aircraft/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-skyline-lounge-penthouse",
+      "name": "Skyline Lounge Penthouse",
+      "summary": "A contemporary high-rise interior with dark accents, a fitted bar and soft evening lighting overlooking the waterfront.",
+      "kind": "map",
+      "category": "maps",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-23-2-interiors/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-small-block-exhaust-notes",
+      "name": "Small Block Exhaust Notes",
+      "summary": "A muscle-car sound profile built around a rough idle, a restrained cruising tone and a fuller sound under load.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-30-0-sound-effects/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-sniper-rifle-pack",
+      "name": "Sniper Rifle Pack",
+      "summary": "Five highly detailed sniper rifles with unique scopes. This is just a placeholder listing until launch. The actual files will be uploaded by north arms on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-sound-overhaul-firearms",
+      "name": "Sound Overhaul: Firearms",
+      "summary": "Studio-recorded gun SFX for every vanilla weapon. This listing is a pre-launch placeholder. Actual download links will be posted by midtown audio on the day of launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-square-minimap-mod",
+      "name": "Square Minimap Mod",
+      "summary": "A throwback square minimap with adjustable zoom. This is a placeholder listing ahead of launch. Actual downloads will be posted by aurora visuals on launch day.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-streetwear-outfit-pack",
+      "name": "Streetwear Outfit Pack",
+      "summary": "Over 150 modern streetwear pieces for Jason and Lucia. Placeholder pre-launch listing. Downloads will be posted by neon couture on launch day.",
+      "kind": "character",
+      "category": "characters",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-sunline-radio-88-4",
+      "name": "Sunline Radio 88.4",
+      "summary": "A fictional coastal radio mix of original instrumental grooves, warm transitions and relaxed late-afternoon pacing.",
+      "kind": "audio",
+      "category": "audio",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-31-0-radio-music/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gta6-mods-fr-sunset-international-raceway-add-on-map",
+      "name": "Sunset International Raceway [Add-On Map]",
+      "summary": "",
+      "kind": "map",
+      "category": "maps",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-tactical-gear-pack",
+      "name": "Tactical Gear Pack",
+      "summary": "Military and law-enforcement uniforms in one pack. This pre-launch listing is a placeholder. Actual downloads will be posted by leonida builders at launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-the-marina-handoff",
+      "name": "The Marina Handoff",
+      "summary": "A short waterfront job built around a discreet meeting, a waiting coupe and a delivery that needs a steady hand.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "2.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-18-0-missions/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-time-dilation-tool",
+      "name": "Time Dilation Tool",
+      "summary": "Bullet-time and time-stop hotkeys for pulling off stunts. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gta6-mods-fr-titan-320-excavator-add-on",
+      "name": "Titan 320 Excavator [Add-On]",
+      "summary": "",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-trade-wind-skies",
+      "name": "Trade Wind Skies",
+      "summary": "A bright coastal weather preset with clean daylight, defined tropical clouds and a lighter blue-green sea horizon.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-28-1-weather-lighting/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-tropical-island-expansion",
+      "name": "Tropical Island Expansion",
+      "summary": "New offshore island with beach access, jungle and a helipad. This is a placeholder pre-launch listing. Downloadable content will be uploaded by modforge studios on the day of launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-ultimate-traffic-pack",
+      "name": "Ultimate Traffic Pack",
+      "summary": "Swaps GTA 6&#x27;s traffic population for 120 realistic modern cars and ramps density up to big-city levels.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-urban-decay-texture-set",
+      "name": "Urban Decay Texture Set",
+      "summary": "Graffiti, rust and weathering to dirty up industrial zones. This is a placeholder listing for now. Actual downloads will be uploaded by nextgen modding on launch day.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-urban-momentum",
+      "name": "Urban Momentum",
+      "summary": "A sharper urban traversal set with quick low-wall vaults, compact landings and responsive recovery animations.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-12-2-animations/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-urban-motorcycle-collection",
+      "name": "Urban Motorcycle Collection",
+      "summary": "Sport bikes and cruisers. Includes realistic lean physics. This is a placeholder pre-launch listing. Downloadable content will be uploaded by modforge studios on the day of launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-vehicle-paint-textures",
+      "name": "Vehicle Paint Textures",
+      "summary": "Lifelike metallic, matte and pearlescent paint finishes. This is a placeholder listing for now. Actual downloads will be uploaded by nextgen modding on launch day.",
+      "kind": "vehicle",
+      "category": "vehicles",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-vice-after-dark-lut",
+      "name": "Vice After Dark LUT",
+      "summary": "A night-time grading preset that separates cyan and magenta light while keeping black levels and skin tones under control.",
+      "kind": "character",
+      "category": "characters",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-26-2-visual-presets/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-vice-city-cruiser-pack",
+      "name": "Vice City Cruiser Pack",
+      "summary": "Pastel lowriders styled after 80s Miami. This is a temporary pre-launch page. Downloadable items will be posted by vice collective on the day of launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-vice-city-night-market-mlo",
+      "name": "Vice City Night Market MLO",
+      "summary": "Walkable night-market interior you can use for VC-themed builds. This is a temporary pre-launch page. Downloadable items will be posted by vice collective on the day of launch.",
+      "kind": "map",
+      "category": "maps",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-vice-city-reborn-map",
+      "name": "Vice City Reborn Map",
+      "summary": "A full revamp of Vice City - 40+ new business interiors, reworked streetlights, detailed alleyways, secret collectibles and a new underground tunnel system linking Little Havana to Downtown.",
+      "kind": "map",
+      "category": "maps",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-vintage-bicycle-pack",
+      "name": "Vintage Bicycle Pack",
+      "summary": "Cruiser bikes, BMX and racing bicycles for casual roleplay. This is a placeholder pre-launch listing. Downloadable content will be uploaded by modforge studios on the day of launch.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-weapon-audio-overhaul",
+      "name": "Weapon Audio Overhaul",
+      "summary": "Realistic weapon sounds throughout the game. This listing is a pre-launch placeholder. Actual download links will be posted by midtown audio on the day of launch.",
+      "kind": "audio",
+      "category": "audio",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-weapon-realism-overhaul",
+      "name": "Weapon Realism Overhaul",
+      "summary": "Realistic ballistics and bullet drop, lifelike recoil patterns, reload animations and authentic weapon behavior.",
+      "kind": "weapon",
+      "category": "weapons",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-weapon-wheel-redesign",
+      "name": "Weapon Wheel Redesign",
+      "summary": "Simplified weapon wheel with quick-switch keys. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "weapon",
+      "category": "weapons",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-weather-control-script",
+      "name": "Weather Control Script",
+      "summary": "Cycle weather and time-of-day with hotkeys. This is a placeholder listing ahead of launch. Actual downloads will be posted by aurora visuals on launch day.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-weather-fx-overhaul",
+      "name": "Weather FX Overhaul",
+      "summary": "Added rain, fog and storm particle systems. This is a placeholder listing ahead of launch. Actual downloads will be posted by aurora visuals on launch day.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-weather-toggle-quick",
+      "name": "Weather Toggle Quick",
+      "summary": "Instant weather cycling on numpad hotkeys. This is a placeholder listing ahead of launch. Actual downloads will be posted by aurora visuals on launch day.",
+      "kind": "graphics",
+      "category": "graphics",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-mods-vc-weekend-on-the-coast",
+      "name": "Weekend on the Coast",
+      "summary": "A daytime free-roam preset that favours boardwalk activity, easy cruising and a livelier waterfront without constant chaos.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "download-direct",
+      "artifacts": [
+        {
+          "url": "https://mods.vc/mods/preview-17-1-gameplay/download",
+          "name": "download",
+          "kind": "archive",
+          "size": 22,
+          "sha256": null
+        }
+      ],
+      "updated": null
+    },
+    {
+      "id": "listing-gta6-mods-fr-worldforge-vi-in-game-map-editor",
+      "name": "WorldForge VI – In-Game Map Editor",
+      "summary": "",
+      "kind": "map",
+      "category": "maps",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": "1.0.0",
+      "repo": null,
+      "trust": "F",
+      "risk": 100,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-wwii-weapon-collection",
+      "name": "WWII Weapon Collection",
+      "summary": "WWII-era firearms, faithful to history. This is just a placeholder listing until launch. The actual files will be uploaded by north arms on launch day.",
+      "kind": "weapon",
+      "category": "weapons",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-ymap-editor-tool",
+      "name": "YMAP Editor Tool",
+      "summary": "Place custom map objects with a visual editor. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 88,
+      "install": "manual",
+      "artifacts": [],
+      "updated": null
+    },
+    {
+      "id": "listing-gtamodding-net-zero-gravity-mode",
+      "name": "Zero Gravity Mode",
+      "summary": "Turn zero-G on and off for vehicles, peds and projectiles. This is a placeholder pre-launch page. On launch day, code bay will upload the actual files.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "pc"
+      ],
+      "status": "placeholder",
+      "license": null,
+      "version": null,
+      "repo": null,
+      "trust": "F",
+      "risk": 91,
+      "install": "purchase",
+      "artifacts": [],
+      "updated": null
+    }
+  ]
+}
