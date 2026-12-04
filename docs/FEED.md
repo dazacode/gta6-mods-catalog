@@ -29,6 +29,7 @@ It does **not** guarantee that the mod works, is safe, or suits a given game bui
   "version": "v0.4.1",
   "repo": "https://github.com/nullbrik/RageForge",
   "mirror": null,
+  "thumbnail": "https://repository-images.githubusercontent.com/…",
   "trust": "A",
   "risk": 0,
   "install": "download-asset",
@@ -55,6 +56,7 @@ It does **not** guarantee that the mod works, is safe, or suits a given game bui
 | `install` | `download-asset`, `download-direct`, `git-build`, `git-clone`, `purchase`, `manual`. |
 | `artifacts[].sha256` | Present on 229 of 310 artifacts. Absent means unhashed, not unverified-safe. |
 | `targets` | `pc`, `pc-port`, `ps5-jailbreak`, `xbox`. A mod can carry several. |
+| `thumbnail` | A picture for the card, or `null`: the repo's social preview when its author set one, else the first real image in its README (no badges or SVGs), checked to load. Always on `raw.githubusercontent.com`, `repository-images.githubusercontent.com` or `user-images.githubusercontent.com`, so a launcher can allow-list those three hosts. |
 | `mirror` | A clone link on another git host. Set only while GitHub does not serve `repo` (DMCA 451, 404); `null` otherwise. Clone and update from it, keep `repo` as the identity. Such entries carry the `mirror_only` flag in `catalog.json` and lose GitHub's release artifacts. |
 | `updated` | Upstream push date, not catalog edit date. |
 

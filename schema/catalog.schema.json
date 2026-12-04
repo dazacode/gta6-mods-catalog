@@ -307,6 +307,14 @@
           "format": "uri",
           "description": "A copy of `repo` on another git host (data/mirrors.json). With the mirror_only flag, GitHub no longer serves `repo` and installs come from here."
         },
+        "thumbnail": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri",
+          "description": "A picture for the card (data/thumbnails.json): the repo's social preview, else its first README image, on a GitHub image host."
+        },
         "homepage": {
           "type": [
             "string",

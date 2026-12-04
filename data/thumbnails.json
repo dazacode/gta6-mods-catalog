@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "note": "A picture per catalog repo: its social preview, else the first README image, on GitHub's image hosts. Written by tools/find-thumbnails.mjs; entries with manual: true are hand-kept.",
+  "thumbnails": {
+    "0x000null/vicehook": {
+      "repo": "0x000NULL/vicehook",
+      "url": "https://repository-images.githubusercontent.com/1478483229/ddd543fb-64d4-4718-a8f1-f24b517bcbc8",
+      "from": "social-preview",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "0x000null/vicerpf": {
+      "repo": "0x000NULL/vicerpf",
+      "url": "https://repository-images.githubusercontent.com/1479731368/182df6d2-4d20-4966-a69f-4e7e591d5024",
+      "from": "social-preview",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "5headsmartbtw/leonida-framelab": {
+      "repo": "5headsmartbtw/leonida-framelab",
+      "url": "https://raw.githubusercontent.com/5headsmartbtw/leonida-framelab/main/docs/assets/leonida-framelab-logo.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "aeroup/scarlettmac-native": {
+      "repo": "AeroUp/scarlettmac-native",
+      "url": "https://raw.githubusercontent.com/AeroUp/scarlettmac-native/main/assets/native/jersey-sunset.jpg",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "ahmet-dedeler/awesome-gta6-reverse-engineering": {
+      "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+      "url": "https://repository-images.githubusercontent.com/1466772859/d8b90a81-ae12-4d81-b831-9c28a9a874d1",
+      "from": "social-preview",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "ahmet-dedeler/bink-player-mac": {
+      "repo": "Ahmet-Dedeler/bink-player-mac",
+      "url": "https://raw.githubusercontent.com/Ahmet-Dedeler/bink-player-mac/main/docs/controls.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "ahmet-dedeler/percy6stars": {
+      "repo": "Ahmet-Dedeler/Percy6Stars",
+      "url": "https://raw.githubusercontent.com/Ahmet-Dedeler/Percy6Stars/main/assets/logo.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "ahmet-dedeler/weather-study": {
+      "repo": "Ahmet-Dedeler/weather-study",
+      "url": "https://repository-images.githubusercontent.com/1466008179/d1cc42e9-3c67-450a-8957-6cca18bd9ece",
+      "from": "social-preview",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "albotterin/awc_from_rpf9_extractor": {
+      "repo": "Albotterin/AWC_from_RPF9_Extractor",
+      "url": "https://raw.githubusercontent.com/Albotterin/AWC_from_RPF9_Extractor/main/extractor/docs/screenshots/01-main.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "aykhanium/macbox": {
+      "repo": "aykhanium/MacBox",
+      "url": "https://raw.githubusercontent.com/aykhanium/MacBox/main/assets/macbox-logo.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "booomxd/rdna2-dis": {
+      "repo": "booomxd/rdna2-dis",
+      "url": "https://raw.githubusercontent.com/booomxd/rdna2-dis/main/docs/screenshot.jpg",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "breadbbbb/rpf9-explorer": {
+      "repo": "breadbbbb/rpf9-explorer",
+      "url": "https://raw.githubusercontent.com/breadbbbb/rpf9-explorer/main/docs/screenshots/texture-search.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "cherryxiv/gta-vi-radiosimulator": {
+      "repo": "CherryXIV/GTA-VI-RadioSimulator",
+      "url": "https://raw.githubusercontent.com/CherryXIV/GTA-VI-RadioSimulator/main/icon.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "cloverfield11/metvl": {
+      "repo": "cloverfield11/MetVL",
+      "url": "https://raw.githubusercontent.com/cloverfield11/MetVL/main/docs/assets/metvl_logo.jpg",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "cyberpulse2077/opensix": {
+      "repo": "cyberpulse2077/OpenSix",
+      "url": "https://raw.githubusercontent.com/cyberpulse2077/OpenSix/main/docs/images/archive-browser.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "dhannyell/chomp": {
+      "repo": "dhannyell/chomp",
+      "url": "https://raw.githubusercontent.com/dhannyell/chomp/main/docs/world-map.gif",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "dismalwraps/victory-launcher": {
+      "repo": "DismalWraps/VIctory-Launcher",
+      "url": "https://raw.githubusercontent.com/DismalWraps/VIctory-Launcher/main/docs/screenshots/play.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "fabriziodee/3r1-graphics-macos": {
+      "repo": "fabriziodee/3r1-Graphics-macOS",
+      "url": "https://raw.githubusercontent.com/fabriziodee/3r1-Graphics-macOS/main/docs/screenshots/graphics-v5-boat.jpg",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "freminet/scarlettx": {
+      "repo": "Freminet/ScarlettX",
+      "url": "https://raw.githubusercontent.com/Freminet/ScarlettX/main/docs/image_00_01.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "holdmysocks/sixng": {
+      "repo": "holdmysocks/SixNG",
+      "url": "https://raw.githubusercontent.com/holdmysocks/SixNG/master/assets/logo/sixng_banner.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "hsgod/ps5-fpsunlocker-gta6": {
+      "repo": "HSgod/ps5-fpsunlocker-gta6",
+      "url": "https://repository-images.githubusercontent.com/1472887718/6cb6d2d3-bdc7-4c7a-8f0c-952fdd419758",
+      "from": "social-preview",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "hussnuss/6stars": {
+      "repo": "HussNuss/6stars",
+      "url": "https://raw.githubusercontent.com/HussNuss/6stars/main/.github/assets/vi.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "isaac-btw/americaslauncher": {
+      "repo": "isaac-btw/AmericasLauncher",
+      "url": "https://repository-images.githubusercontent.com/1471654666/a3229302-529e-4bbc-8a05-4df3771657cb",
+      "from": "social-preview",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "justyyin/cyberleek-gta6-malware": {
+      "repo": "Justyyin/Cyberleek-Gta6-Malware",
+      "url": "https://repository-images.githubusercontent.com/1469010228/c7c6d937-4d6b-40f3-b20e-c199f67d34d0",
+      "from": "social-preview",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "jzm1ckey/americaslauncher-macos": {
+      "repo": "JzM1ckey/AmericasLauncher-MacOS",
+      "url": "https://raw.githubusercontent.com/JzM1ckey/AmericasLauncher-MacOS/main/docs/images/mac/home.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "kalijerry/victory-xcl-graft": {
+      "repo": "kalijerry/victory-xcl-graft",
+      "url": "https://raw.githubusercontent.com/kalijerry/victory-xcl-graft/main/docs/screens/hw-blank-800.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "lilpez/lpz-framegen": {
+      "repo": "Lilpez/LPZ-Framegen",
+      "url": "https://raw.githubusercontent.com/Lilpez/LPZ-Framegen/main/assets/compare_onfoot.gif",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "luckyhead11/vicelauncher": {
+      "repo": "LuckyHead11/ViceLauncher",
+      "url": "https://raw.githubusercontent.com/LuckyHead11/ViceLauncher/main/logo.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "luizwidmer/palmetto": {
+      "repo": "luizwidmer/palmetto",
+      "url": "https://raw.githubusercontent.com/luizwidmer/palmetto/main/assets/mascot.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "meetox80/6stars": {
+      "repo": "meetox80/6stars",
+      "url": "https://raw.githubusercontent.com/meetox80/6stars/main/.github/assets/vi.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "modpapi/scripthook-vi": {
+      "repo": "modpapi/scripthook-vi",
+      "url": "https://raw.githubusercontent.com/modpapi/scripthook-vi/main/assets/trainer-menu.jpg",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "nineforge0/forge9": {
+      "repo": "nineforge0/forge9",
+      "url": "https://raw.githubusercontent.com/nineforge0/forge9/main/assets/forge9-banner.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "noamb15/gta6-ps5-to-victory": {
+      "repo": "Noamb15/gta6-ps5-to-victory",
+      "url": "https://repository-images.githubusercontent.com/1475770011/6a9f32ff-23e8-4d2d-af3b-065fcf4adca5",
+      "from": "social-preview",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "nothgm/save-garage": {
+      "repo": "NotHGM/save-garage",
+      "url": "https://raw.githubusercontent.com/NotHGM/save-garage/main/assets/banner.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "paryzius/ttpf-viewer": {
+      "repo": "paryzius/ttpf-viewer",
+      "url": "https://raw.githubusercontent.com/paryzius/ttpf-viewer/main/docs/screenshot.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "paveledits/scarlettmac": {
+      "repo": "paveledits/ScarlettMac",
+      "url": "https://raw.githubusercontent.com/paveledits/ScarlettMac/main/assets/captures/prologue-prison-controls.jpg",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "plutonusdev/openera": {
+      "repo": "PlutonusDev/OpenEra",
+      "url": "https://repository-images.githubusercontent.com/1470158725/8f073f3b-5a5b-417b-8f7f-dff1e1b19ffc",
+      "from": "social-preview",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "pomxark/bcpack-gpu-hlsl": {
+      "repo": "POMXARK/bcpack-gpu-hlsl",
+      "url": "https://raw.githubusercontent.com/POMXARK/bcpack-gpu-hlsl/main/media/aaa_benchmark_4modes.gif",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "ragetools/openrage": {
+      "repo": "ragetools/openrage",
+      "url": "https://raw.githubusercontent.com/ragetools/openrage/main/assets/brand/openrage-symbol.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "rparagon/launcher-do-rafa": {
+      "repo": "RParagon/Launcher-do-rafa",
+      "url": "https://raw.githubusercontent.com/RParagon/Launcher-do-rafa/main/docs/logo-horizontal.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "rpatty-dev/percyscarlett": {
+      "repo": "rpatty-dev/PercyScarlett",
+      "url": "https://raw.githubusercontent.com/rpatty-dev/PercyScarlett/main/assets/mascot.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "rpatty-dev/percystar": {
+      "repo": "rpatty-dev/PercyStar",
+      "url": "https://raw.githubusercontent.com/rpatty-dev/PercyStar/main/assets/logo.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "rpfexplorer/viceviewervi": {
+      "repo": "rpfexplorer/ViceViewerVI",
+      "url": "https://raw.githubusercontent.com/rpfexplorer/ViceViewerVI/main/docs/screenshot.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "sammwyy/xvalkyrie": {
+      "repo": "sammwyy/xvalkyrie",
+      "url": "https://raw.githubusercontent.com/sammwyy/xvalkyrie/main/docs/img/compat/undertale.webp",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "sandbar-developer/victory-sandbar": {
+      "repo": "SandBar-developer/VIctory-SandBar",
+      "url": "https://raw.githubusercontent.com/SandBar-developer/VIctory-SandBar/main/docs/images/memory-model.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "sentinelinteractive/0x52504639": {
+      "repo": "SentinelInteractive/0x52504639",
+      "url": "https://raw.githubusercontent.com/SentinelInteractive/0x52504639/main/assets/sentinel-lockup-inverted.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "shitisix/native-victory-macos": {
+      "repo": "shitisix/native-victory-macos",
+      "url": "https://raw.githubusercontent.com/shitisix/native-victory-macos/main/docs/images/banner.jpg",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "theobiet/openvi": {
+      "repo": "TheoBIET/OpenVI",
+      "url": "https://raw.githubusercontent.com/TheoBIET/OpenVI/main/docs/media/live-world.webp",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "tolimanl/victory-hydra": {
+      "repo": "ToLIManl/VIctory-Hydra",
+      "url": "https://raw.githubusercontent.com/ToLIManl/VIctory-Hydra/main/docs/banner.jpg",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "tshadofr/leila": {
+      "repo": "tshadofr/Leila",
+      "url": "https://raw.githubusercontent.com/tshadofr/Leila/main/launcher/src/assets/logo.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "two-play/openrage": {
+      "repo": "Two-Play/openRAGE",
+      "url": "https://repository-images.githubusercontent.com/1452895986/ee26e1ae-897f-45da-84db-37b22f5c909a",
+      "from": "social-preview",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "voidgrain/vice-suite": {
+      "repo": "voidgrain/vice-suite",
+      "url": "https://raw.githubusercontent.com/voidgrain/vice-suite/main/docs/images/quick-gps.jpg",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "woreksami/ttpf-studio": {
+      "repo": "woreksami/ttpf-studio",
+      "url": "https://raw.githubusercontent.com/woreksami/ttpf-studio/main/assets/icon.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "ybucaille/nativ64": {
+      "repo": "Ybucaille/nativ64",
+      "url": "https://repository-images.githubusercontent.com/1469487181/cd226a25-782f-4c52-b9f3-3e8328c2b3b9",
+      "from": "social-preview",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "zizc3/vi-patch": {
+      "repo": "ZiZc3/VI-Patch",
+      "url": "https://raw.githubusercontent.com/ZiZc3/VI-Patch/main/images/color-filter/off.jpg",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    },
+    "zortos293/xsemu": {
+      "repo": "zortos293/XSEmu",
+      "url": "https://raw.githubusercontent.com/zortos293/XSEmu/main/assets/readme/launcher-library.png",
+      "from": "readme",
+      "checked_at": "2026-12-04T03:28:29Z"
+    }
+  }
+}

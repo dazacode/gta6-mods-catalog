@@ -11,6 +11,7 @@
     "details": "node tools/fetch-details.mjs",
     "links": "node tools/check-links.mjs",
     "mirrors": "node tools/find-mirrors.mjs",
+    "thumbnails": "node tools/find-thumbnails.mjs",
     "github": "node tools/enrich-github.mjs",
     "vt": "node tools/virustotal.mjs",
     "build": "node tools/build-catalog.mjs",

@@ -32,6 +32,11 @@
             "format": "uri",
             "description": "Set only while GitHub does not serve repo: clone from this copy instead."
           },
+          "thumbnail": {
+            "type": ["string", "null"],
+            "format": "uri",
+            "description": "A picture for the card (the repo's social preview or first README image), on a GitHub image host: raw.githubusercontent.com, repository-images.githubusercontent.com or user-images.githubusercontent.com."
+          },
           "trust": { "enum": ["A", "B", "C", "D", "E", "F"] },
           "risk": { "type": "integer", "minimum": 0, "maximum": 100 },
           "install": { "type": "string" },

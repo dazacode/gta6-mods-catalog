@@ -3,7 +3,7 @@
  * Build the catalog from the raw crawl.
  *
  * Inputs : data/raw/details.jsonl, data/raw/github.jsonl, data/raw/links.jsonl,
- *          data/mirrors.json (tools/find-mirrors.mjs)
+ *          data/mirrors.json (tools/find-mirrors.mjs), data/thumbnails.json (tools/find-thumbnails.mjs)
  * Outputs: data/catalog.json        — every entry, full record
  *          data/index.json          — slim launcher feed (verified/usable only)
  *          data/placeholders.json   — listed but not yet downloadable
@@ -39,6 +39,10 @@ const vt = await readFile(path.join(ROOT, "data", "vt.json"), "utf8")
 /* Copies of repos on other git hosts, keyed by lower-case owner/name. */
 const mirrors = await readFile(path.join(ROOT, "data", "mirrors.json"), "utf8")
   .then((t) => JSON.parse(t).mirrors ?? {})
+  .catch(() => ({}));
+/* A picture per repo (social preview or README image), keyed by lower-case owner/name. */
+const thumbnails = await readFile(path.join(ROOT, "data", "thumbnails.json"), "utf8")
+  .then((t) => JSON.parse(t).thumbnails ?? {})
   .catch(() => ({}));
 const links = new Map();
 for (const l of await lines("links.jsonl")) {
@@ -292,6 +296,7 @@ for (const [repoKey, rows] of [...byRepo].sort()) {
     status: "verified",
     repo: `https://github.com/${repo}`,
     mirror: mirror?.url ?? null,
+    thumbnail: thumbnails[repoKey]?.url ?? null,
     homepage: meta?.homepage || null,
     license: meta?.license ?? null,
     version: (primary.version ?? null) || meta?.latest_release?.tag || null,
@@ -612,6 +617,7 @@ const slim = (e) => ({
   repo: e.repo,
   // Only while GitHub does not serve `repo`: clone from here instead.
   mirror: e.flags.includes("mirror_only") ? e.mirror : null,
+  thumbnail: e.thumbnail ?? null,
   trust: e.risk.grade,
   risk: e.risk.score,
   install: e.install.method,
