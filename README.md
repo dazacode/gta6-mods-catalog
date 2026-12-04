@@ -32,6 +32,7 @@ Consequences for consumers: `status` and `risk.grade` are the two fields that ma
 | `data/duplicates.json` | Merge decisions | Dedupe audits |
 | `data/sources.json` | What each source actually gave | Source assessment |
 | `data/manual.json` | Hand-verified evidence | Human overrides |
+| `data/thumbnails.json` | A picture per repo for cards (`npm run thumbnails`) | Store fronts |
 | `data/mirrors.json` | Copies of catalog repos on other git hosts (`npm run mirrors`) | Installs while GitHub does not serve a repo |
 | `data/vt.json` | VirusTotal lookups by hash — currently all `unscanned`, no API key was set | Scanner results |
 | `data/raw/` | Crawl output and saved HTML | Audit trail |
