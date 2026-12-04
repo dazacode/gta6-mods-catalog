@@ -1,0 +1,478 @@
+{
+  "schema_version": 1,
+  "note": "Copies of catalog repos on other git hosts. Used only while GitHub does not serve the repo. Written by tools/find-mirrors.mjs; entries with manual: true are hand-kept.",
+  "mirrors": {
+    "ahmet-dedeler/awesome-gta6-reverse-engineering": {
+      "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/Ahmet-Dedeler--awesome-gta6-reverse-engineering",
+      "head": "f576e6d4800b89b8e6ae1f6be11e29c982092a85",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "ahmet-dedeler/bcpack-rs": {
+      "repo": "Ahmet-Dedeler/bcpack-rs",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/Ahmet-Dedeler--bcpack-rs",
+      "head": "c23cf5cef7e4aa94f505734a76ebb25c42dc5621",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "ahmet-dedeler/rage9-re": {
+      "repo": "Ahmet-Dedeler/rage9-re",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/Ahmet-Dedeler--rage9-re",
+      "head": "30c6d2150ad9d3021802f509ff3ee232d466f499",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "albotterin/awc_from_rpf9_extractor": {
+      "repo": "Albotterin/AWC_from_RPF9_Extractor",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/Albotterin--AWC_from_RPF9_Extractor",
+      "head": "7b8a76b809cb3bcbd320675c6991f283a545f478",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "batatinhafcbatatinha-pixel/xseriesrecomp": {
+      "repo": "batatinhafcbatatinha-pixel/xseriesrecomp",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/batatinhafcbatatinha-pixel--xseriesrecomp",
+      "head": "4a3cf26d3d65655b3958e2ed4892049b3b8341fd",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "belobug/victory-belobug-amd": {
+      "repo": "Belobug/VIctory-Belobug-AMD",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/Belobug--VIctory-Belobug-AMD",
+      "head": "4eb6cfdf9e61cb112f1f811344ec0dd309eddd6c",
+      "github_status": 404,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "boykopovar/anyps5": {
+      "repo": "boykopovar/AnyPS5",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/boykopovar--AnyPS5",
+      "head": "0b0c56dec568781378add9bef97f274eada3030d",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "brcly/tuxbox": {
+      "repo": "brcly/TuxBox",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/brcly--TuxBox",
+      "head": "106120caabca7a1c89df3b16f7b770acd3a15234",
+      "github_status": 451,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "breadbbbb/rpf9-explorer": {
+      "repo": "breadbbbb/rpf9-explorer",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/breadbbbb--rpf9-explorer",
+      "head": "cab9bb6ebe6d46fec6ac90ee5004bdd8cfd9e31a",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "californiaalmonds/openscarlett": {
+      "repo": "californiaAlmonds/OpenScarlett",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/californiaAlmonds--OpenScarlett",
+      "head": "4029856eb4e0321d9b6bd82bf81eeb7afde43c8f",
+      "github_status": 451,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "doubleghosty/cool_fox": {
+      "repo": "DoubleGhosty/cool_fox",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/DoubleGhosty--cool_fox",
+      "head": "7e1fe2437e5f838d7b950cc78a7d496649b3d052",
+      "github_status": 404,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "fishingpvalues/gta6-pc-port-hub": {
+      "repo": "fishingpvalues/gta6-pc-port-hub",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/fishingpvalues--gta6-pc-port-hub",
+      "head": "3a7d8d18f6fdc2071f8609f35153fb07ac25d1b5",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "freminet/scarlettx": {
+      "repo": "Freminet/ScarlettX",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/Freminet--ScarlettX",
+      "head": "01c642cf62a6d9978f535e2c438c488ebcb4cd39",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "fxceless/blackbebec": {
+      "repo": "fxceless/blackbebec",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/fxceless--blackbebec",
+      "head": "b7157143078b9a81b122ed473819ed205ac662ca",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "holdmysocks/sixng": {
+      "repo": "holdmysocks/SixNG",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/holdmysocks--SixNG",
+      "head": "3dbd89a192695fb829ea264882bb8923eaf30e6a",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "holyroses/gta6-explorer": {
+      "repo": "HolyRoses/gta6-explorer",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/HolyRoses--gta6-explorer",
+      "head": "a2b368246f4ae32a4ced5b634c87356a5d89ce2b",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "isaac-btw/americaslauncher": {
+      "repo": "isaac-btw/AmericasLauncher",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/isaac-btw--AmericasLauncher",
+      "head": "c65bb9fc545e5aeffc7717cf7950117ecb23a1cd",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "jadeowaowa/scarlett-layer": {
+      "repo": "jadeowaowa/scarlett-layer",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/jadeowaowa--scarlett-layer",
+      "head": "0e436b3e1c654765b193c1cb705918fbf101b10b",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "jamescicada/gtavi-recomp": {
+      "repo": "JamesCicada/GTAVI-Recomp",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/JamesCicada--GTAVI-Recomp",
+      "head": "647789e92b04618bae39719bf191161ac40539b3",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "joshrob297/rpf9-research": {
+      "repo": "JoshRob297/rpf9-research",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/JoshRob297--rpf9-research",
+      "head": "144d345191bd37de3f6bd5e85df3e8ae8815552e",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "jzm1ckey/americaslauncher-macos": {
+      "repo": "JzM1ckey/AmericasLauncher-MacOS",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/JzM1ckey--AmericasLauncher-MacOS",
+      "head": "239d76c769c186f059c4967673c2ec7f841cbc06",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "kemerd/broadside-rt": {
+      "repo": "Kemerd/Broadside-RT",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/Kemerd--Broadside-RT",
+      "head": "3c6961ebd1cf1f1f2685e250b47400de5e8b7fea",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "kry-vex-gta/xbox-inspector": {
+      "repo": "kry-vex-gta/XBOX-Inspector",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/kry-vex-gta--XBOX-Inspector",
+      "head": "0a3d067f7167a30b5e2517a4e781ec1ada3006d7",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "librett0/vice-lens": {
+      "repo": "Librett0/vice-lens",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/Librett0--vice-lens",
+      "head": "8b8c8a847ef926d8d6298ecfade142db19cfce5d",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "ljm-233/xbgtasix": {
+      "repo": "ljm-233/Xbgtasix",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/ljm-233--Xbgtasix",
+      "head": "67b334f163460532d4577f17bd21f28672b69796",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "lobomfz/victory-xmem": {
+      "repo": "lobomfz/VIctory-xmem",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/lobomfz--VIctory-xmem",
+      "head": "dc9b7b57794b5fc74e18cece2430799f9e85f04c",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "luizwidmer/palmetto": {
+      "repo": "luizwidmer/palmetto",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/luizwidmer--palmetto",
+      "head": "026035cd92727464872a8295f580a86e1ea8ae7b",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "lynxnathan/rage-tools-vi": {
+      "repo": "lynxnathan/rage-tools-vi",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/lynxnathan--rage-tools-vi",
+      "head": "490358e730bfadce5219bc7e06674e2b1ab828e3",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "meetox80/6stars": {
+      "repo": "meetox80/6stars",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/meetox80--6stars",
+      "head": "480d9a4d00ed11560f7b4d989643723a0f5c451c",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "monte-alt/vesper": {
+      "repo": "monte-alt/vesper",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/monte-alt--vesper",
+      "head": "eeb066dd04b85bb51dc13c72c6cc7d1a5f17c86b",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "nineforge0/forge9": {
+      "repo": "nineforge0/forge9",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/nineforge0--forge9",
+      "head": "4381033b41de3bcddb2ef2c267ceaa14a5ccf5e6",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "nullbrik/rageforge": {
+      "repo": "nullbrik/RageForge",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/nullbrik--RageForge",
+      "head": "a1e5fc9242ae93b3c4bd62dfe8272182e6419084",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "omonkeyz/xbox-emulator": {
+      "repo": "omonkeyz/xbox-emulator",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/omonkeyz--xbox-emulator",
+      "head": "a618736df799d21d9a565d08893355fc3c96fdf5",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "onlymoisties/gta6-boottest": {
+      "repo": "OnlyMoisties/GTA6-BootTest",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/OnlyMoisties--GTA6-BootTest",
+      "head": "32683d8fe2841bddeb0b437109e97bc32cf55724",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "opencommunityedition/openscarlett": {
+      "repo": "OpenCommunityEdition/OpenScarlett",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/OpenCommunityEdition--OpenScarlett",
+      "head": "e043ba44c9b894656939f21d4d33ef2c97e5f081",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "paveledits/scarlettmac": {
+      "repo": "paveledits/ScarlettMac",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/paveledits--ScarlettMac",
+      "head": "1fb9f2c270be00f86016901be3f6c38b527ec338",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "projectleonida/mandy": {
+      "repo": "ProjectLeonida/mandy",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/ProjectLeonida--mandy",
+      "head": "8da9148204e9d12c585efa9ac2b7cc1ab08c7682",
+      "github_status": 451,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "r0y00/xbox2windows": {
+      "repo": "R0Y00/Xbox2Windows",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/R0Y00--Xbox2Windows",
+      "head": "d87f8455fd3bad90e3a4a0de42f8d57d069b3672",
+      "github_status": 451,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "readmet3xt-lab/foxhound": {
+      "repo": "readmet3xt-lab/foxhound",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/readmet3xt-lab--foxhound",
+      "head": "5e44415b46633791dbea30253105317d9b6e29e3",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "realblastex/flamingo": {
+      "repo": "realblastex/flamingo",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/realblastex--flamingo",
+      "head": "a2e0de8f296471c55dc1f444c926e8cab8c8b0c9",
+      "github_status": 451,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "reterrydavis/revictory": {
+      "repo": "ReTerryDavis/ReVIctory",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/ReTerryDavis--ReVIctory",
+      "head": "d354c6990b108a41371c67a654ffe241dd875bb5",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "rpatty-dev/percyscarlett": {
+      "repo": "rpatty-dev/PercyScarlett",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/rpatty-dev--PercyScarlett",
+      "head": "0c7868b90e224e7a152c8feb5339084fe10573b5",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "rpatty-dev/percystar": {
+      "repo": "rpatty-dev/PercyStar",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/rpatty-dev--PercyStar",
+      "head": "39b6085fdc65e2e3a9007765ca9ade17196bb268",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "sammwyy/xvalkyrie": {
+      "repo": "sammwyy/xvalkyrie",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/sammwyy--xvalkyrie",
+      "head": "1e59305492559c2cfa0a2212fc944ff18b329550",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "sandbar-developer/victory-sandbar": {
+      "repo": "SandBar-developer/VIctory-SandBar",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/SandBar-developer--VIctory-SandBar",
+      "head": "6743b8402feafdcb7f9d27d2911ef12cb2a4833c",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "sentinelinteractive/0x52504639": {
+      "repo": "SentinelInteractive/0x52504639",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/SentinelInteractive--0x52504639",
+      "head": "4d6809e88cd92c5a254e04b9ed9b1918ad1fbac4",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "slaktarn700/slaktarnvi": {
+      "repo": "Slaktarn700/SlaktarnVI",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/Slaktarn700--SlaktarnVI",
+      "head": "3e7f5dbd115bfd23b226d938c2806768970f70d4",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "sstgxf/scarlettcompat": {
+      "repo": "SSTGxf/ScarlettCompat",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/SSTGxf--ScarlettCompat",
+      "head": "b3524e6882e514d423c911fba2390100aac805f3",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "sub-north/xbox-hle-lab": {
+      "repo": "sub-north/xbox-hle-lab",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/sub-north--xbox-hle-lab",
+      "head": "8863028b486dedf660303fcd3c756b05bbbebf91",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "theobiet/openvi": {
+      "repo": "TheoBIET/OpenVI",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/TheoBIET--OpenVI",
+      "head": "ad95b84a71627e0391eb361c4fb85705ffe7503b",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "tolimanl/victory-hydra": {
+      "repo": "ToLIManl/VIctory-Hydra",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/ToLIManl--VIctory-Hydra",
+      "head": "60d36c72792e60643b6905947444af4ea98c0c58",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "tshadofr/leila": {
+      "repo": "tshadofr/Leila",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/tshadofr--Leila",
+      "head": "9f22c1ab143fc49abb7dbb12741015423403ca4c",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "uiliannn/vitoriabr2.0": {
+      "repo": "uiliannn/VitoriaBr2.0",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/uiliannn--VitoriaBr2.0",
+      "head": "f530505f35675375d54d035bd1cdc17ae45a6698",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "vix0e0e/victory-lite": {
+      "repo": "vix0e0e/VIctory-LITE",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/vix0e0e--VIctory-LITE",
+      "head": "7b26ecbae1ada4f6015503439c1bba134f3b0213",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "walkthestars/gta6-asset-info": {
+      "repo": "walkthestars/GTA6-Asset-Info",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/walkthestars--GTA6-Asset-Info",
+      "head": "bad5bc2180ade416eafdb50aa21e21eeec5adbda",
+      "github_status": 404,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "woreksami/ttpf-studio": {
+      "repo": "woreksami/ttpf-studio",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/woreksami--ttpf-studio",
+      "head": "a2fe110d8e7aeb8ed3be37c365c75078a408c089",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "xcl-dev/xcl": {
+      "repo": "xcl-dev/xcl",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/xcl-dev--xcl",
+      "head": "e99b0bdfcfa9a172c66a5be3b31f53a2940ed041",
+      "github_status": 451,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "z-rox/mandyhub": {
+      "repo": "Z-rox/mandyhub",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/Z-rox--mandyhub",
+      "head": "e3a021b148bba35bd0395463ceda108352f71d75",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    },
+    "zortos293/xsemu": {
+      "repo": "zortos293/XSEmu",
+      "host": "gtahub",
+      "url": "https://git.gtahub.st/github/zortos293--XSEmu",
+      "head": "8f67e918cace884d8ca2a23170718143d11c84b4",
+      "github_status": 200,
+      "checked_at": "2026-12-04T03:13:23Z"
+    }
+  }
+}

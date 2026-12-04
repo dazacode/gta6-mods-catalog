@@ -8,7 +8,7 @@ Schema: `schema/index.schema.json`. Breaking changes bump `schema_version`; addi
 
 `index.json` only contains entries that are:
 
-- `status: "verified"` — an upstream exists and answered during the crawl;
+- `status: "verified"` — an upstream exists and answered during the crawl (GitHub, or the entry's `mirror` when GitHub no longer serves it);
 - grade `A`–`D` — no E/F left in;
 - not duplicates.
 
@@ -28,6 +28,7 @@ It does **not** guarantee that the mod works, is safe, or suits a given game bui
   "license": "LGPL-3.0",
   "version": "v0.4.1",
   "repo": "https://github.com/nullbrik/RageForge",
+  "mirror": null,
   "trust": "A",
   "risk": 0,
   "install": "download-asset",
@@ -54,6 +55,7 @@ It does **not** guarantee that the mod works, is safe, or suits a given game bui
 | `install` | `download-asset`, `download-direct`, `git-build`, `git-clone`, `purchase`, `manual`. |
 | `artifacts[].sha256` | Present on 229 of 310 artifacts. Absent means unhashed, not unverified-safe. |
 | `targets` | `pc`, `pc-port`, `ps5-jailbreak`, `xbox`. A mod can carry several. |
+| `mirror` | A clone link on another git host. Set only while GitHub does not serve `repo` (DMCA 451, 404); `null` otherwise. Clone and update from it, keep `repo` as the identity. Such entries carry the `mirror_only` flag in `catalog.json` and lose GitHub's release artifacts. |
 | `updated` | Upstream push date, not catalog edit date. |
 
 ## Behaviour rules
@@ -64,7 +66,8 @@ It does **not** guarantee that the mod works, is safe, or suits a given game bui
 4. **Grade E/F from `catalog.json`** may still be shown, in a separate "experimental" shelf, with the reason from `risk.flags`.
 5. **Flagged virus results.** `vt_flagged` is 1–3 detections (often heuristics); `vt_malicious` is 4+. Show the VirusTotal permalink.
 6. **`closed_source`** — no upstream code. Say so before install.
-7. **`license`.** GPL/AGPL entries can be redistributed only with source and notice. Mods with `null` license are all-rights-reserved: link, do not bundle.
+7. **`mirror`.** When set, `repo` is gone from GitHub. Fetch from `mirror`, and say the code comes from a copy: nothing ties the mirror's commits to the original author.
+8. **`license`.** GPL/AGPL entries can be redistributed only with source and notice. Mods with `null` license are all-rights-reserved: link, do not bundle.
 
 ## Freshness
 

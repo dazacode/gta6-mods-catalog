@@ -7,7 +7,7 @@ The point is not to collect links. The point is to answer, per entry: *can I ins
 As of the last build, the honest answer for most marketplace rows is **no**. That is the catalogue's main finding, and it is recorded instead of hidden.
 
 ```
-408 entries · 183 in the launcher feed · 211 listed but not installable · 103 recorded defects
+408 entries · 184 in the launcher feed · 211 listed but not installable · 110 recorded defects
 ```
 
 ## Read this first
@@ -32,6 +32,7 @@ Consequences for consumers: `status` and `risk.grade` are the two fields that ma
 | `data/duplicates.json` | Merge decisions | Dedupe audits |
 | `data/sources.json` | What each source actually gave | Source assessment |
 | `data/manual.json` | Hand-verified evidence | Human overrides |
+| `data/mirrors.json` | Copies of catalog repos on other git hosts (`npm run mirrors`) | Installs while GitHub does not serve a repo |
 | `data/vt.json` | VirusTotal lookups by hash — currently all `unscanned`, no API key was set | Scanner results |
 | `data/raw/` | Crawl output and saved HTML | Audit trail |
 | `schema/` | JSON Schema for both public files | Validation |

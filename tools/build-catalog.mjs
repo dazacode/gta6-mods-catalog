@@ -2,7 +2,8 @@
 /**
  * Build the catalog from the raw crawl.
  *
- * Inputs : data/raw/details.jsonl, data/raw/github.jsonl, data/raw/links.jsonl
+ * Inputs : data/raw/details.jsonl, data/raw/github.jsonl, data/raw/links.jsonl,
+ *          data/mirrors.json (tools/find-mirrors.mjs)
  * Outputs: data/catalog.json        — every entry, full record
  *          data/index.json          — slim launcher feed (verified/usable only)
  *          data/placeholders.json   — listed but not yet downloadable
@@ -35,6 +36,10 @@ const manual = JSON.parse(await readFile(path.join(ROOT, "data", "manual.json"),
 const vt = await readFile(path.join(ROOT, "data", "vt.json"), "utf8")
   .then((t) => JSON.parse(t))
   .catch(() => ({ results: {} }));
+/* Copies of repos on other git hosts, keyed by lower-case owner/name. */
+const mirrors = await readFile(path.join(ROOT, "data", "mirrors.json"), "utf8")
+  .then((t) => JSON.parse(t).mirrors ?? {})
+  .catch(() => ({}));
 const links = new Map();
 for (const l of await lines("links.jsonl")) {
   const k = `${l.id}|${l.url}`;
@@ -169,6 +174,7 @@ const W = {
   paid: 3,
   uniform_stats: 6,
   archived: 12,
+  mirror_only: 15,
 };
 
 /* Sources whose own pages call the content demo/placeholder. */
@@ -193,6 +199,7 @@ function riskOf(entry, ctx) {
   if (ctx.unsigned) add("unsigned_binary");
   if (ctx.paid) add("paid");
   if (ctx.uniform_stats) add("uniform_stats");
+  if (ctx.mirror_only) add("mirror_only");
 
   const repo = ctx.meta;
   if (repo) {
@@ -206,7 +213,8 @@ function riskOf(entry, ctx) {
     if (repo.stars < 5) add("low_stars");
     if (!repo.latest_release?.asset_digests) add("no_checksum");
   } else {
-    add("closed_source");
+    // A mirror has the code, but not GitHub's licence and activity data.
+    add(ctx.mirror_only ? "license_unclear" : "closed_source");
     add("no_checksum");
   }
 
@@ -264,6 +272,10 @@ for (const [repoKey, rows] of [...byRepo].sort()) {
   const repo = meta?.full_name ?? rows[0].repo_display;
   const primary = rows.find((r) => r.source === "inxanitylabs.com") ?? rows[0];
   const kind = meta ? classify({ title: meta.full_name.split("/")[1], description: meta.description }) : classify(primary);
+  const mirror = mirrors[repoKey] ?? null;
+  // GitHub no longer serves the repo (taken down or deleted, now or at the crawl), but a
+  // mirror does: the entry stays installable from the mirror, and says so.
+  const mirrorOnly = !!mirror && (!meta || (mirror.github_status != null && mirror.github_status !== 200));
 
   const idBase = `mod-${repo.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
   let id = idBase;
@@ -279,6 +291,7 @@ for (const [repoKey, rows] of [...byRepo].sort()) {
     author: { name: repo.split("/")[0], github: `https://github.com/${repo.split("/")[0]}`, url: null },
     status: "verified",
     repo: `https://github.com/${repo}`,
+    mirror: mirror?.url ?? null,
     homepage: meta?.homepage || null,
     license: meta?.license ?? null,
     version: (primary.version ?? null) || meta?.latest_release?.tag || null,
@@ -291,7 +304,7 @@ for (const [repoKey, rows] of [...byRepo].sort()) {
     flags: [],
   };
 
-  if (!meta) entry.status = "dead";
+  if (!meta && !mirrorOnly) entry.status = "dead";
 
   for (const row of rows) {
     const page = linkFor(row, row.source_url);
@@ -309,7 +322,8 @@ for (const [repoKey, rows] of [...byRepo].sort()) {
     if (row.hosted_on && !/github/i.test(row.hosted_on)) entry.flags.push("thirdparty_filehost");
   }
 
-  const assets = (meta?.latest_release?.assets ?? []).filter((a) => a.digest);
+  // GitHub's release downloads go with the repo.
+  const assets = mirrorOnly ? [] : (meta?.latest_release?.assets ?? []).filter((a) => a.digest);
   entry.install = {
     method: assets.length ? "download-asset" : meta?.language ? "git-build" : "git-clone",
     notes: null,
@@ -354,13 +368,14 @@ for (const [repoKey, rows] of [...byRepo].sort()) {
 
   const ctx = {
     meta,
-    dead_upstream: !meta,
+    dead_upstream: !meta && !mirrorOnly,
     dead_download: entry.flags.includes("dead_download"),
     html_wall: entry.flags.includes("html_wall"),
     thirdparty_host: entry.flags.includes("thirdparty_filehost"),
-    has_target: !!meta,
+    has_target: !!meta || mirrorOnly,
     // A repo page is a target for "manual" installs but not a checksummed artifact.
-    repo_page: !!meta && !assets.length,
+    repo_page: (!!meta || mirrorOnly) && !assets.length,
+    mirror_only: mirrorOnly,
     listing_only: false,
     demo_content: rows.every((r) => DEMO_SOURCES.has(r.source)),
   };
@@ -595,6 +610,8 @@ const slim = (e) => ({
   license: e.license,
   version: e.version,
   repo: e.repo,
+  // Only while GitHub does not serve `repo`: clone from here instead.
+  mirror: e.flags.includes("mirror_only") ? e.mirror : null,
   trust: e.risk.grade,
   risk: e.risk.score,
   install: e.install.method,
@@ -645,6 +662,16 @@ for (const r of (await lines("github.jsonl")).filter((x) => x.error && !NAV.test
 for (const e of live) {
   if (e.status === "dead" && e.repo) {
     issues.push({ id: e.id, type: "dead_upstream", url: e.repo, status: 404, evidence: "GitHub API 404" });
+  }
+  if (e.flags.includes("mirror_only")) {
+    const m = mirrors[e.repo.replace("https://github.com/", "").toLowerCase()];
+    issues.push({
+      id: e.id,
+      type: "upstream_gone_mirror_used",
+      url: e.repo,
+      status: m?.github_status ?? 404,
+      evidence: `GitHub does not serve it; installs come from ${e.mirror}`,
+    });
   }
   if (e.provenance[0]?.source === "gta-6-mods.com") {
     issues.push({

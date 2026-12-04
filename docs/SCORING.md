@@ -28,6 +28,7 @@ The scale measures **can this be installed and checked**, not **is this good**.
 | 12 | `repo_page_not_artifact` | Download is a repo page, not a file. |
 | 12 | `no_license` | All rights reserved by default. |
 | 12 | `archived` | Upstream shut it down. |
+| 15 | `mirror_only` | GitHub no longer serves the repo; the code comes from a copy on another host (`data/mirrors.json`), without GitHub's releases or digests. |
 | 10 | `license_unclear` | A licence file exists that GitHub cannot identify. |
 | 10 | `stale_90d` | No push in 90 days. |
 | 10 | `html_wall` | A page served where a file was expected. |

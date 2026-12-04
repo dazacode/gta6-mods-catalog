@@ -156,6 +156,7 @@
         "license_unclear",
         "listing_only",
         "low_stars",
+        "mirror_only",
         "no_checksum",
         "no_download_target",
         "no_license",
@@ -297,6 +298,14 @@
             "null"
           ],
           "format": "uri"
+        },
+        "mirror": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri",
+          "description": "A copy of `repo` on another git host (data/mirrors.json). With the mirror_only flag, GitHub no longer serves `repo` and installs come from here."
         },
         "homepage": {
           "type": [

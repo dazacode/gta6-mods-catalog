@@ -27,6 +27,11 @@
           "license": { "type": ["string", "null"] },
           "version": { "type": ["string", "null"] },
           "repo": { "type": ["string", "null"] },
+          "mirror": {
+            "type": ["string", "null"],
+            "format": "uri",
+            "description": "Set only while GitHub does not serve repo: clone from this copy instead."
+          },
           "trust": { "enum": ["A", "B", "C", "D", "E", "F"] },
           "risk": { "type": "integer", "minimum": 0, "maximum": 100 },
           "install": { "type": "string" },
