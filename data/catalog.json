@@ -12,11 +12,11 @@
   },
   "counts": {
     "entries": 408,
-    "usable": 183,
+    "usable": 184,
     "placeholder": 211,
-    "dead": 3,
+    "dead": 2,
     "duplicates": 1,
-    "issues": 103
+    "issues": 110
   },
   "entries": [
     {
@@ -39,6 +39,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/boykopovar/AnyPS5",
+      "mirror": "https://git.gtahub.st/github/boykopovar--AnyPS5",
       "homepage": "https://boykopovar.github.io/AnyPS5/",
       "license": "GPL-2.0",
       "version": "v0.1.5",
@@ -280,6 +281,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/readmet3xt-lab/foxhound",
+      "mirror": "https://git.gtahub.st/github/readmet3xt-lab--foxhound",
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v0.8.2",
@@ -335,86 +337,6 @@
       }
     },
     {
-      "id": "mod-r0y00-xbox2windows",
-      "name": "Xbox2Windows",
-      "aliases": [
-        "R0Y00/Xbox2Windows"
-      ],
-      "summary": "Static recompilation research for Xbox Series X|S software on x64 Windows, with source-built CPU and GPU tests. Full-game startup is unverified.",
-      "kind": "research",
-      "category": "research",
-      "targets": [
-        "xbox"
-      ],
-      "author": {
-        "name": "R0Y00",
-        "github": "https://github.com/R0Y00",
-        "url": null
-      },
-      "status": "verified",
-      "repo": "https://github.com/R0Y00/Xbox2Windows",
-      "homepage": null,
-      "license": "MIT",
-      "version": "gpu-check-v0.1.0",
-      "first_seen": "2026-12-03T00:00:00Z",
-      "last_seen": "2026-12-03T00:00:00Z",
-      "install": {
-        "method": "download-asset",
-        "notes": null,
-        "artifacts": [
-          {
-            "url": "https://github.com/R0Y00/Xbox2Windows/releases/download/gpu-check-v0.1.0/Xbox2Windows-GpuCheck-win-x64.zip",
-            "name": "Xbox2Windows-GpuCheck-win-x64.zip",
-            "kind": "archive",
-            "size": 187311,
-            "sha256": "cc489a34bb0d3b8af8bb4e3ce0bc9d09cfa100183da204b69784e1ac9fb9c8b9"
-          },
-          {
-            "url": "https://github.com/R0Y00/Xbox2Windows/releases/download/gpu-check-v0.1.0/Xbox2Windows-GpuCheck-win-x64.zip.sha256",
-            "name": "Xbox2Windows-GpuCheck-win-x64.zip.sha256",
-            "kind": "other",
-            "size": 101,
-            "sha256": "ea8064811e46907842b0e5bf8835c6d8bca83c7959e850a3c52877d54984ea2c"
-          }
-        ],
-        "requires": [],
-        "conflicts": []
-      },
-      "trust": {
-        "stars": 2093,
-        "forks": 241,
-        "pushed_at": "2026-12-03T08:06:09Z",
-        "last_commit_at": "2026-12-03T08:06:08Z",
-        "age_days": 0,
-        "archived": false,
-        "contributors": 5,
-        "has_ci": true,
-        "has_release": true,
-        "release_asset_digests": 2,
-        "asset_total_downloads": 5545
-      },
-      "risk": {
-        "score": 0,
-        "grade": "A",
-        "flags": []
-      },
-      "provenance": [
-        {
-          "source": "github",
-          "url": "https://github.com/R0Y00/Xbox2Windows",
-          "title": "R0Y00/Xbox2Windows",
-          "http_status": 206,
-          "crawled_at": "2026-12-03T08:43:36.923Z"
-        }
-      ],
-      "flags": [],
-      "virustotal": {
-        "status": "clean",
-        "detections": 0,
-        "permalink": null
-      }
-    },
-    {
       "id": "mod-zortos293-xsemu",
       "name": "XSEmu",
       "aliases": [
@@ -434,6 +356,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/zortos293/XSEmu",
+      "mirror": "https://git.gtahub.st/github/zortos293--XSEmu",
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v0.4.0",
@@ -496,86 +419,6 @@
       }
     },
     {
-      "id": "mod-doubleghosty-cool-fox",
-      "name": "cool_fox",
-      "aliases": [
-        "DoubleGhosty/cool_fox"
-      ],
-      "summary": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
-      "kind": "port",
-      "category": "ports",
-      "targets": [
-        "pc"
-      ],
-      "author": {
-        "name": "DoubleGhosty",
-        "github": "https://github.com/DoubleGhosty",
-        "url": null
-      },
-      "status": "verified",
-      "repo": "https://github.com/DoubleGhosty/cool_fox",
-      "homepage": null,
-      "license": "GPL-3.0",
-      "version": "v2026.12.02.01",
-      "first_seen": "2026-12-03T00:00:00Z",
-      "last_seen": "2026-12-03T00:00:00Z",
-      "install": {
-        "method": "download-asset",
-        "notes": null,
-        "artifacts": [
-          {
-            "url": "https://github.com/DoubleGhosty/cool_fox/releases/download/v2026.12.02.01/cool_fox-windows-x64.zip",
-            "name": "cool_fox-windows-x64.zip",
-            "kind": "archive",
-            "size": 4429414,
-            "sha256": "06d6e10d9ba797cf5349b4b36ad27b39645ff4955553215e007092b9e22499ee"
-          },
-          {
-            "url": "https://github.com/DoubleGhosty/cool_fox/releases/download/v2026.12.02.01/cool_fox-windows-x64.zip.sha256",
-            "name": "cool_fox-windows-x64.zip.sha256",
-            "kind": "other",
-            "size": 90,
-            "sha256": "7a0ee7728ba6a6c1a9769db906f26146ff22825d4e526617924ee656c67200c2"
-          }
-        ],
-        "requires": [],
-        "conflicts": []
-      },
-      "trust": {
-        "stars": 1290,
-        "forks": 525,
-        "pushed_at": "2026-12-02T14:17:36Z",
-        "last_commit_at": "2026-12-02T14:11:54Z",
-        "age_days": 0,
-        "archived": false,
-        "contributors": 5,
-        "has_ci": true,
-        "has_release": true,
-        "release_asset_digests": 2,
-        "asset_total_downloads": 2041
-      },
-      "risk": {
-        "score": 0,
-        "grade": "A",
-        "flags": []
-      },
-      "provenance": [
-        {
-          "source": "github",
-          "url": "https://github.com/DoubleGhosty/cool_fox",
-          "title": "DoubleGhosty/cool_fox",
-          "http_status": 206,
-          "crawled_at": "2026-12-03T08:43:36.923Z"
-        }
-      ],
-      "flags": [],
-      "virustotal": {
-        "status": "clean",
-        "detections": 0,
-        "permalink": null
-      }
-    },
-    {
       "id": "mod-eikkapine-jaxe",
       "name": "jaxe",
       "aliases": [
@@ -594,6 +437,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/eikkapine/jaxe",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v2026.12.03.1",
@@ -678,6 +522,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/isaac-btw/AmericasLauncher",
+      "mirror": "https://git.gtahub.st/github/isaac-btw--AmericasLauncher",
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v2.1.1",
@@ -751,6 +596,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/stellarr-studio/kelvaroq",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v0.2.0",
@@ -829,6 +675,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v1.32",
@@ -909,6 +756,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/ReTerryDavis/ReVIctory",
+      "mirror": "https://git.gtahub.st/github/ReTerryDavis--ReVIctory",
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v0.2.0",
@@ -989,6 +837,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Keel62155/VIctoryUnified",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": "5.0.2",
@@ -1066,6 +915,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/tshadofr/Leila",
+      "mirror": "https://git.gtahub.st/github/tshadofr--Leila",
       "homepage": "https://discord.gg/5TTPDJ26z",
       "license": "GPL-3.0",
       "version": "v1.0.0",
@@ -1144,6 +994,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Lilpez/LPZ-Framegen",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v1.3.1",
@@ -1235,6 +1086,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Swordpdf/ps5-mvfg",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v0.8",
@@ -1343,6 +1195,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/RParagon/Launcher-do-rafa",
+      "mirror": null,
       "homepage": null,
       "license": "NOASSERTION",
       "version": "launcher-v3.0.90",
@@ -1435,6 +1288,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/SandBar-developer/VIctory-SandBar",
+      "mirror": "https://git.gtahub.st/github/SandBar-developer--VIctory-SandBar",
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v0.3.1",
@@ -1509,6 +1363,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/sammwyy/xvalkyrie",
+      "mirror": "https://git.gtahub.st/github/sammwyy--xvalkyrie",
       "homepage": "https://discord.gg/pTehpajhXF",
       "license": "GPL-3.0",
       "version": "0.1.0",
@@ -1596,6 +1451,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Kemerd/Broadside-RT",
+      "mirror": "https://git.gtahub.st/github/Kemerd--Broadside-RT",
       "homepage": null,
       "license": "GPL-3.0",
       "version": "rt-test-14",
@@ -1677,6 +1533,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Kemerd/Broadside-RT",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": "rt-test-14",
@@ -1757,6 +1614,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/holdmysocks/SixNG",
+      "mirror": "https://git.gtahub.st/github/holdmysocks--SixNG",
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v0.31.5",
@@ -1846,6 +1704,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/monte-alt/vesper",
+      "mirror": "https://git.gtahub.st/github/monte-alt--vesper",
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v0.9.2",
@@ -1941,6 +1800,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/ToLIManl/VIctory-Hydra",
+      "mirror": "https://git.gtahub.st/github/ToLIManl--VIctory-Hydra",
       "homepage": null,
       "license": "GPL-3.0",
       "version": "stage18",
@@ -2018,6 +1878,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/LuckyHead11/ViceLauncher",
+      "mirror": null,
       "homepage": "https://luckyhead11.github.io/ViceLauncher/",
       "license": "Apache-2.0",
       "version": "v2.1.2",
@@ -2133,93 +1994,6 @@
       }
     },
     {
-      "id": "mod-californiaalmonds-openscarlett",
-      "name": "OpenScarlett",
-      "aliases": [
-        "californiaAlmonds/OpenScarlett"
-      ],
-      "summary": "Open-source MIT C++20 Xbox Series X|S (Scarlett) translation layer for Windows 10/11 — D3D12, Vulkan 1.4, RDNA2 shader lifting, GDK shims, and real-binary telemetry",
-      "kind": "port",
-      "category": "ports",
-      "targets": [
-        "xbox"
-      ],
-      "author": {
-        "name": "californiaAlmonds",
-        "github": "https://github.com/californiaAlmonds",
-        "url": null
-      },
-      "status": "verified",
-      "repo": "https://github.com/californiaAlmonds/OpenScarlett",
-      "homepage": "https://discord.gg/Q4U4RefGPK",
-      "license": "GPL-3.0",
-      "version": "v0.6.0-alpha",
-      "first_seen": "2026-12-03T00:00:00Z",
-      "last_seen": "2026-12-03T00:00:00Z",
-      "install": {
-        "method": "download-asset",
-        "notes": null,
-        "artifacts": [
-          {
-            "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/download/v0.6.0-alpha/OpenScarlett-v0.6.0-alpha-win64.zip",
-            "name": "OpenScarlett-v0.6.0-alpha-win64.zip",
-            "kind": "archive",
-            "size": 28013858,
-            "sha256": "9d846a59db9cd2d87d9f531ff2d45b2ddb4b7bf0a6a9a47b3c907769e9090c14"
-          },
-          {
-            "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/download/v0.6.0-alpha/OpenScarlett-v0.6.0-alpha-win64.zip.sha256",
-            "name": "OpenScarlett-v0.6.0-alpha-win64.zip.sha256",
-            "kind": "other",
-            "size": 103,
-            "sha256": "883bd486ac40d8bbc8203c45e2cb4d53256e069976825789c41bd6a958d69267"
-          }
-        ],
-        "requires": [],
-        "conflicts": []
-      },
-      "trust": {
-        "stars": 109,
-        "forks": 16,
-        "pushed_at": "2026-12-02T13:00:08Z",
-        "last_commit_at": "2026-12-02T12:59:30Z",
-        "age_days": 0,
-        "archived": false,
-        "contributors": 5,
-        "has_ci": true,
-        "has_release": true,
-        "release_asset_digests": 2,
-        "asset_total_downloads": 2556
-      },
-      "risk": {
-        "score": 0,
-        "grade": "A",
-        "flags": [
-          "same_name_different_repo"
-        ]
-      },
-      "provenance": [
-        {
-          "source": "github",
-          "url": "https://github.com/californiaAlmonds/OpenScarlett",
-          "title": "californiaAlmonds/OpenScarlett",
-          "http_status": 206,
-          "crawled_at": "2026-12-03T08:43:36.923Z"
-        }
-      ],
-      "flags": [
-        "same_name_different_repo"
-      ],
-      "virustotal": {
-        "status": "clean",
-        "detections": 0,
-        "permalink": null
-      },
-      "same_name_as": [
-        "mod-opencommunityedition-openscarlett"
-      ]
-    },
-    {
       "id": "mod-baremetalvi-baremetalvi",
       "name": "BareMetalVI",
       "aliases": [
@@ -2238,6 +2012,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/BareMetalVI/BareMetalVI",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": "launcher-v0.1.1",
@@ -2311,6 +2086,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/TheoBIET/OpenVI",
+      "mirror": "https://git.gtahub.st/github/TheoBIET--OpenVI",
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v0.22.0",
@@ -2509,6 +2285,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/NotHGM/save-garage",
+      "mirror": null,
       "homepage": "https://savegarage.dev",
       "license": "GPL-3.0",
       "version": "v1.44.1",
@@ -2625,6 +2402,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher",
+      "mirror": null,
       "homepage": "https://designwithtommy.github.io/i95-GTA6-PC-Launcher/",
       "license": "GPL-3.0",
       "version": "v0.6.1",
@@ -2698,6 +2476,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/rpatty-dev/PercyScarlett",
+      "mirror": "https://git.gtahub.st/github/rpatty-dev--PercyScarlett",
       "homepage": "https://rpatty-dev.github.io/PercyScarlett/",
       "license": "GPL-2.0",
       "version": "v1.0.1",
@@ -2753,98 +2532,6 @@
       }
     },
     {
-      "id": "mod-realblastex-flamingo",
-      "name": "flamingo",
-      "aliases": [
-        "realblastex/flamingo"
-      ],
-      "summary": "VIctory / victory-fork based compatibility layer that runs a freshly released Xbox Series title on Windows from your own copy, with an RDNA2 shader recompiler to D3D12.  Tuned for NVIDIA",
-      "kind": "port",
-      "category": "ports",
-      "targets": [
-        "xbox",
-        "pc-port"
-      ],
-      "author": {
-        "name": "realblastex",
-        "github": "https://github.com/realblastex",
-        "url": null
-      },
-      "status": "verified",
-      "repo": "https://github.com/realblastex/flamingo",
-      "homepage": null,
-      "license": "GPL-3.0",
-      "version": "progress-2026-11-25",
-      "first_seen": "2026-12-03T00:00:00Z",
-      "last_seen": "2026-12-03T00:00:00Z",
-      "install": {
-        "method": "download-asset",
-        "notes": null,
-        "artifacts": [
-          {
-            "url": "https://github.com/realblastex/flamingo/releases/download/progress-2026-11-25/flamingo-512.png",
-            "name": "flamingo-512.png",
-            "kind": "other",
-            "size": 47582,
-            "sha256": "d82a8abb9b79c63fb61a649b65854f8ae79654ba1839d0fbbec6edc53cff86aa"
-          },
-          {
-            "url": "https://github.com/realblastex/flamingo/releases/download/progress-2026-11-25/prologue-window.png",
-            "name": "prologue-window.png",
-            "kind": "other",
-            "size": 1450719,
-            "sha256": "80ffee3a98e2a9d9f704ceb7f49588b7e9ed5e2387ac77f91c3e995128814ec2"
-          },
-          {
-            "url": "https://github.com/realblastex/flamingo/releases/download/progress-2026-11-25/stats-overlay.png",
-            "name": "stats-overlay.png",
-            "kind": "other",
-            "size": 6577,
-            "sha256": "c625d32390e0083990af8cde2203e56054403e83efa1606537a85172881265ab"
-          }
-        ],
-        "requires": [],
-        "conflicts": []
-      },
-      "trust": {
-        "stars": 52,
-        "forks": 14,
-        "pushed_at": "2026-11-29T04:35:49Z",
-        "last_commit_at": "2026-11-29T04:32:08Z",
-        "age_days": 4,
-        "archived": false,
-        "contributors": 2,
-        "has_ci": true,
-        "has_release": true,
-        "release_asset_digests": 3,
-        "asset_total_downloads": 25553
-      },
-      "risk": {
-        "score": 5,
-        "grade": "A",
-        "flags": [
-          "single_contributor"
-        ]
-      },
-      "provenance": [
-        {
-          "source": "github",
-          "url": "https://github.com/realblastex/flamingo",
-          "title": "realblastex/flamingo",
-          "http_status": 206,
-          "crawled_at": "2026-12-03T08:43:36.923Z"
-        }
-      ],
-      "flags": [
-        "single_contributor"
-      ],
-      "virustotal": {
-        "status": "clean",
-        "detections": 0,
-        "permalink": null
-      }
-    },
-    {
       "id": "mod-dismalwraps-victory-launcher",
       "name": "VIctory-Launcher",
       "aliases": [
@@ -2863,6 +2550,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/DismalWraps/VIctory-Launcher",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v1.4.2",
@@ -2956,6 +2644,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Two-Play/openRAGE",
+      "mirror": null,
       "homepage": "https://openrage.dev/",
       "license": "NOASSERTION",
       "version": "v0.7.0",
@@ -3115,6 +2804,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/viper-community/viper",
+      "mirror": null,
       "homepage": "https://viper-mods.com",
       "license": "GPL-3.0",
       "version": "v0.2.21",
@@ -3214,6 +2904,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/kylepelham/El1xr",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v0.1.2",
@@ -3294,6 +2985,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/nullbrik/RageForge",
+      "mirror": "https://git.gtahub.st/github/nullbrik--RageForge",
       "homepage": null,
       "license": "LGPL-3.0",
       "version": "v0.7.271126",
@@ -3388,6 +3080,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Noamb15/gta6-ps5-to-victory",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": "v2.2.0",
@@ -3494,6 +3187,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/pablogonz12/ScarLight",
+      "mirror": null,
       "homepage": "https://pablogonz12.github.io/ScarLight/",
       "license": "GPL-3.0",
       "version": "v11.14.12",
@@ -3588,6 +3282,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/utkarshxdev/xcl-mac",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-2.0",
       "version": "v0.1.0-stage6.4-menu",
@@ -3661,6 +3356,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/ragetools/openrage",
+      "mirror": null,
       "homepage": "https://rage.tools",
       "license": "MIT",
       "version": "v0.2.0",
@@ -3791,6 +3487,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/oakboat/gta6master",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": "2026-11-30",
@@ -3869,6 +3566,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/woreksami/ttpf-studio",
+      "mirror": "https://git.gtahub.st/github/woreksami--ttpf-studio",
       "homepage": null,
       "license": "MIT",
       "version": "v1.1.2",
@@ -3954,6 +3652,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/paryzius/ttpf-viewer",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": "v0.6.0",
@@ -4032,6 +3731,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Deya012/VIvid",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v0.1.0",
@@ -4106,6 +3806,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Librett0/vice-lens",
+      "mirror": "https://git.gtahub.st/github/Librett0--vice-lens",
       "homepage": null,
       "license": "MIT",
       "version": "v0.1.2",
@@ -4198,6 +3899,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/skornuta/victory-stas",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v1.0",
@@ -4278,6 +3980,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/JzM1ckey/AmericasLauncher-MacOS",
+      "mirror": "https://git.gtahub.st/github/JzM1ckey--AmericasLauncher-MacOS",
       "homepage": null,
       "license": "GPL-2.0",
       "version": "mac-2.0.10",
@@ -4352,6 +4055,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Albotterin/AWC_from_RPF9_Extractor",
+      "mirror": "https://git.gtahub.st/github/Albotterin--AWC_from_RPF9_Extractor",
       "homepage": null,
       "license": "MIT",
       "version": "v2.16.0",
@@ -4451,6 +4155,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/nineforge0/forge9",
+      "mirror": "https://git.gtahub.st/github/nineforge0--forge9",
       "homepage": null,
       "license": "MIT",
       "version": "v0.2.0",
@@ -4552,6 +4257,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/rpfexplorer/ViceViewerVI",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": "v0.1.0",
@@ -4629,6 +4335,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Tim0219800/bcpack-decoder",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": "v0.2.0",
@@ -4713,6 +4420,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/CherryXIV/GTA-VI-RadioSimulator",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": "1.0.2",
@@ -4790,6 +4498,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/lowbit/ps5-gta6-weather",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v1.1.0",
@@ -4868,6 +4577,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/PhialsBasement/gta6-mnk-mod",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": "v0.3.1",
@@ -4954,6 +4664,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/dhannyell/chomp",
+      "mirror": null,
       "homepage": null,
       "license": "Apache-2.0",
       "version": "v1.2.0",
@@ -5034,6 +4745,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/KillianG/gta6-cheat-menu",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": "v0.13.0",
@@ -5111,6 +4823,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/booomxd/rdna2-dis",
+      "mirror": null,
       "homepage": "https://booomxd.github.io/rdna2-dis/",
       "license": "MIT",
       "version": "v0.2.0",
@@ -5211,6 +4924,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/0x000NULL/vicerpf",
+      "mirror": null,
       "homepage": "https://projects.ethanaldrich.net/vicerpf/",
       "license": "MIT",
       "version": "v0.2.1",
@@ -5342,144 +5056,6 @@
       }
     },
     {
-      "id": "mod-xcl-dev-xcl",
-      "name": "xcl",
-      "aliases": [
-        "xcl-dev/xcl"
-      ],
-      "summary": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
-      "kind": "port",
-      "category": "ports",
-      "targets": [
-        "xbox",
-        "pc-port"
-      ],
-      "author": {
-        "name": "xcl-dev",
-        "github": "https://github.com/xcl-dev",
-        "url": null
-      },
-      "status": "verified",
-      "repo": "https://github.com/xcl-dev/xcl",
-      "homepage": "https://discord.gg/xcl",
-      "license": "GPL-3.0",
-      "version": null,
-      "first_seen": "2026-12-03T00:00:00Z",
-      "last_seen": "2026-12-03T00:00:00Z",
-      "install": {
-        "method": "git-build",
-        "notes": null,
-        "artifacts": [],
-        "requires": [],
-        "conflicts": []
-      },
-      "trust": {
-        "stars": 9068,
-        "forks": 1243,
-        "pushed_at": "2026-12-03T08:49:52Z",
-        "last_commit_at": "2026-12-03T05:53:37Z",
-        "age_days": 0,
-        "archived": false,
-        "contributors": 5,
-        "has_ci": true,
-        "has_release": false,
-        "release_asset_digests": 0,
-        "asset_total_downloads": 0
-      },
-      "risk": {
-        "score": 20,
-        "grade": "B",
-        "flags": [
-          "no_checksum",
-          "repo_page_not_artifact",
-          "same_name_different_repo"
-        ]
-      },
-      "provenance": [
-        {
-          "source": "github",
-          "url": "https://github.com/xcl-dev/xcl",
-          "title": "xcl-dev/xcl",
-          "http_status": 206,
-          "crawled_at": "2026-12-03T08:43:36.923Z"
-        }
-      ],
-      "flags": [
-        "no_checksum",
-        "repo_page_not_artifact",
-        "same_name_different_repo"
-      ],
-      "same_name_as": [
-        "mod-ahmet-dedeler-xcl"
-      ]
-    },
-    {
-      "id": "mod-projectleonida-mandy",
-      "name": "mandy",
-      "aliases": [
-        "ProjectLeonida/mandy"
-      ],
-      "summary": "A port interface for running Xbox games on PC",
-      "kind": "port",
-      "category": "ports",
-      "targets": [
-        "xbox"
-      ],
-      "author": {
-        "name": "ProjectLeonida",
-        "github": "https://github.com/ProjectLeonida",
-        "url": null
-      },
-      "status": "verified",
-      "repo": "https://github.com/ProjectLeonida/mandy",
-      "homepage": "https://leonida.now",
-      "license": "GPL-3.0",
-      "version": null,
-      "first_seen": "2026-12-03T00:00:00Z",
-      "last_seen": "2026-12-03T00:00:00Z",
-      "install": {
-        "method": "git-build",
-        "notes": null,
-        "artifacts": [],
-        "requires": [],
-        "conflicts": []
-      },
-      "trust": {
-        "stars": 5264,
-        "forks": 1154,
-        "pushed_at": "2026-12-03T04:28:31Z",
-        "last_commit_at": "2026-12-03T04:13:32Z",
-        "age_days": 0,
-        "archived": false,
-        "contributors": 5,
-        "has_ci": true,
-        "has_release": false,
-        "release_asset_digests": 0,
-        "asset_total_downloads": 0
-      },
-      "risk": {
-        "score": 20,
-        "grade": "B",
-        "flags": [
-          "no_checksum",
-          "repo_page_not_artifact"
-        ]
-      },
-      "provenance": [
-        {
-          "source": "github",
-          "url": "https://github.com/ProjectLeonida/mandy",
-          "title": "ProjectLeonida/mandy",
-          "http_status": 206,
-          "crawled_at": "2026-12-03T08:43:36.923Z"
-        }
-      ],
-      "flags": [
-        "no_checksum",
-        "repo_page_not_artifact"
-      ]
-    },
-    {
       "id": "mod-omonkeyz-xbox-emulator",
       "name": "xbox-emulator",
       "aliases": [
@@ -5498,6 +5074,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/omonkeyz/xbox-emulator",
+      "mirror": "https://git.gtahub.st/github/omonkeyz--xbox-emulator",
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -5564,6 +5141,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/lobomfz/VIctory-xmem",
+      "mirror": "https://git.gtahub.st/github/lobomfz--VIctory-xmem",
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -5628,6 +5206,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/ZiZc3/VI-Patch",
+      "mirror": null,
       "homepage": null,
       "license": null,
       "version": "v1.9.1",
@@ -5712,6 +5291,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/pragyaangaur/VIctory-macOS",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -5778,6 +5358,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/vix0e0e/VIctory-LITE",
+      "mirror": "https://git.gtahub.st/github/vix0e0e--VIctory-LITE",
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -5826,73 +5407,6 @@
       ]
     },
     {
-      "id": "mod-brcly-tuxbox",
-      "name": "TuxBox",
-      "aliases": [
-        "brcly/TuxBox"
-      ],
-      "summary": "Open-source Xbox Series X|S runtime and RDNA 2 shader translator for running unpacked console titles on Linux (via Proton) and Windows.",
-      "kind": "tool",
-      "category": "tools",
-      "targets": [
-        "xbox",
-        "pc-port"
-      ],
-      "author": {
-        "name": "brcly",
-        "github": "https://github.com/brcly",
-        "url": null
-      },
-      "status": "verified",
-      "repo": "https://github.com/brcly/TuxBox",
-      "homepage": null,
-      "license": "Apache-2.0",
-      "version": null,
-      "first_seen": "2026-12-03T00:00:00Z",
-      "last_seen": "2026-12-03T00:00:00Z",
-      "install": {
-        "method": "git-build",
-        "notes": null,
-        "artifacts": [],
-        "requires": [],
-        "conflicts": []
-      },
-      "trust": {
-        "stars": 421,
-        "forks": 61,
-        "pushed_at": "2026-12-03T01:05:21Z",
-        "last_commit_at": "2026-12-02T23:20:51Z",
-        "age_days": 0,
-        "archived": false,
-        "contributors": 5,
-        "has_ci": true,
-        "has_release": false,
-        "release_asset_digests": 0,
-        "asset_total_downloads": 0
-      },
-      "risk": {
-        "score": 20,
-        "grade": "B",
-        "flags": [
-          "no_checksum",
-          "repo_page_not_artifact"
-        ]
-      },
-      "provenance": [
-        {
-          "source": "github",
-          "url": "https://github.com/brcly/TuxBox",
-          "title": "brcly/TuxBox",
-          "http_status": 206,
-          "crawled_at": "2026-12-03T08:43:36.923Z"
-        }
-      ],
-      "flags": [
-        "no_checksum",
-        "repo_page_not_artifact"
-      ]
-    },
-    {
       "id": "mod-slaktarn700-slaktarnvi",
       "name": "SlaktarnVI",
       "aliases": [
@@ -5912,6 +5426,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Slaktarn700/SlaktarnVI",
+      "mirror": "https://git.gtahub.st/github/Slaktarn700--SlaktarnVI",
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -5978,6 +5493,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Eizovoid/gta-vi-ps5-patches",
+      "mirror": null,
       "homepage": null,
       "license": null,
       "version": "v1.5.0",
@@ -6128,6 +5644,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/aykhanium/MacBox",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -6195,6 +5712,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/ranveersoni98/Xenora",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -6261,6 +5779,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/avivetech/Leonida",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -6327,6 +5846,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/pixl27/ProjectReCity",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -6393,6 +5913,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Spaghetih/victory-sley-fork",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -6460,6 +5981,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/ka1qux/BRVIctory-ka1qux",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -6526,6 +6048,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/bymsec/victory-rx580",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -6592,6 +6115,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Z-rox/mandyhub",
+      "mirror": "https://git.gtahub.st/github/Z-rox--mandyhub",
       "homepage": null,
       "license": null,
       "version": "v0.1.6",
@@ -6672,6 +6196,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/breadbbbb/rpf9-explorer",
+      "mirror": "https://git.gtahub.st/github/breadbbbb--rpf9-explorer",
       "homepage": null,
       "license": null,
       "version": "v1.4",
@@ -6798,6 +6323,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/JamesCicada/GTAVI-Recomp",
+      "mirror": "https://git.gtahub.st/github/JamesCicada--GTAVI-Recomp",
       "homepage": "https://jamescicada.github.io/GTAVI-Recomp/",
       "license": "GPL-2.0",
       "version": null,
@@ -6865,6 +6391,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/rorodev6/victory",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -6932,6 +6459,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/DesertGamer/VIPort",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -6999,6 +6527,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/whiteh4cker-tr/VIctory_sm86",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": "0.1.0",
@@ -7066,6 +6595,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/KyleS98/VIctory-Neo",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -7132,6 +6662,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/AirKyzzZ/VIctory-Turing",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -7199,6 +6730,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/paveledits/ScarlettMac",
+      "mirror": "https://git.gtahub.st/github/paveledits--ScarlettMac",
       "homepage": null,
       "license": "GPL-2.0",
       "version": null,
@@ -7266,6 +6798,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/caiocpl/victory-low-end",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -7332,6 +6865,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/deFIATer/ps-patch-miami-complete-edition",
+      "mirror": null,
       "homepage": "https://defiater.github.io/ps-patch-miami-complete-edition/",
       "license": null,
       "version": "v4.0",
@@ -7411,6 +6945,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/OnlyMoisties/GTA6-BootTest",
+      "mirror": "https://git.gtahub.st/github/OnlyMoisties--GTA6-BootTest",
       "homepage": null,
       "license": null,
       "version": "v0.1.0",
@@ -7490,6 +7025,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/jadeowaowa/scarlett-layer",
+      "mirror": "https://git.gtahub.st/github/jadeowaowa--scarlett-layer",
       "homepage": null,
       "license": "Apache-2.0",
       "version": null,
@@ -7557,6 +7093,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/modpapi/scripthook-vi",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -7623,6 +7160,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/IAmNotSiob/leonida-ce",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -7690,6 +7228,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/64bitMango/gdkrt-macos",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -7756,6 +7295,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/fabriziodee/3r1-Graphics-macOS",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -7823,6 +7363,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/LukaManstein/CHIMERA",
+      "mirror": null,
       "homepage": "https://github.com/LukaManstein/CHIMERA/blob/next-nvidia/docs/CHIMERA.md",
       "license": "GPL-3.0",
       "version": null,
@@ -7890,6 +7431,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Aoody743/MetalVI",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -7957,6 +7499,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/soldsawn/ps5-gta6-rawaim",
+      "mirror": null,
       "homepage": null,
       "license": null,
       "version": "v1.2.1",
@@ -8050,6 +7593,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/SentinelInteractive/0x52504639",
+      "mirror": "https://git.gtahub.st/github/SentinelInteractive--0x52504639",
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -8123,6 +7667,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/voidgrain/vice-suite",
+      "mirror": null,
       "homepage": null,
       "license": "NOASSERTION",
       "version": "v1.4.1",
@@ -8224,6 +7769,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/kalinizer/victory-polaris",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -8290,6 +7836,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/gookie-dev/g6shim",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -8356,6 +7903,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/cyberpulse2077/OpenSix",
+      "mirror": null,
       "homepage": null,
       "license": "NOASSERTION",
       "version": "v1.6.0",
@@ -8444,6 +7992,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/sub-north/xbox-hle-lab",
+      "mirror": "https://git.gtahub.st/github/sub-north--xbox-hle-lab",
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -8517,6 +8066,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/SSTGxf/ScarlettCompat",
+      "mirror": "https://git.gtahub.st/github/SSTGxf--ScarlettCompat",
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -8584,6 +8134,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/MacosPorters/betterxen",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -8651,6 +8202,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/shitisix/native-victory-macos",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -8717,6 +8269,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Justyyin/Cyberleek-Gta6-Malware",
+      "mirror": null,
       "homepage": "https://justyin-dev.de",
       "license": "NOASSERTION",
       "version": "v1.9",
@@ -8803,6 +8356,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/cloverfield11/MetVL",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -8869,6 +8423,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/HussNuss/6stars",
+      "mirror": null,
       "homepage": "https://6stars.ox80.cc/",
       "license": null,
       "version": "0.1.0",
@@ -8952,6 +8507,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/POMXARK/bcpack-gpu-hlsl",
+      "mirror": null,
       "homepage": null,
       "license": "NOASSERTION",
       "version": "v0.10.0",
@@ -9038,6 +8594,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/5headsmartbtw/leonida-framelab",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -9104,6 +8661,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/codingkoala/bink2-decoder",
+      "mirror": null,
       "homepage": null,
       "license": "Apache-2.0",
       "version": null,
@@ -9172,6 +8730,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/KillianG/gta6-mod-sdk",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -9238,6 +8797,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/0x000NULL/vicehook",
+      "mirror": null,
       "homepage": "https://projects.ethanaldrich.net/vicehook/",
       "license": "NOASSERTION",
       "version": "v0.3.0",
@@ -9317,6 +8877,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Dxhiio/VIctory-Belobug-AMD",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -9383,6 +8944,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Ahmet-Dedeler/weather-study",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -9450,6 +9012,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Ahmet-Dedeler/xcl",
+      "mirror": null,
       "homepage": "https://discord.gg/yB5tstRHrn",
       "license": "GPL-2.0",
       "version": null,
@@ -9521,6 +9084,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/POMXARK/bcpack-gpu-sdk",
+      "mirror": null,
       "homepage": null,
       "license": "NOASSERTION",
       "version": "v0.16.0",
@@ -9598,6 +9162,81 @@
       }
     },
     {
+      "id": "mod-xcl-dev-xcl",
+      "name": "xcl",
+      "aliases": [
+        "xcl-dev/xcl"
+      ],
+      "summary": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "author": {
+        "name": "xcl-dev",
+        "github": "https://github.com/xcl-dev",
+        "url": null
+      },
+      "status": "verified",
+      "repo": "https://github.com/xcl-dev/xcl",
+      "mirror": "https://git.gtahub.st/github/xcl-dev--xcl",
+      "homepage": "https://discord.gg/xcl",
+      "license": "GPL-3.0",
+      "version": null,
+      "first_seen": "2026-12-03T00:00:00Z",
+      "last_seen": "2026-12-03T00:00:00Z",
+      "install": {
+        "method": "git-build",
+        "notes": null,
+        "artifacts": [],
+        "requires": [],
+        "conflicts": []
+      },
+      "trust": {
+        "stars": 9068,
+        "forks": 1243,
+        "pushed_at": "2026-12-03T08:49:52Z",
+        "last_commit_at": "2026-12-03T05:53:37Z",
+        "age_days": 0,
+        "archived": false,
+        "contributors": 5,
+        "has_ci": true,
+        "has_release": false,
+        "release_asset_digests": 0,
+        "asset_total_downloads": 0
+      },
+      "risk": {
+        "score": 35,
+        "grade": "C",
+        "flags": [
+          "mirror_only",
+          "no_checksum",
+          "repo_page_not_artifact",
+          "same_name_different_repo"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "github",
+          "url": "https://github.com/xcl-dev/xcl",
+          "title": "xcl-dev/xcl",
+          "http_status": 206,
+          "crawled_at": "2026-12-03T08:43:36.923Z"
+        }
+      ],
+      "flags": [
+        "mirror_only",
+        "no_checksum",
+        "repo_page_not_artifact",
+        "same_name_different_repo"
+      ],
+      "same_name_as": [
+        "mod-ahmet-dedeler-xcl"
+      ]
+    },
+    {
       "id": "mod-4lwayz-portwatch-vi",
       "name": "portwatch-vi",
       "aliases": [
@@ -9616,6 +9255,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/4lwayz/portwatch-vi",
+      "mirror": null,
       "homepage": "portwatch-vi.xyz",
       "license": null,
       "version": null,
@@ -9666,6 +9306,209 @@
       ]
     },
     {
+      "id": "mod-projectleonida-mandy",
+      "name": "mandy",
+      "aliases": [
+        "ProjectLeonida/mandy"
+      ],
+      "summary": "A port interface for running Xbox games on PC",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox"
+      ],
+      "author": {
+        "name": "ProjectLeonida",
+        "github": "https://github.com/ProjectLeonida",
+        "url": null
+      },
+      "status": "verified",
+      "repo": "https://github.com/ProjectLeonida/mandy",
+      "mirror": "https://git.gtahub.st/github/ProjectLeonida--mandy",
+      "homepage": "https://leonida.now",
+      "license": "GPL-3.0",
+      "version": null,
+      "first_seen": "2026-12-03T00:00:00Z",
+      "last_seen": "2026-12-03T00:00:00Z",
+      "install": {
+        "method": "git-build",
+        "notes": null,
+        "artifacts": [],
+        "requires": [],
+        "conflicts": []
+      },
+      "trust": {
+        "stars": 5264,
+        "forks": 1154,
+        "pushed_at": "2026-12-03T04:28:31Z",
+        "last_commit_at": "2026-12-03T04:13:32Z",
+        "age_days": 0,
+        "archived": false,
+        "contributors": 5,
+        "has_ci": true,
+        "has_release": false,
+        "release_asset_digests": 0,
+        "asset_total_downloads": 0
+      },
+      "risk": {
+        "score": 35,
+        "grade": "C",
+        "flags": [
+          "mirror_only",
+          "no_checksum",
+          "repo_page_not_artifact"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "github",
+          "url": "https://github.com/ProjectLeonida/mandy",
+          "title": "ProjectLeonida/mandy",
+          "http_status": 206,
+          "crawled_at": "2026-12-03T08:43:36.923Z"
+        }
+      ],
+      "flags": [
+        "mirror_only",
+        "no_checksum",
+        "repo_page_not_artifact"
+      ]
+    },
+    {
+      "id": "mod-r0y00-xbox2windows",
+      "name": "Xbox2Windows",
+      "aliases": [
+        "R0Y00/Xbox2Windows"
+      ],
+      "summary": "Static recompilation research for Xbox Series X|S software on x64 Windows, with source-built CPU and GPU tests. Full-game startup is unverified.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "xbox"
+      ],
+      "author": {
+        "name": "R0Y00",
+        "github": "https://github.com/R0Y00",
+        "url": null
+      },
+      "status": "verified",
+      "repo": "https://github.com/R0Y00/Xbox2Windows",
+      "mirror": "https://git.gtahub.st/github/R0Y00--Xbox2Windows",
+      "homepage": null,
+      "license": "MIT",
+      "version": "gpu-check-v0.1.0",
+      "first_seen": "2026-12-03T00:00:00Z",
+      "last_seen": "2026-12-03T00:00:00Z",
+      "install": {
+        "method": "git-build",
+        "notes": null,
+        "artifacts": [],
+        "requires": [],
+        "conflicts": []
+      },
+      "trust": {
+        "stars": 2093,
+        "forks": 241,
+        "pushed_at": "2026-12-03T08:06:09Z",
+        "last_commit_at": "2026-12-03T08:06:08Z",
+        "age_days": 0,
+        "archived": false,
+        "contributors": 5,
+        "has_ci": true,
+        "has_release": true,
+        "release_asset_digests": 2,
+        "asset_total_downloads": 5545
+      },
+      "risk": {
+        "score": 27,
+        "grade": "C",
+        "flags": [
+          "mirror_only",
+          "repo_page_not_artifact"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "github",
+          "url": "https://github.com/R0Y00/Xbox2Windows",
+          "title": "R0Y00/Xbox2Windows",
+          "http_status": 206,
+          "crawled_at": "2026-12-03T08:43:36.923Z"
+        }
+      ],
+      "flags": [
+        "mirror_only",
+        "repo_page_not_artifact"
+      ]
+    },
+    {
+      "id": "mod-doubleghosty-cool-fox",
+      "name": "cool_fox",
+      "aliases": [
+        "DoubleGhosty/cool_fox"
+      ],
+      "summary": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "pc"
+      ],
+      "author": {
+        "name": "DoubleGhosty",
+        "github": "https://github.com/DoubleGhosty",
+        "url": null
+      },
+      "status": "verified",
+      "repo": "https://github.com/DoubleGhosty/cool_fox",
+      "mirror": "https://git.gtahub.st/github/DoubleGhosty--cool_fox",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "version": "v2026.12.02.01",
+      "first_seen": "2026-12-03T00:00:00Z",
+      "last_seen": "2026-12-03T00:00:00Z",
+      "install": {
+        "method": "git-build",
+        "notes": null,
+        "artifacts": [],
+        "requires": [],
+        "conflicts": []
+      },
+      "trust": {
+        "stars": 1290,
+        "forks": 525,
+        "pushed_at": "2026-12-02T14:17:36Z",
+        "last_commit_at": "2026-12-02T14:11:54Z",
+        "age_days": 0,
+        "archived": false,
+        "contributors": 5,
+        "has_ci": true,
+        "has_release": true,
+        "release_asset_digests": 2,
+        "asset_total_downloads": 2041
+      },
+      "risk": {
+        "score": 27,
+        "grade": "C",
+        "flags": [
+          "mirror_only",
+          "repo_page_not_artifact"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "github",
+          "url": "https://github.com/DoubleGhosty/cool_fox",
+          "title": "DoubleGhosty/cool_fox",
+          "http_status": 206,
+          "crawled_at": "2026-12-03T08:43:36.923Z"
+        }
+      ],
+      "flags": [
+        "mirror_only",
+        "repo_page_not_artifact"
+      ]
+    },
+    {
       "id": "mod-ahmet-dedeler-awesome-gta6-reverse-engineering",
       "name": "awesome-gta6-reverse-engineering",
       "aliases": [
@@ -9685,6 +9528,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+      "mirror": "https://git.gtahub.st/github/Ahmet-Dedeler--awesome-gta6-reverse-engineering",
       "homepage": null,
       "license": "NOASSERTION",
       "version": null,
@@ -9735,6 +9579,76 @@
       ]
     },
     {
+      "id": "mod-brcly-tuxbox",
+      "name": "TuxBox",
+      "aliases": [
+        "brcly/TuxBox"
+      ],
+      "summary": "Open-source Xbox Series X|S runtime and RDNA 2 shader translator for running unpacked console titles on Linux (via Proton) and Windows.",
+      "kind": "tool",
+      "category": "tools",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "author": {
+        "name": "brcly",
+        "github": "https://github.com/brcly",
+        "url": null
+      },
+      "status": "verified",
+      "repo": "https://github.com/brcly/TuxBox",
+      "mirror": "https://git.gtahub.st/github/brcly--TuxBox",
+      "homepage": null,
+      "license": "Apache-2.0",
+      "version": null,
+      "first_seen": "2026-12-03T00:00:00Z",
+      "last_seen": "2026-12-03T00:00:00Z",
+      "install": {
+        "method": "git-build",
+        "notes": null,
+        "artifacts": [],
+        "requires": [],
+        "conflicts": []
+      },
+      "trust": {
+        "stars": 421,
+        "forks": 61,
+        "pushed_at": "2026-12-03T01:05:21Z",
+        "last_commit_at": "2026-12-02T23:20:51Z",
+        "age_days": 0,
+        "archived": false,
+        "contributors": 5,
+        "has_ci": true,
+        "has_release": false,
+        "release_asset_digests": 0,
+        "asset_total_downloads": 0
+      },
+      "risk": {
+        "score": 35,
+        "grade": "C",
+        "flags": [
+          "mirror_only",
+          "no_checksum",
+          "repo_page_not_artifact"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "github",
+          "url": "https://github.com/brcly/TuxBox",
+          "title": "brcly/TuxBox",
+          "http_status": 206,
+          "crawled_at": "2026-12-03T08:43:36.923Z"
+        }
+      ],
+      "flags": [
+        "mirror_only",
+        "no_checksum",
+        "repo_page_not_artifact"
+      ]
+    },
+    {
       "id": "mod-boykopovar-anybox",
       "name": "AnyBox",
       "aliases": [
@@ -9754,6 +9668,7 @@
       },
       "status": "archived",
       "repo": "https://github.com/boykopovar/AnyBox",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-2.0",
       "version": null,
@@ -9822,6 +9737,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Freminet/ScarlettX",
+      "mirror": "https://git.gtahub.st/github/Freminet--ScarlettX",
       "homepage": null,
       "license": null,
       "version": null,
@@ -9890,6 +9806,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/PlutonusDev/OpenEra",
+      "mirror": null,
       "homepage": "https://openera.space",
       "license": "GPL-3.0",
       "version": null,
@@ -9959,6 +9876,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/0xjohnnydev/macbox-gdk",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -10027,6 +9945,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/rpatty-dev/PercyStar",
+      "mirror": "https://git.gtahub.st/github/rpatty-dev--PercyStar",
       "homepage": "https://percystar-breakthroughs.vercel.app/",
       "license": "NOASSERTION",
       "version": "v1.7.1",
@@ -10112,6 +10031,78 @@
       }
     },
     {
+      "id": "mod-californiaalmonds-openscarlett",
+      "name": "OpenScarlett",
+      "aliases": [
+        "californiaAlmonds/OpenScarlett"
+      ],
+      "summary": "Open-source MIT C++20 Xbox Series X|S (Scarlett) translation layer for Windows 10/11 — D3D12, Vulkan 1.4, RDNA2 shader lifting, GDK shims, and real-binary telemetry",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox"
+      ],
+      "author": {
+        "name": "californiaAlmonds",
+        "github": "https://github.com/californiaAlmonds",
+        "url": null
+      },
+      "status": "verified",
+      "repo": "https://github.com/californiaAlmonds/OpenScarlett",
+      "mirror": "https://git.gtahub.st/github/californiaAlmonds--OpenScarlett",
+      "homepage": "https://discord.gg/Q4U4RefGPK",
+      "license": "GPL-3.0",
+      "version": "v0.6.0-alpha",
+      "first_seen": "2026-12-03T00:00:00Z",
+      "last_seen": "2026-12-03T00:00:00Z",
+      "install": {
+        "method": "git-build",
+        "notes": null,
+        "artifacts": [],
+        "requires": [],
+        "conflicts": []
+      },
+      "trust": {
+        "stars": 109,
+        "forks": 16,
+        "pushed_at": "2026-12-02T13:00:08Z",
+        "last_commit_at": "2026-12-02T12:59:30Z",
+        "age_days": 0,
+        "archived": false,
+        "contributors": 5,
+        "has_ci": true,
+        "has_release": true,
+        "release_asset_digests": 2,
+        "asset_total_downloads": 2556
+      },
+      "risk": {
+        "score": 27,
+        "grade": "C",
+        "flags": [
+          "mirror_only",
+          "repo_page_not_artifact",
+          "same_name_different_repo"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "github",
+          "url": "https://github.com/californiaAlmonds/OpenScarlett",
+          "title": "californiaAlmonds/OpenScarlett",
+          "http_status": 206,
+          "crawled_at": "2026-12-03T08:43:36.923Z"
+        }
+      ],
+      "flags": [
+        "mirror_only",
+        "repo_page_not_artifact",
+        "same_name_different_repo"
+      ],
+      "same_name_as": [
+        "mod-opencommunityedition-openscarlett"
+      ]
+    },
+    {
       "id": "mod-opencommunityedition-openscarlett",
       "name": "OpenScarlett",
       "aliases": [
@@ -10130,6 +10121,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/OpenCommunityEdition/OpenScarlett",
+      "mirror": "https://git.gtahub.st/github/OpenCommunityEdition--OpenScarlett",
       "homepage": null,
       "license": "AGPL-3.0",
       "version": null,
@@ -10203,6 +10195,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/drycheetah84/TomBox",
+      "mirror": null,
       "homepage": null,
       "license": null,
       "version": null,
@@ -10271,6 +10264,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/fxceless/blackbebec",
+      "mirror": "https://git.gtahub.st/github/fxceless--blackbebec",
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -10339,6 +10333,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/ProjectLeonida/Mandy-MacOS",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -10389,6 +10384,76 @@
       ]
     },
     {
+      "id": "mod-realblastex-flamingo",
+      "name": "flamingo",
+      "aliases": [
+        "realblastex/flamingo"
+      ],
+      "summary": "VIctory / victory-fork based compatibility layer that runs a freshly released Xbox Series title on Windows from your own copy, with an RDNA2 shader recompiler to D3D12.  Tuned for NVIDIA",
+      "kind": "port",
+      "category": "ports",
+      "targets": [
+        "xbox",
+        "pc-port"
+      ],
+      "author": {
+        "name": "realblastex",
+        "github": "https://github.com/realblastex",
+        "url": null
+      },
+      "status": "verified",
+      "repo": "https://github.com/realblastex/flamingo",
+      "mirror": "https://git.gtahub.st/github/realblastex--flamingo",
+      "homepage": null,
+      "license": "GPL-3.0",
+      "version": "progress-2026-11-25",
+      "first_seen": "2026-12-03T00:00:00Z",
+      "last_seen": "2026-12-03T00:00:00Z",
+      "install": {
+        "method": "git-build",
+        "notes": null,
+        "artifacts": [],
+        "requires": [],
+        "conflicts": []
+      },
+      "trust": {
+        "stars": 52,
+        "forks": 14,
+        "pushed_at": "2026-11-29T04:35:49Z",
+        "last_commit_at": "2026-11-29T04:32:08Z",
+        "age_days": 4,
+        "archived": false,
+        "contributors": 2,
+        "has_ci": true,
+        "has_release": true,
+        "release_asset_digests": 3,
+        "asset_total_downloads": 25553
+      },
+      "risk": {
+        "score": 32,
+        "grade": "C",
+        "flags": [
+          "mirror_only",
+          "repo_page_not_artifact",
+          "single_contributor"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "github",
+          "url": "https://github.com/realblastex/flamingo",
+          "title": "realblastex/flamingo",
+          "http_status": 206,
+          "crawled_at": "2026-12-03T08:43:36.923Z"
+        }
+      ],
+      "flags": [
+        "mirror_only",
+        "repo_page_not_artifact",
+        "single_contributor"
+      ]
+    },
+    {
       "id": "mod-ahmet-dedeler-percy6stars",
       "name": "Percy6Stars",
       "aliases": [
@@ -10408,6 +10473,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Ahmet-Dedeler/Percy6Stars",
+      "mirror": null,
       "homepage": null,
       "license": "NOASSERTION",
       "version": null,
@@ -10476,6 +10542,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/MRSEEO/VIctory-Intel-Arc",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -10544,6 +10611,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/fabriziodee/3r1-Native-Metal",
+      "mirror": null,
       "homepage": null,
       "license": "NOASSERTION",
       "version": null,
@@ -10613,6 +10681,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/lynxnathan/rage-tools-vi",
+      "mirror": "https://git.gtahub.st/github/lynxnathan--rage-tools-vi",
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -10689,6 +10758,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/HolyRoses/gta6-explorer",
+      "mirror": "https://git.gtahub.st/github/HolyRoses--gta6-explorer",
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -10765,6 +10835,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Ahmet-Dedeler/bcpack-rs",
+      "mirror": "https://git.gtahub.st/github/Ahmet-Dedeler--bcpack-rs",
       "homepage": null,
       "license": "NOASSERTION",
       "version": null,
@@ -10840,6 +10911,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/DesignWithTommy/6to5m",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -10908,6 +10980,7 @@
       },
       "status": "archived",
       "repo": "https://github.com/luizwidmer/palmetto",
+      "mirror": "https://git.gtahub.st/github/luizwidmer--palmetto",
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -10976,6 +11049,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/CoreyLyu76/gta6-save-editor",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -11044,6 +11118,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/shrewbrewsh/OpenRPF9",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -11113,6 +11188,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/daeken/XSXEmu",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -11182,6 +11258,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/XaviFortes/Copperframe",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -11251,6 +11328,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Ahmet-Dedeler/rage9-re",
+      "mirror": "https://git.gtahub.st/github/Ahmet-Dedeler--rage9-re",
       "homepage": null,
       "license": "NOASSERTION",
       "version": null,
@@ -11326,6 +11404,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/kry-vex-gta/XBOX-Inspector",
+      "mirror": "https://git.gtahub.st/github/kry-vex-gta--XBOX-Inspector",
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -11395,6 +11474,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Ybucaille/nativ64",
+      "mirror": null,
       "homepage": null,
       "license": "Apache-2.0",
       "version": null,
@@ -11464,6 +11544,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/JoshRob297/rpf9-research",
+      "mirror": "https://git.gtahub.st/github/JoshRob297--rpf9-research",
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -11540,6 +11621,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/LilBigJP/ztrx-ps5-save-import",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -11608,6 +11690,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/firtoz/leonida-unfolded",
+      "mirror": null,
       "homepage": "https://firtoz.github.io/leonida-unfolded/",
       "license": "GPL-3.0",
       "version": null,
@@ -11678,6 +11761,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/metalwatch-vi/metalwatch-vi.github.io",
+      "mirror": null,
       "homepage": "https://metalwatch-vi.github.io/",
       "license": "MIT",
       "version": null,
@@ -11746,6 +11830,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/zeozeozeo/rpf9",
+      "mirror": null,
       "homepage": null,
       "license": "Unlicense",
       "version": null,
@@ -11815,6 +11900,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/SebSilent/vilkan",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -11883,6 +11969,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/NotHGM/gta6-hash-database",
+      "mirror": null,
       "homepage": "https://github.com/NotHGM/save-garage",
       "license": "MIT",
       "version": "v1.0.0",
@@ -11951,6 +12038,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/ahmed605/GTA6-StringsDatabase",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -12024,6 +12112,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/jaylikesbunda/rpf9-audio",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -12092,6 +12181,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/frenzy42069/RPF9-tools",
+      "mirror": null,
       "homepage": null,
       "license": "Unlicense",
       "version": null,
@@ -12160,6 +12250,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/ljm-233/Xbgtasix",
+      "mirror": "https://git.gtahub.st/github/ljm-233--Xbgtasix",
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -12228,6 +12319,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/ifBars/rage-texture",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -12298,6 +12390,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/batatinhafcbatatinha-pixel/xseriesrecomp",
+      "mirror": "https://git.gtahub.st/github/batatinhafcbatatinha-pixel--xseriesrecomp",
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -12368,6 +12461,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/FluffyCyanNova/BK2toMP4",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -12438,6 +12532,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/hoshino-114514/gta6-video-reader",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -12508,6 +12603,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/leonidaforge/leonida-forge",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -12578,6 +12674,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/leonidaforge/research",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -12648,6 +12745,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/kalijerry/victory-xcl-graft",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -12718,6 +12816,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Ahmet-Dedeler/bink-player-mac",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -12788,6 +12887,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/TheAirborneCoder/Lineup",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -12858,6 +12958,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/starsix55/rustory-vi",
+      "mirror": null,
       "homepage": "https://discord.gg/E65kyCNgSS",
       "license": "GPL-3.0",
       "version": null,
@@ -12926,6 +13027,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/BaptistSec/ttpf-spec",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -12996,6 +13098,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/uiliannn/VitoriaBr2.0",
+      "mirror": "https://git.gtahub.st/github/uiliannn--VitoriaBr2.0",
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -13066,6 +13169,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/nineforge0/forge9-mods",
+      "mirror": null,
       "homepage": "https://github.com/nineforge0/forge9",
       "license": "MIT",
       "version": null,
@@ -13136,6 +13240,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Jim-Chen2008/gta-vi-audio.rpf-dump",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -13206,6 +13311,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/akimfomin/PortBridge",
+      "mirror": null,
       "homepage": "https://akimfomin.github.io/PortBridge/",
       "license": "MIT",
       "version": "v0.2.0",
@@ -13276,6 +13382,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/wifi-revenge/rdna-isa-ref",
+      "mirror": null,
       "homepage": null,
       "license": "Apache-2.0",
       "version": null,
@@ -13346,6 +13453,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/alexdeliu/rdna2-conformance",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -13417,6 +13525,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/AeroUp/scarlettmac-native",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-2.0",
       "version": null,
@@ -13485,6 +13594,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/zhangheng815323856/GTA6-Asset-Info",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -13558,6 +13668,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/tarekmania/gta6-namehash",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -13628,6 +13739,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/RAGEngineer/GTAVI-Native-Database",
+      "mirror": null,
       "homepage": null,
       "license": "MIT",
       "version": null,
@@ -13698,6 +13810,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Solarthis/victory-macos-m5",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -13767,6 +13880,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/Rafa23xz/victory-shader-census",
+      "mirror": null,
       "homepage": null,
       "license": "GPL-3.0",
       "version": null,
@@ -13838,6 +13952,7 @@
       },
       "status": "archived",
       "repo": "https://github.com/vuyp/gta6-pc-race",
+      "mirror": null,
       "homepage": "https://vuyp.github.io/gta6-pc-race/",
       "license": null,
       "version": null,
@@ -13910,6 +14025,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/skornuta/victory-memory-stack",
+      "mirror": null,
       "homepage": null,
       "license": null,
       "version": null,
@@ -13980,6 +14096,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/meetox80/6stars",
+      "mirror": "https://git.gtahub.st/github/meetox80--6stars",
       "homepage": "https://6stars.ox80.cc/",
       "license": null,
       "version": null,
@@ -14062,6 +14179,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/offs/rpf9-extract",
+      "mirror": null,
       "homepage": null,
       "license": null,
       "version": null,
@@ -14132,6 +14250,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/DurtyFree/gta-vi-data-dumps",
+      "mirror": null,
       "homepage": "https://plebmasters.de",
       "license": null,
       "version": null,
@@ -14202,6 +14321,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/oguzhanozfe/gta-vi-port-research",
+      "mirror": null,
       "homepage": null,
       "license": null,
       "version": null,
@@ -14273,6 +14393,7 @@
       },
       "status": "archived",
       "repo": "https://github.com/fishingpvalues/gta6-pc-port-hub",
+      "mirror": "https://git.gtahub.st/github/fishingpvalues--gta6-pc-port-hub",
       "homepage": null,
       "license": "CC0-1.0",
       "version": null,
@@ -14343,6 +14464,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/dariulone/VI-vr-port",
+      "mirror": null,
       "homepage": null,
       "license": null,
       "version": null,
@@ -14413,6 +14535,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/liam-mcelhaney122/gta6-modding-sdk",
+      "mirror": null,
       "homepage": null,
       "license": null,
       "version": null,
@@ -14485,6 +14608,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase",
+      "mirror": null,
       "homepage": "https://vice.se7ensins.com/openvice",
       "license": "NOASSERTION",
       "version": null,
@@ -14562,6 +14686,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/vibecoders-gmanka/gta6-wiki",
+      "mirror": null,
       "homepage": null,
       "license": null,
       "version": null,
@@ -14614,6 +14739,68 @@
       ]
     },
     {
+      "id": "mod-walkthestars-gta6-asset-info",
+      "name": "GTA6-Asset-Info",
+      "aliases": [],
+      "summary": "Format notes for RPF9, textures, BCPack, models and map data.",
+      "kind": "research",
+      "category": "research",
+      "targets": [
+        "pc"
+      ],
+      "author": {
+        "name": "walkthestars",
+        "github": "https://github.com/walkthestars",
+        "url": null
+      },
+      "status": "verified",
+      "repo": "https://github.com/walkthestars/GTA6-Asset-Info",
+      "mirror": "https://git.gtahub.st/github/walkthestars--GTA6-Asset-Info",
+      "homepage": null,
+      "license": null,
+      "version": null,
+      "first_seen": "2026-12-03T00:00:00Z",
+      "last_seen": "2026-12-03T00:00:00Z",
+      "install": {
+        "method": "git-clone",
+        "notes": null,
+        "artifacts": [],
+        "requires": [],
+        "conflicts": []
+      },
+      "trust": null,
+      "risk": {
+        "score": 45,
+        "grade": "D",
+        "flags": [
+          "license_unclear",
+          "mirror_only",
+          "no_checksum",
+          "repo_page_not_artifact",
+          "same_name_different_repo"
+        ]
+      },
+      "provenance": [
+        {
+          "source": "inxanitylabs.com",
+          "url": "https://www.inxanitylabs.com/games/gta-6/tools/gta6-asset-info",
+          "title": "GTA6-Asset-Info",
+          "http_status": 200,
+          "crawled_at": "2026-12-03T08:43:36.923Z"
+        }
+      ],
+      "flags": [
+        "license_unclear",
+        "mirror_only",
+        "no_checksum",
+        "repo_page_not_artifact",
+        "same_name_different_repo"
+      ],
+      "same_name_as": [
+        "mod-zhangheng815323856-gta6-asset-info"
+      ]
+    },
+    {
       "id": "mod-riddlerailwaypowder-rdna2-metal-lab",
       "name": "rdna2-metal-lab",
       "aliases": [
@@ -14632,6 +14819,7 @@
       },
       "status": "verified",
       "repo": "https://github.com/RiddleRailwayPowder/rdna2-metal-lab",
+      "mirror": null,
       "homepage": null,
       "license": null,
       "version": null,
@@ -20332,67 +20520,6 @@
       ],
       "price_usd": 1,
       "size": "5.4 KB"
-    },
-    {
-      "id": "mod-walkthestars-gta6-asset-info",
-      "name": "GTA6-Asset-Info",
-      "aliases": [],
-      "summary": "Format notes for RPF9, textures, BCPack, models and map data.",
-      "kind": "research",
-      "category": "research",
-      "targets": [
-        "pc"
-      ],
-      "author": {
-        "name": "walkthestars",
-        "github": "https://github.com/walkthestars",
-        "url": null
-      },
-      "status": "dead",
-      "repo": "https://github.com/walkthestars/GTA6-Asset-Info",
-      "homepage": null,
-      "license": null,
-      "version": null,
-      "first_seen": "2026-12-03T00:00:00Z",
-      "last_seen": "2026-12-03T00:00:00Z",
-      "install": {
-        "method": "git-clone",
-        "notes": null,
-        "artifacts": [],
-        "requires": [],
-        "conflicts": []
-      },
-      "trust": null,
-      "risk": {
-        "score": 93,
-        "grade": "F",
-        "flags": [
-          "closed_source",
-          "dead_upstream",
-          "no_checksum",
-          "no_download_target",
-          "same_name_different_repo"
-        ]
-      },
-      "provenance": [
-        {
-          "source": "inxanitylabs.com",
-          "url": "https://www.inxanitylabs.com/games/gta-6/tools/gta6-asset-info",
-          "title": "GTA6-Asset-Info",
-          "http_status": 200,
-          "crawled_at": "2026-12-03T08:43:36.923Z"
-        }
-      ],
-      "flags": [
-        "closed_source",
-        "dead_upstream",
-        "no_checksum",
-        "no_download_target",
-        "same_name_different_repo"
-      ],
-      "same_name_as": [
-        "mod-zhangheng815323856-gta6-asset-info"
-      ]
     },
     {
       "id": "mod-trinitronclient-gta6-asset-info",

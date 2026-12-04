@@ -32,6 +32,7 @@ jobs:
           npm run repo-list
           npm run github
           npm run links
+          npm run mirrors
           npm run build
 
       - name: VirusTotal (optional)

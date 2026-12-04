@@ -18,13 +18,6 @@
       "evidence": "GitHub API 404"
     },
     {
-      "id": "mod-walkthestars-gta6-asset-info",
-      "type": "dead_upstream",
-      "url": "https://github.com/walkthestars/GTA6-Asset-Info",
-      "status": 404,
-      "evidence": "GitHub API 404"
-    },
-    {
       "id": "listing-mods-vc-35mm-golden-hour",
       "type": "empty_archive",
       "url": "https://mods.vc/mods/preview-26-0-visual-presets/download",
@@ -624,6 +617,62 @@
       "type": "inert_download_button",
       "url": "https://gta-6-mods.com/mods/scripthook-vi-net",
       "evidence": "'Go to Download Page' is a <button> with no href and no URL in the page payload"
+    },
+    {
+      "id": "mod-brcly-tuxbox",
+      "type": "upstream_gone_mirror_used",
+      "url": "https://github.com/brcly/TuxBox",
+      "status": 451,
+      "evidence": "GitHub does not serve it; installs come from https://git.gtahub.st/github/brcly--TuxBox"
+    },
+    {
+      "id": "mod-californiaalmonds-openscarlett",
+      "type": "upstream_gone_mirror_used",
+      "url": "https://github.com/californiaAlmonds/OpenScarlett",
+      "status": 451,
+      "evidence": "GitHub does not serve it; installs come from https://git.gtahub.st/github/californiaAlmonds--OpenScarlett"
+    },
+    {
+      "id": "mod-doubleghosty-cool-fox",
+      "type": "upstream_gone_mirror_used",
+      "url": "https://github.com/DoubleGhosty/cool_fox",
+      "status": 404,
+      "evidence": "GitHub does not serve it; installs come from https://git.gtahub.st/github/DoubleGhosty--cool_fox"
+    },
+    {
+      "id": "mod-projectleonida-mandy",
+      "type": "upstream_gone_mirror_used",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "status": 451,
+      "evidence": "GitHub does not serve it; installs come from https://git.gtahub.st/github/ProjectLeonida--mandy"
+    },
+    {
+      "id": "mod-r0y00-xbox2windows",
+      "type": "upstream_gone_mirror_used",
+      "url": "https://github.com/R0Y00/Xbox2Windows",
+      "status": 451,
+      "evidence": "GitHub does not serve it; installs come from https://git.gtahub.st/github/R0Y00--Xbox2Windows"
+    },
+    {
+      "id": "mod-realblastex-flamingo",
+      "type": "upstream_gone_mirror_used",
+      "url": "https://github.com/realblastex/flamingo",
+      "status": 451,
+      "evidence": "GitHub does not serve it; installs come from https://git.gtahub.st/github/realblastex--flamingo"
+    },
+    {
+      "id": "mod-walkthestars-gta6-asset-info",
+      "type": "upstream_gone_mirror_used",
+      "url": "https://github.com/walkthestars/GTA6-Asset-Info",
+      "status": 404,
+      "evidence": "GitHub does not serve it; installs come from https://git.gtahub.st/github/walkthestars--GTA6-Asset-Info"
+    },
+    {
+      "id": "mod-xcl-dev-xcl",
+      "type": "upstream_gone_mirror_used",
+      "url": "https://github.com/xcl-dev/xcl",
+      "status": 451,
+      "evidence": "GitHub does not serve it; installs come from https://git.gtahub.st/github/xcl-dev--xcl"
     }
   ]
 }

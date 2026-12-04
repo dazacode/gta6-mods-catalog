@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Full refresh: scrape → details → repo list → enrich → links → build → pack → validate.
+ * Full refresh: scrape → details → repo list → enrich → links → mirrors → build → pack → validate.
  * Order matters; links run last so a dead download is discovered before the
  * build scores it, and validation gates the result.
  *
@@ -16,6 +16,7 @@ const steps = [
   ["repo-list", ["tools/repo-list.mjs"]], // what enrich-github reads
   ["github", ["tools/enrich-github.mjs"]],
   ["links", ["tools/check-links.mjs"]], // probe last, before scoring
+  ["mirrors", ["tools/find-mirrors.mjs"]], // reads the last build's repos; a new repo's mirror lands next run
   ["build", ["tools/build-catalog.mjs"]],
   ["pack", ["tools/pack-raw.mjs"]],
   ["validate", ["tools/validate.mjs"]],
